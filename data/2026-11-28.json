@@ -255,18 +255,18 @@
     "url": "https://semdominio.bearblog.dev/retorno-para-o-caderno-abandonado/",
     "title": "Retorno para o caderno abandonado",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-28T15:00:51.257Z",
-    "last_updated": "2026-11-28T15:00:51.257Z",
+    "last_updated": "2026-11-28T20:00:51.354Z",
     "published": "2026-11-28T14:11Z"
   },
   {
     "url": "https://robertbirming.com/ai-needs-coffee/",
     "title": "AI needs a coffee",
     "author": "https://robertbirming.com",
-    "toasts": 15,
+    "toasts": 17,
     "first_seen": "2026-11-28T16:00:51.322Z",
-    "last_updated": "2026-11-28T19:00:51.285Z",
+    "last_updated": "2026-11-28T20:00:51.354Z",
     "published": "2026-11-28T15:21Z"
   },
   {
@@ -448,5 +448,32 @@
     "first_seen": "2026-11-28T19:00:51.285Z",
     "last_updated": "2026-11-28T19:00:51.285Z",
     "published": "2026-11-28T13:51Z"
+  },
+  {
+    "url": "https://mikahgosto.bearblog.dev/um-dia-colorido-pra-variar/",
+    "title": "Um dia colorido, pra variar",
+    "author": "https://mikahgosto.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-28T20:00:51.354Z",
+    "last_updated": "2026-11-28T20:00:51.354Z",
+    "published": "2026-11-28T19:26Z"
+  },
+  {
+    "url": "https://so.axodys.com/trying-out-beardash/",
+    "title": "⚙️ Trying Out Beardash",
+    "author": "https://so.axodys.com",
+    "toasts": 2,
+    "first_seen": "2026-11-28T20:00:51.354Z",
+    "last_updated": "2026-11-28T20:00:51.354Z",
+    "published": "2026-11-28T19:04Z"
+  },
+  {
+    "url": "https://bonsai3360.bearblog.dev/das-minhas-limitacoes-na-comunicacao-escrita/",
+    "title": "Das minhas limitações na comunicação escrita",
+    "author": "https://bonsai3360.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-28T20:00:51.354Z",
+    "last_updated": "2026-11-28T20:00:51.354Z",
+    "published": "2026-11-28T16:00Z"
   }
 ]
