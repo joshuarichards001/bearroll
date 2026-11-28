@@ -264,9 +264,9 @@
     "url": "https://robertbirming.com/ai-needs-coffee/",
     "title": "AI needs a coffee",
     "author": "https://robertbirming.com",
-    "toasts": 22,
+    "toasts": 23,
     "first_seen": "2026-11-28T16:00:51.322Z",
-    "last_updated": "2026-11-28T22:00:51.392Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
     "published": "2026-11-28T15:21Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://vinceblog.net/2026-11-29/",
     "title": "Saturday",
     "author": "https://vinceblog.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-28T17:00:51.201Z",
-    "last_updated": "2026-11-28T17:00:51.201Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
     "published": "2026-11-28T16:30Z"
   },
   {
@@ -381,9 +381,9 @@
     "url": "https://bruja.bearblog.dev/oi-maria-de-2027/",
     "title": "Oi Maria de 2027",
     "author": "https://bruja.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-11-28T18:00:51.339Z",
-    "last_updated": "2026-11-28T18:00:51.339Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
     "published": "2026-11-28T17:08Z"
   },
   {
@@ -489,9 +489,9 @@
     "url": "https://davidmeissner.com/ive-moved-to-bear/",
     "title": "My Blog is Now on Bear",
     "author": "https://davidmeissner.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-11-28T21:00:51.232Z",
-    "last_updated": "2026-11-28T22:00:51.392Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
     "published": "2026-11-28T20:21Z"
   },
   {
@@ -516,9 +516,9 @@
     "url": "https://vinceblog.net/rip-bronson-reed/",
     "title": "RIP Bronson Reed",
     "author": "https://vinceblog.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-28T21:00:51.232Z",
-    "last_updated": "2026-11-28T21:00:51.232Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
     "published": "2026-11-28T17:46Z"
   },
   {
@@ -529,5 +529,50 @@
     "first_seen": "2026-11-28T22:00:51.392Z",
     "last_updated": "2026-11-28T22:00:51.392Z",
     "published": "2026-11-28T18:37Z"
+  },
+  {
+    "url": "https://whenyougetasecond.bearblog.dev/vol-11/",
+    "title": "Vol. 11",
+    "author": "https://whenyougetasecond.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-11-28T23:00:51.180Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
+    "published": "2026-11-28T22:38Z"
+  },
+  {
+    "url": "https://selggiw.bearblog.dev/some-statements/",
+    "title": "some statements",
+    "author": "https://selggiw.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-28T23:00:51.180Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
+    "published": "2026-11-28T22:57Z"
+  },
+  {
+    "url": "https://rheapon.com/ranking-the-songs-from-heathers-the-musical/",
+    "title": "Ranking the songs from Heathers: The Musical",
+    "author": "https://rheapon.com",
+    "toasts": 2,
+    "first_seen": "2026-11-28T23:00:51.180Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
+    "published": "2026-11-28T22:13Z"
+  },
+  {
+    "url": "https://selggiw.bearblog.dev/2811-predictions-for-the-next-seasons-with-woodland-wardens-oracle-cards/",
+    "title": "28/11 Predictions For The Next Seasons with Woodland Wardens Oracle Cards",
+    "author": "https://selggiw.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-28T23:00:51.180Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
+    "published": "2026-11-28T21:58Z"
+  },
+  {
+    "url": "https://morningmusic.bearblog.dev/laugh-peace-vib-ribbon/",
+    "title": "Laugh & Peace - Vib Ribbon",
+    "author": "https://morningmusic.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-28T23:00:51.180Z",
+    "last_updated": "2026-11-28T23:00:51.180Z",
+    "published": "2026-11-28T17:12Z"
   }
 ]
