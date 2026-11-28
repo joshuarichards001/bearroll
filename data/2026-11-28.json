@@ -12,9 +12,9 @@
     "url": "https://peelingtheonion.bearblog.dev/i-hate-the-holidays/",
     "title": "i hate the holidays",
     "author": "https://peelingtheonion.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-11-28T02:00:51.791Z",
-    "last_updated": "2026-11-28T15:00:51.257Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
     "published": "2026-11-28T01:12Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://analogwave.bearblog.dev/new-post/",
     "title": "Saving My Mum's Parker 51",
     "author": "https://analogwave.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-28T11:00:51.216Z",
-    "last_updated": "2026-11-28T11:00:51.216Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
     "published": "2026-11-28T09:40Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://topopa.bearblog.dev/im-sick-of-ai-crap-at-school/",
     "title": "I'm sick of AI crap at school",
     "author": "https://topopa.bearblog.dev",
-    "toasts": 18,
+    "toasts": 19,
     "first_seen": "2026-11-28T12:00:51.224Z",
-    "last_updated": "2026-11-28T19:00:51.285Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
     "published": "2026-11-28T11:11Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://robertbirming.com/ai-needs-coffee/",
     "title": "AI needs a coffee",
     "author": "https://robertbirming.com",
-    "toasts": 17,
+    "toasts": 20,
     "first_seen": "2026-11-28T16:00:51.322Z",
-    "last_updated": "2026-11-28T20:00:51.354Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
     "published": "2026-11-28T15:21Z"
   },
   {
@@ -453,27 +453,72 @@
     "url": "https://mikahgosto.bearblog.dev/um-dia-colorido-pra-variar/",
     "title": "Um dia colorido, pra variar",
     "author": "https://mikahgosto.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-28T20:00:51.354Z",
-    "last_updated": "2026-11-28T20:00:51.354Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
     "published": "2026-11-28T19:26Z"
   },
   {
     "url": "https://so.axodys.com/trying-out-beardash/",
     "title": "⚙️ Trying Out Beardash",
     "author": "https://so.axodys.com",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-11-28T20:00:51.354Z",
-    "last_updated": "2026-11-28T20:00:51.354Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
     "published": "2026-11-28T19:04Z"
   },
   {
     "url": "https://bonsai3360.bearblog.dev/das-minhas-limitacoes-na-comunicacao-escrita/",
     "title": "Das minhas limitações na comunicação escrita",
     "author": "https://bonsai3360.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-28T20:00:51.354Z",
-    "last_updated": "2026-11-28T20:00:51.354Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
     "published": "2026-11-28T16:00Z"
+  },
+  {
+    "url": "https://coreyblogs.com/a-kinky-caption-contest/",
+    "title": "...a kinky caption contest!",
+    "author": "https://coreyblogs.com",
+    "toasts": 5,
+    "first_seen": "2026-11-28T21:00:51.232Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
+    "published": "2026-11-28T20:26Z"
+  },
+  {
+    "url": "https://davidmeissner.com/ive-moved-to-bear/",
+    "title": "My Blog is Now on Bear",
+    "author": "https://davidmeissner.com",
+    "toasts": 3,
+    "first_seen": "2026-11-28T21:00:51.232Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
+    "published": "2026-11-28T20:21Z"
+  },
+  {
+    "url": "https://bsr.bearblog.dev/1-2/",
+    "title": "9",
+    "author": "https://bsr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-28T21:00:51.232Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
+    "published": "2026-11-28T19:36Z"
+  },
+  {
+    "url": "https://nehalennia.world/pre-arr-the-decision-to-leave/",
+    "title": "[Pre-ARR] The Decision To Leave",
+    "author": "https://nehalennia.world",
+    "toasts": 2,
+    "first_seen": "2026-11-28T21:00:51.232Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
+    "published": "2026-11-28T19:32Z"
+  },
+  {
+    "url": "https://vinceblog.net/rip-bronson-reed/",
+    "title": "RIP Bronson Reed",
+    "author": "https://vinceblog.net",
+    "toasts": 2,
+    "first_seen": "2026-11-28T21:00:51.232Z",
+    "last_updated": "2026-11-28T21:00:51.232Z",
+    "published": "2026-11-28T17:46Z"
   }
 ]
