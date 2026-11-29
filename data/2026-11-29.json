@@ -111,18 +111,27 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
     "title": "My Single Digit Readership",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 2,
+    "toasts": 5,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T08:00:51.304Z",
     "published": "2026-11-29T05:50Z"
   },
   {
     "url": "https://cultnorthwest.com/missing-murdered-washington/",
     "title": "Stolen From Us: Missing and Murdered Indigenous People in Washington",
     "author": "https://cultnorthwest.com",
-    "toasts": 2,
+    "toasts": 5,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T08:00:51.304Z",
     "published": "2026-11-29T05:46Z"
+  },
+  {
+    "url": "https://calogerobonasia.it/le-curve-di-livello-di-un-venerdi/",
+    "title": "Le curve di livello di un venerdì",
+    "author": "https://calogerobonasia.it",
+    "toasts": 2,
+    "first_seen": "2026-11-29T08:00:51.304Z",
+    "last_updated": "2026-11-29T08:00:51.304Z",
+    "published": "2026-11-29T07:57Z"
   }
 ]
