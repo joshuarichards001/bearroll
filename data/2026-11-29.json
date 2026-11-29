@@ -111,18 +111,18 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
     "title": "My Single Digit Readership",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T09:00:51.244Z",
+    "last_updated": "2026-11-29T10:00:51.252Z",
     "published": "2026-11-29T05:50Z"
   },
   {
     "url": "https://cultnorthwest.com/missing-murdered-washington/",
     "title": "Stolen From Us: Missing and Murdered Indigenous People in Washington",
     "author": "https://cultnorthwest.com",
-    "toasts": 5,
+    "toasts": 9,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T08:00:51.304Z",
+    "last_updated": "2026-11-29T10:00:51.252Z",
     "published": "2026-11-29T05:46Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://skuka.online/i-am-interested-in-my-friends-and-want-them-to-be-interested-in-me/",
     "title": "i am interested in my friends and want them to be interested in me",
     "author": "https://skuka.online",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-29T09:00:51.244Z",
-    "last_updated": "2026-11-29T09:00:51.244Z",
+    "last_updated": "2026-11-29T10:00:51.252Z",
     "published": "2026-11-29T08:11Z"
   },
   {
@@ -151,5 +151,23 @@
     "first_seen": "2026-11-29T09:00:51.244Z",
     "last_updated": "2026-11-29T09:00:51.244Z",
     "published": "2026-11-29T08:22Z"
+  },
+  {
+    "url": "https://unturnedhovel.bearblog.dev/troika-combat-and-missed-rounds/",
+    "title": "Troika! Combat and Missed Rounds",
+    "author": "https://unturnedhovel.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-11-29T10:00:51.252Z",
+    "last_updated": "2026-11-29T10:00:51.252Z",
+    "published": "2026-11-29T07:23Z"
+  },
+  {
+    "url": "https://design.shortnotes.stream/how-to-survive-in-a-new-job/",
+    "title": "How to Survive in a New Job",
+    "author": "https://design.shortnotes.stream",
+    "toasts": 2,
+    "first_seen": "2026-11-29T10:00:51.252Z",
+    "last_updated": "2026-11-29T10:00:51.252Z",
+    "published": "2026-11-29T07:45Z"
   }
 ]
