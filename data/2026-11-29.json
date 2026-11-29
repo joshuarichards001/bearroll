@@ -3,18 +3,45 @@
     "url": "https://justkeeptyping.bearblog.dev/oh-well/",
     "title": "Oh well.",
     "author": "https://justkeeptyping.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-11-29T02:00:51.291Z",
-    "last_updated": "2026-11-29T02:00:51.291Z",
+    "last_updated": "2026-11-29T03:00:51.429Z",
     "published": "2026-11-29T00:58Z"
   },
   {
     "url": "https://dead-internet.bearblog.dev/i-love-e-ink-devices/",
     "title": "I love e-ink devices",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-29T02:00:51.291Z",
-    "last_updated": "2026-11-29T02:00:51.291Z",
+    "last_updated": "2026-11-29T03:00:51.429Z",
     "published": "2026-11-29T00:30Z"
+  },
+  {
+    "url": "https://freyncis.bearblog.dev/escaping-noteland/",
+    "title": "Escaping Noteland",
+    "author": "https://freyncis.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T03:00:51.429Z",
+    "last_updated": "2026-11-29T03:00:51.429Z",
+    "published": "2026-11-29T02:03Z"
+  },
+  {
+    "url": "https://shreckoner.bearblog.dev/ai-infra-atlas-02-accelerators/",
+    "title": "<AI Infra Atlas> 学习笔记02 / ACCELERATORS",
+    "author": "https://shreckoner.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T03:00:51.429Z",
+    "last_updated": "2026-11-29T03:00:51.429Z",
+    "published": "2026-11-29T01:57Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/apps-are-not-forever/",
+    "title": "Apps Are Not Forever",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T03:00:51.429Z",
+    "last_updated": "2026-11-29T03:00:51.429Z",
+    "published": "2026-11-29T00:22Z"
   }
 ]
