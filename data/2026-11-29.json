@@ -84,9 +84,9 @@
     "url": "https://noise2signal.bearblog.dev/agent-behaviorist/",
     "title": "Agent Behaviorist",
     "author": "https://noise2signal.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T16:00:51.258Z",
     "published": "2026-11-29T05:45Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
     "title": "My Single Digit Readership",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 11,
+    "toasts": 15,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T15:00:51.287Z",
+    "last_updated": "2026-11-29T16:00:51.258Z",
     "published": "2026-11-29T05:50Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://wrongseasons.bearblog.dev/now-playing-s-mail/",
     "title": "Now playing S-mail, a game about grief",
     "author": "https://wrongseasons.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-29T13:00:51.311Z",
-    "last_updated": "2026-11-29T13:00:51.311Z",
+    "last_updated": "2026-11-29T16:00:51.258Z",
     "published": "2026-11-29T12:10Z"
   },
   {
@@ -336,18 +336,18 @@
     "url": "https://forestwood.bearblog.dev/depletion/",
     "title": "depletion",
     "author": "https://forestwood.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-11-29T15:00:51.287Z",
-    "last_updated": "2026-11-29T15:00:51.287Z",
+    "last_updated": "2026-11-29T16:00:51.258Z",
     "published": "2026-11-29T14:41Z"
   },
   {
     "url": "https://polvoronii.bearblog.dev/urban-sketching/",
     "title": "urban sketching for the first time",
     "author": "https://polvoronii.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-11-29T15:00:51.287Z",
-    "last_updated": "2026-11-29T15:00:51.287Z",
+    "last_updated": "2026-11-29T16:00:51.258Z",
     "published": "2026-11-29T14:35Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://aperture.bearblog.dev/the-turkish-girl-who-doesnt-feel-turkish/",
     "title": "The \"Turkish Girl\" Who Doesn't Feel Turkish",
     "author": "https://aperture.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-29T15:00:51.287Z",
-    "last_updated": "2026-11-29T15:00:51.287Z",
+    "last_updated": "2026-11-29T16:00:51.258Z",
     "published": "2026-11-29T13:12Z"
   },
   {
@@ -394,5 +394,14 @@
     "first_seen": "2026-11-29T15:00:51.287Z",
     "last_updated": "2026-11-29T15:00:51.287Z",
     "published": "2026-11-29T11:34Z"
+  },
+  {
+    "url": "https://www.eremosuk.com/be-still-1st-day-of-advent/",
+    "title": "'be still' - 1st day of advent",
+    "author": "https://www.eremosuk.com",
+    "toasts": 2,
+    "first_seen": "2026-11-29T16:00:51.258Z",
+    "last_updated": "2026-11-29T16:00:51.258Z",
+    "published": "2026-11-29T11:09Z"
   }
 ]
