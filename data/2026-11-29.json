@@ -111,18 +111,18 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
     "title": "My Single Digit Readership",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 15,
+    "toasts": 19,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T16:00:51.258Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
     "published": "2026-11-29T05:50Z"
   },
   {
     "url": "https://cultnorthwest.com/missing-murdered-washington/",
     "title": "Stolen From Us: Missing and Murdered Indigenous People in Washington",
     "author": "https://cultnorthwest.com",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T12:00:51.272Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
     "published": "2026-11-29T05:46Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://skuka.online/i-am-interested-in-my-friends-and-want-them-to-be-interested-in-me/",
     "title": "i am interested in my friends and want them to be interested in me",
     "author": "https://skuka.online",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-11-29T09:00:51.244Z",
-    "last_updated": "2026-11-29T15:00:51.287Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
     "published": "2026-11-29T08:11Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://lordtoots.bearblog.dev/cool-rugs-and-quilts/",
     "title": "Cool rugs and quilts from Knit & Stitch 2026",
     "author": "https://lordtoots.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-29T12:00:51.272Z",
-    "last_updated": "2026-11-29T15:00:51.287Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
     "published": "2026-11-29T10:18Z"
   },
   {
@@ -336,9 +336,9 @@
     "url": "https://forestwood.bearblog.dev/depletion/",
     "title": "depletion",
     "author": "https://forestwood.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-11-29T15:00:51.287Z",
-    "last_updated": "2026-11-29T16:00:51.258Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
     "published": "2026-11-29T14:41Z"
   },
   {
@@ -403,5 +403,50 @@
     "first_seen": "2026-11-29T16:00:51.258Z",
     "last_updated": "2026-11-29T16:00:51.258Z",
     "published": "2026-11-29T11:09Z"
+  },
+  {
+    "url": "https://eagleraviorange.bearblog.dev/a-text-regarding-my-childhood-memories-of-living-inside-a-school/",
+    "title": "A text regarding my childhood memories of living inside a school",
+    "author": "https://eagleraviorange.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-11-29T17:00:51.275Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
+    "published": "2026-11-29T16:12Z"
+  },
+  {
+    "url": "https://blog.bumbleborn.com/2026-goals-work/",
+    "title": "2026 goals, work",
+    "author": "https://blog.bumbleborn.com",
+    "toasts": 3,
+    "first_seen": "2026-11-29T17:00:51.275Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
+    "published": "2026-11-29T16:22Z"
+  },
+  {
+    "url": "https://iapheia.bearblog.dev/iapheia-communications-in-iapheia/",
+    "title": "(Iapheia) Communications in Iapheia",
+    "author": "https://iapheia.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-11-29T17:00:51.275Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
+    "published": "2026-11-29T15:38Z"
+  },
+  {
+    "url": "https://angrybunnyman.com/thats-me-in-the-corner-thats-me-in-the-spotlight-losing-my-ability-to-opine/",
+    "title": "That's me in the corner; that's me in the spotlight losing [my ability to opine]",
+    "author": "https://angrybunnyman.com",
+    "toasts": 2,
+    "first_seen": "2026-11-29T17:00:51.275Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
+    "published": "2026-11-29T16:57Z"
+  },
+  {
+    "url": "https://www.samuelblack.fr/ma-routine-de-creation-de-contenu/",
+    "title": "MA ROUTINE DE CRÉATION DE CONTENU",
+    "author": "https://www.samuelblack.fr",
+    "toasts": 2,
+    "first_seen": "2026-11-29T17:00:51.275Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
+    "published": "2026-11-29T16:37Z"
   }
 ]

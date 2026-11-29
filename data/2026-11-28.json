@@ -264,9 +264,9 @@
     "url": "https://robertbirming.com/ai-needs-coffee/",
     "title": "AI needs a coffee",
     "author": "https://robertbirming.com",
-    "toasts": 45,
+    "toasts": 49,
     "first_seen": "2026-11-28T16:00:51.322Z",
-    "last_updated": "2026-11-29T16:00:51.258Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
     "published": "2026-11-28T15:21Z"
   },
   {
@@ -727,5 +727,14 @@
     "first_seen": "2026-11-29T05:00:51.375Z",
     "last_updated": "2026-11-29T15:00:51.287Z",
     "published": "2026-11-28T22:42Z"
+  },
+  {
+    "url": "https://flifenstein.com/stars-underwater/",
+    "title": "Stars underwater",
+    "author": "https://flifenstein.com",
+    "toasts": 5,
+    "first_seen": "2026-11-29T17:00:51.275Z",
+    "last_updated": "2026-11-29T17:00:51.275Z",
+    "published": "2026-11-28T23:00Z"
   }
 ]
