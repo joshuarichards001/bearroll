@@ -3,9 +3,9 @@
     "url": "https://justkeeptyping.bearblog.dev/oh-well/",
     "title": "Oh well.",
     "author": "https://justkeeptyping.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-11-29T02:00:51.291Z",
-    "last_updated": "2026-11-29T03:00:51.429Z",
+    "last_updated": "2026-11-29T04:00:51.279Z",
     "published": "2026-11-29T00:58Z"
   },
   {
@@ -39,9 +39,27 @@
     "url": "https://thisismylast.bearblog.dev/apps-are-not-forever/",
     "title": "Apps Are Not Forever",
     "author": "https://thisismylast.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-29T03:00:51.429Z",
-    "last_updated": "2026-11-29T03:00:51.429Z",
+    "last_updated": "2026-11-29T04:00:51.279Z",
     "published": "2026-11-29T00:22Z"
+  },
+  {
+    "url": "https://shni.bearblog.dev/sat-nov-28th/",
+    "title": "sat nov 28th",
+    "author": "https://shni.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T04:00:51.279Z",
+    "last_updated": "2026-11-29T04:00:51.279Z",
+    "published": "2026-11-29T03:42Z"
+  },
+  {
+    "url": "https://resistenciacarpincha.com/29-re-me-eligen/",
+    "title": "29- RE: Me eligen",
+    "author": "https://resistenciacarpincha.com",
+    "toasts": 2,
+    "first_seen": "2026-11-29T04:00:51.279Z",
+    "last_updated": "2026-11-29T04:00:51.279Z",
+    "published": "2026-11-29T00:09Z"
   }
 ]
