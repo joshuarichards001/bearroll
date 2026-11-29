@@ -21,9 +21,9 @@
     "url": "https://freyncis.bearblog.dev/escaping-noteland/",
     "title": "Escaping Noteland",
     "author": "https://freyncis.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-29T03:00:51.429Z",
-    "last_updated": "2026-11-29T03:00:51.429Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
     "published": "2026-11-29T02:03Z"
   },
   {
@@ -57,9 +57,9 @@
     "url": "https://resistenciacarpincha.com/29-re-me-eligen/",
     "title": "29- RE: Me eligen",
     "author": "https://resistenciacarpincha.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-11-29T04:00:51.279Z",
-    "last_updated": "2026-11-29T12:00:51.272Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
     "published": "2026-11-29T00:09Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://blog.lauramichet.com/the-river-maniac-is-back-at-it/",
     "title": "The river maniac is back at it",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-29T06:00:51.233Z",
-    "last_updated": "2026-11-29T12:00:51.272Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
     "published": "2026-11-29T04:57Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
     "title": "My Single Digit Readership",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 23,
+    "toasts": 25,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T19:00:51.400Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
     "published": "2026-11-29T05:50Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://skuka.online/i-am-interested-in-my-friends-and-want-them-to-be-interested-in-me/",
     "title": "i am interested in my friends and want them to be interested in me",
     "author": "https://skuka.online",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-11-29T09:00:51.244Z",
-    "last_updated": "2026-11-29T19:00:51.400Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
     "published": "2026-11-29T08:11Z"
   },
   {
@@ -565,5 +565,50 @@
     "first_seen": "2026-11-29T19:00:51.400Z",
     "last_updated": "2026-11-29T19:00:51.400Z",
     "published": "2026-11-29T17:50Z"
+  },
+  {
+    "url": "https://thecynicalnerd.bearblog.dev/my-ai-can-say-bless-you-id-also-like-to-work/",
+    "title": "My AI Can Say “Bless You.” I’d Also Like to Work.",
+    "author": "https://thecynicalnerd.bearblog.dev",
+    "toasts": 8,
+    "first_seen": "2026-11-29T20:00:51.334Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
+    "published": "2026-11-29T19:26Z"
+  },
+  {
+    "url": "https://coreyblogs.com/one-of-the-loveliest-blog-comments-hes-ever-received/",
+    "title": "...one of the loveliest blog comments he's ever received.",
+    "author": "https://coreyblogs.com",
+    "toasts": 5,
+    "first_seen": "2026-11-29T20:00:51.334Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
+    "published": "2026-11-29T18:46Z"
+  },
+  {
+    "url": "https://gordania.ca/cheap-llms/",
+    "title": "Cheap LLMs",
+    "author": "https://gordania.ca",
+    "toasts": 2,
+    "first_seen": "2026-11-29T20:00:51.334Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
+    "published": "2026-11-29T19:25Z"
+  },
+  {
+    "url": "https://kellen.bearblog.dev/shadows-of-her/",
+    "title": "Shadows of Her",
+    "author": "https://kellen.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T20:00:51.334Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
+    "published": "2026-11-29T19:25Z"
+  },
+  {
+    "url": "https://kami.bearblog.dev/i-made-a-blog-that-only-lets-you-view-a-single-random-post/",
+    "title": "I made a blog that only lets you view a single, random post",
+    "author": "https://kami.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T20:00:51.334Z",
+    "last_updated": "2026-11-29T20:00:51.334Z",
+    "published": "2026-11-29T18:15Z"
   }
 ]
