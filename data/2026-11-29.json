@@ -57,9 +57,9 @@
     "url": "https://resistenciacarpincha.com/29-re-me-eligen/",
     "title": "29- RE: Me eligen",
     "author": "https://resistenciacarpincha.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-29T04:00:51.279Z",
-    "last_updated": "2026-11-29T04:00:51.279Z",
+    "last_updated": "2026-11-29T07:00:51.355Z",
     "published": "2026-11-29T00:09Z"
   },
   {
@@ -79,5 +79,50 @@
     "first_seen": "2026-11-29T06:00:51.233Z",
     "last_updated": "2026-11-29T06:00:51.233Z",
     "published": "2026-11-29T04:57Z"
+  },
+  {
+    "url": "https://noise2signal.bearblog.dev/agent-behaviorist/",
+    "title": "Agent Behaviorist",
+    "author": "https://noise2signal.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T07:00:51.355Z",
+    "published": "2026-11-29T05:45Z"
+  },
+  {
+    "url": "https://pebbleocean.bearblog.dev/election-result-sort-of/",
+    "title": "election result, sort of",
+    "author": "https://pebbleocean.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T07:00:51.355Z",
+    "published": "2026-11-29T06:35Z"
+  },
+  {
+    "url": "https://deepspacespines.bearblog.dev/019-tears-singers/",
+    "title": "#019: THE TEARS OF THE SINGERS",
+    "author": "https://deepspacespines.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T07:00:51.355Z",
+    "published": "2026-11-29T06:11Z"
+  },
+  {
+    "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
+    "title": "My Single Digit Readership",
+    "author": "https://livingkindfully.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T07:00:51.355Z",
+    "published": "2026-11-29T05:50Z"
+  },
+  {
+    "url": "https://cultnorthwest.com/missing-murdered-washington/",
+    "title": "Stolen From Us: Missing and Murdered Indigenous People in Washington",
+    "author": "https://cultnorthwest.com",
+    "toasts": 2,
+    "first_seen": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T07:00:51.355Z",
+    "published": "2026-11-29T05:46Z"
   }
 ]
