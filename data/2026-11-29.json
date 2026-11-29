@@ -138,9 +138,9 @@
     "url": "https://skuka.online/i-am-interested-in-my-friends-and-want-them-to-be-interested-in-me/",
     "title": "i am interested in my friends and want them to be interested in me",
     "author": "https://skuka.online",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-11-29T09:00:51.244Z",
-    "last_updated": "2026-11-29T13:00:51.311Z",
+    "last_updated": "2026-11-29T14:00:51.540Z",
     "published": "2026-11-29T08:11Z"
   },
   {
@@ -322,5 +322,14 @@
     "first_seen": "2026-11-29T13:00:51.311Z",
     "last_updated": "2026-11-29T13:00:51.311Z",
     "published": "2026-11-29T08:58Z"
+  },
+  {
+    "url": "https://afterstan.bearblog.dev/i-have-no-idea-how-far-weve-ridden/",
+    "title": "I have no idea how far we’ve ridden",
+    "author": "https://afterstan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T14:00:51.540Z",
+    "last_updated": "2026-11-29T14:00:51.540Z",
+    "published": "2026-11-29T13:23Z"
   }
 ]
