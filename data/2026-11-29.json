@@ -3,9 +3,9 @@
     "url": "https://justkeeptyping.bearblog.dev/oh-well/",
     "title": "Oh well.",
     "author": "https://justkeeptyping.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-11-29T02:00:51.291Z",
-    "last_updated": "2026-11-29T15:00:51.287Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
     "published": "2026-11-29T00:58Z"
   },
   {
@@ -93,9 +93,9 @@
     "url": "https://pebbleocean.bearblog.dev/election-result-sort-of/",
     "title": "election result, sort of",
     "author": "https://pebbleocean.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T07:00:51.355Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
     "published": "2026-11-29T06:35Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
     "title": "My Single Digit Readership",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 21,
+    "toasts": 23,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-29T18:00:51.285Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
     "published": "2026-11-29T05:50Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://skuka.online/i-am-interested-in-my-friends-and-want-them-to-be-interested-in-me/",
     "title": "i am interested in my friends and want them to be interested in me",
     "author": "https://skuka.online",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-11-29T09:00:51.244Z",
-    "last_updated": "2026-11-29T18:00:51.285Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
     "published": "2026-11-29T08:11Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://blog.avas.space/the-accommodations-competition/",
     "title": "the fight around scarce accommodations",
     "author": "https://blog.avas.space",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-29T15:00:51.287Z",
-    "last_updated": "2026-11-29T15:00:51.287Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
     "published": "2026-11-29T14:19Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://aperture.bearblog.dev/the-turkish-girl-who-doesnt-feel-turkish/",
     "title": "The \"Turkish Girl\" Who Doesn't Feel Turkish",
     "author": "https://aperture.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-11-29T15:00:51.287Z",
-    "last_updated": "2026-11-29T18:00:51.285Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
     "published": "2026-11-29T13:12Z"
   },
   {
@@ -520,5 +520,50 @@
     "first_seen": "2026-11-29T18:00:51.285Z",
     "last_updated": "2026-11-29T18:00:51.285Z",
     "published": "2026-11-29T14:01Z"
+  },
+  {
+    "url": "https://elliesunsettledmind.bearblog.dev/i-hate-that-i-like-american-football/",
+    "title": "I hate that I like American football",
+    "author": "https://elliesunsettledmind.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-11-29T19:00:51.400Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
+    "published": "2026-11-29T17:39Z"
+  },
+  {
+    "url": "https://deepspacespines.bearblog.dev/022-shadow-lord/",
+    "title": "#022: SHADOW LORD",
+    "author": "https://deepspacespines.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T19:00:51.400Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
+    "published": "2026-11-29T19:00Z"
+  },
+  {
+    "url": "https://deepspacespines.bearblog.dev/020-vulcan-academy-murders/",
+    "title": "#020: THE VULCAN ACADEMY MURDERS",
+    "author": "https://deepspacespines.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T19:00:51.400Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
+    "published": "2026-11-29T18:14Z"
+  },
+  {
+    "url": "https://bulbasaur.bearblog.dev/blog/2026/11/29/",
+    "title": "Bulba-san and the newcomer",
+    "author": "https://bulbasaur.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T19:00:51.400Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
+    "published": "2026-11-29T18:00Z"
+  },
+  {
+    "url": "https://litegral.bearblog.dev/i-cant-fully-remember-any-song-lyrics/",
+    "title": "I can't fully remember any song lyrics",
+    "author": "https://litegral.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-29T19:00:51.400Z",
+    "last_updated": "2026-11-29T19:00:51.400Z",
+    "published": "2026-11-29T17:50Z"
   }
 ]
