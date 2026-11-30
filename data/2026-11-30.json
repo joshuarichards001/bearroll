@@ -174,9 +174,9 @@
     "url": "https://elfoartesao.com/fisher-rj-3011/",
     "title": "Um post novo sem título aqui ó",
     "author": "https://elfoartesao.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-30T07:00:51.334Z",
-    "last_updated": "2026-11-30T12:00:51.253Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
     "published": "2026-11-30T05:35Z"
   },
   {
@@ -219,9 +219,9 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership-follow-up-thank-you/",
     "title": "My Single Digit Readership Follow Up | Thank You",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-11-30T10:00:51.306Z",
-    "last_updated": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
     "published": "2026-11-30T09:09Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://itsme.bearblog.dev/the-moon-is-a-great-place-for-a-data-centre/",
     "title": "The moon is a great place for a data centre.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-11-30T14:00:51.237Z",
-    "last_updated": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
     "published": "2026-11-30T13:22Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://womanyellsat.cloud/eusocial-technologies/",
     "title": "Eusocial Technologies",
     "author": "https://womanyellsat.cloud",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-11-30T15:00:51.237Z",
-    "last_updated": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
     "published": "2026-11-30T13:47Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://goyavoyage.bearblog.dev/pokemon-girls/",
     "title": "Pokémon girls",
     "author": "https://goyavoyage.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-11-30T15:00:51.237Z",
-    "last_updated": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
     "published": "2026-11-30T14:46Z"
   },
   {
@@ -403,5 +403,41 @@
     "first_seen": "2026-11-30T15:00:51.237Z",
     "last_updated": "2026-11-30T15:00:51.237Z",
     "published": "2026-11-30T14:24Z"
+  },
+  {
+    "url": "https://abloggymess.com/how-to-ruin-a-perfectly-good-illusion/",
+    "title": "How to Ruin a Perfectly Good Illusion",
+    "author": "https://abloggymess.com",
+    "toasts": 4,
+    "first_seen": "2026-11-30T16:00:51.242Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
+    "published": "2026-11-30T15:08Z"
+  },
+  {
+    "url": "https://blog.bentyrer.uk/the-internet-is-making-it-harder-to-enjoy-video-games/",
+    "title": "The internet is making it harder to enjoy video games",
+    "author": "https://blog.bentyrer.uk",
+    "toasts": 3,
+    "first_seen": "2026-11-30T16:00:51.242Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
+    "published": "2026-11-30T15:39Z"
+  },
+  {
+    "url": "https://imeldaspaws.com/what-being-a-military-spouse-was-actually-like/",
+    "title": "What Being a Military Spouse Was Actually Like",
+    "author": "https://imeldaspaws.com",
+    "toasts": 2,
+    "first_seen": "2026-11-30T16:00:51.242Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
+    "published": "2026-11-30T15:44Z"
+  },
+  {
+    "url": "https://insidetherift.bearblog.dev/dailyface/",
+    "title": "Um rosto por dia",
+    "author": "https://insidetherift.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T16:00:51.242Z",
+    "last_updated": "2026-11-30T16:00:51.242Z",
+    "published": "2026-11-30T14:17Z"
   }
 ]
