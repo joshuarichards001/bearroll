@@ -12,9 +12,9 @@
     "url": "https://blog.mrmarchant.com/my-favorite-pedagogy-hypocrisies/",
     "title": "My Favorite Pedagogy Hypocrisies",
     "author": "https://blog.mrmarchant.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-30T01:00:51.440Z",
-    "last_updated": "2026-11-30T01:00:51.440Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
     "published": "2026-11-30T00:03Z"
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://nina-imprecisely.bearblog.dev/fleeting-fixations/",
     "title": "fleeting fixations",
     "author": "https://nina-imprecisely.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-30T03:00:51.397Z",
-    "last_updated": "2026-11-30T03:00:51.397Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
     "published": "2026-11-30T02:50Z"
   },
   {
@@ -57,9 +57,9 @@
     "url": "https://garnet.bearblog.dev/vomit/",
     "title": "vomit",
     "author": "https://garnet.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-11-30T04:00:51.426Z",
-    "last_updated": "2026-11-30T04:00:51.426Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
     "published": "2026-11-30T03:24Z"
   },
   {
@@ -70,5 +70,59 @@
     "first_seen": "2026-11-30T04:00:51.426Z",
     "last_updated": "2026-11-30T04:00:51.426Z",
     "published": "2026-11-30T03:19Z"
+  },
+  {
+    "url": "https://toska.bearblog.dev/when-friends-change/",
+    "title": "When friends change",
+    "author": "https://toska.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-11-30T05:00:51.187Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
+    "published": "2026-11-30T04:28Z"
+  },
+  {
+    "url": "https://notes.seantaylor.work/world-building-is-the-business/",
+    "title": "World Building Is the Business",
+    "author": "https://notes.seantaylor.work",
+    "toasts": 3,
+    "first_seen": "2026-11-30T05:00:51.187Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
+    "published": "2026-11-30T04:00Z"
+  },
+  {
+    "url": "https://jdtorian.com/no-books-at-gigs-right/",
+    "title": "No Books at Gigs, Right?",
+    "author": "https://jdtorian.com",
+    "toasts": 3,
+    "first_seen": "2026-11-30T05:00:51.187Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
+    "published": "2026-11-30T03:59Z"
+  },
+  {
+    "url": "https://hilanderrpgs.bearblog.dev/the-gnome-game/",
+    "title": "The Gnome Game",
+    "author": "https://hilanderrpgs.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-11-30T05:00:51.187Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
+    "published": "2026-11-30T03:38Z"
+  },
+  {
+    "url": "https://blog.billytoledo.com/unemployed/",
+    "title": "unemployed",
+    "author": "https://blog.billytoledo.com",
+    "toasts": 2,
+    "first_seen": "2026-11-30T05:00:51.187Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
+    "published": "2026-11-30T03:48Z"
+  },
+  {
+    "url": "https://epistemio.bearblog.dev/y-si-empiezo-a-escribir/",
+    "title": "Y si empiezo a escribir",
+    "author": "https://epistemio.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T05:00:51.187Z",
+    "last_updated": "2026-11-30T05:00:51.187Z",
+    "published": "2026-11-30T03:47Z"
   }
 ]
