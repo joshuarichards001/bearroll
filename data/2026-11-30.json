@@ -52,5 +52,23 @@
     "first_seen": "2026-11-30T03:00:51.397Z",
     "last_updated": "2026-11-30T03:00:51.397Z",
     "published": "2026-11-30T02:14Z"
+  },
+  {
+    "url": "https://garnet.bearblog.dev/vomit/",
+    "title": "vomit",
+    "author": "https://garnet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T04:00:51.426Z",
+    "last_updated": "2026-11-30T04:00:51.426Z",
+    "published": "2026-11-30T03:24Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/i-missed-all-the-earthquakes-in-la/",
+    "title": "I missed all the earthquakes in LA",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 2,
+    "first_seen": "2026-11-30T04:00:51.426Z",
+    "last_updated": "2026-11-30T04:00:51.426Z",
+    "published": "2026-11-30T03:19Z"
   }
 ]

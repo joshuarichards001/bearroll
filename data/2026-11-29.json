@@ -111,9 +111,9 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
     "title": "My Single Digit Readership",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 32,
+    "toasts": 33,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-30T03:00:51.397Z",
+    "last_updated": "2026-11-30T04:00:51.426Z",
     "published": "2026-11-29T05:50Z"
   },
   {
@@ -579,9 +579,9 @@
     "url": "https://coreyblogs.com/one-of-the-loveliest-blog-comments-hes-ever-received/",
     "title": "...one of the loveliest blog comments he's ever received.",
     "author": "https://coreyblogs.com",
-    "toasts": 17,
+    "toasts": 18,
     "first_seen": "2026-11-29T20:00:51.334Z",
-    "last_updated": "2026-11-30T03:00:51.397Z",
+    "last_updated": "2026-11-30T04:00:51.426Z",
     "published": "2026-11-29T18:46Z"
   },
   {
@@ -790,5 +790,14 @@
     "first_seen": "2026-11-30T00:00:51.189Z",
     "last_updated": "2026-11-30T00:00:51.189Z",
     "published": "2026-11-29T20:03Z"
+  },
+  {
+    "url": "https://olu.online/weeknotes-74/",
+    "title": "weeknotes #74",
+    "author": "https://olu.online",
+    "toasts": 2,
+    "first_seen": "2026-11-30T04:00:51.426Z",
+    "last_updated": "2026-11-30T04:00:51.426Z",
+    "published": "2026-11-29T22:44Z"
   }
 ]
