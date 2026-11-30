@@ -75,9 +75,9 @@
     "url": "https://toska.bearblog.dev/when-friends-change/",
     "title": "When friends change",
     "author": "https://toska.bearblog.dev",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-11-30T05:00:51.187Z",
-    "last_updated": "2026-11-30T05:00:51.187Z",
+    "last_updated": "2026-11-30T06:00:51.310Z",
     "published": "2026-11-30T04:28Z"
   },
   {
@@ -124,5 +124,41 @@
     "first_seen": "2026-11-30T05:00:51.187Z",
     "last_updated": "2026-11-30T05:00:51.187Z",
     "published": "2026-11-30T03:47Z"
+  },
+  {
+    "url": "https://zeina.bearblog.dev/week-48-2026/",
+    "title": "Week 48, 2026: Moving week",
+    "author": "https://zeina.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-11-30T06:00:51.310Z",
+    "last_updated": "2026-11-30T06:00:51.310Z",
+    "published": "2026-11-30T05:21Z"
+  },
+  {
+    "url": "https://eyesonme.bearblog.dev/ranting-about-equality/",
+    "title": "ranting about equality",
+    "author": "https://eyesonme.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T06:00:51.310Z",
+    "last_updated": "2026-11-30T06:00:51.310Z",
+    "published": "2026-11-30T05:30Z"
+  },
+  {
+    "url": "https://betterblurry.bearblog.dev/frog-or-honey-comb/",
+    "title": "Worm? or Honey Comb",
+    "author": "https://betterblurry.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T06:00:51.310Z",
+    "last_updated": "2026-11-30T06:00:51.310Z",
+    "published": "2026-11-30T05:24Z"
+  },
+  {
+    "url": "https://nostalgia.bearblog.dev/affluent-anxiety/",
+    "title": "越富裕的人焦虑的理由越离谱",
+    "author": "https://nostalgia.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T06:00:51.310Z",
+    "last_updated": "2026-11-30T06:00:51.310Z",
+    "published": "2026-11-30T05:17Z"
   }
 ]
