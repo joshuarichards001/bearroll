@@ -48,9 +48,9 @@
     "url": "https://dear-ciara.bearblog.dev/colours/",
     "title": "colours",
     "author": "https://dear-ciara.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-30T03:00:51.397Z",
-    "last_updated": "2026-11-30T09:00:51.225Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
     "published": "2026-11-30T02:14Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://toska.bearblog.dev/when-friends-change/",
     "title": "When friends change",
     "author": "https://toska.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-11-30T05:00:51.187Z",
-    "last_updated": "2026-11-30T12:00:51.253Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
     "published": "2026-11-30T04:28Z"
   },
   {
@@ -228,9 +228,9 @@
     "url": "https://blog.avas.space/rosebudthorn-nov26/",
     "title": "rose ▪ bud ▪ thorn - november 2026",
     "author": "https://blog.avas.space",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-30T10:00:51.306Z",
-    "last_updated": "2026-11-30T10:00:51.306Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
     "published": "2026-11-30T08:30Z"
   },
   {
@@ -340,5 +340,68 @@
     "first_seen": "2026-11-30T14:00:51.237Z",
     "last_updated": "2026-11-30T14:00:51.237Z",
     "published": "2026-11-30T09:59Z"
+  },
+  {
+    "url": "https://womanyellsat.cloud/eusocial-technologies/",
+    "title": "Eusocial Technologies",
+    "author": "https://womanyellsat.cloud",
+    "toasts": 6,
+    "first_seen": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
+    "published": "2026-11-30T13:47Z"
+  },
+  {
+    "url": "https://ordinarythings.org/being-a-hopeful-skeptic/",
+    "title": "Being a Hopeful Skeptic",
+    "author": "https://ordinarythings.org",
+    "toasts": 5,
+    "first_seen": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
+    "published": "2026-11-30T13:37Z"
+  },
+  {
+    "url": "https://qmf.bearblog.dev/40-arskalas/",
+    "title": "Håller tummarna för ett väldigt vasst 40-årskalas",
+    "author": "https://qmf.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
+    "published": "2026-11-30T14:23Z"
+  },
+  {
+    "url": "https://goyavoyage.bearblog.dev/pokemon-girls/",
+    "title": "Pokémon girls",
+    "author": "https://goyavoyage.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
+    "published": "2026-11-30T14:46Z"
+  },
+  {
+    "url": "https://coreyblogs.com/a-weekend-of-quiet-catch-ups-and-a-christmas-tree/",
+    "title": "...a weekend of quiet, catch-ups, and a Christmas tree.",
+    "author": "https://coreyblogs.com",
+    "toasts": 2,
+    "first_seen": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
+    "published": "2026-11-30T14:45Z"
+  },
+  {
+    "url": "https://explicatingelle.bearblog.dev/a-scared-16-year-old-lawrence-vs-zada/",
+    "title": "A Scared 16-Year-Old: Lawrence Vs. Zada",
+    "author": "https://explicatingelle.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
+    "published": "2026-11-30T14:30Z"
+  },
+  {
+    "url": "https://keeperoflore.com/conflagration-verse-2/",
+    "title": "Conflagration Verse 2",
+    "author": "https://keeperoflore.com",
+    "toasts": 2,
+    "first_seen": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T15:00:51.237Z",
+    "published": "2026-11-30T14:24Z"
   }
 ]
