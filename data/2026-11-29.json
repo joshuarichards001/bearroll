@@ -111,9 +111,9 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership/",
     "title": "My Single Digit Readership",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 50,
+    "toasts": 52,
     "first_seen": "2026-11-29T07:00:51.355Z",
-    "last_updated": "2026-11-30T16:00:51.242Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-29T05:50Z"
   },
   {
@@ -570,9 +570,9 @@
     "url": "https://thecynicalnerd.bearblog.dev/my-ai-can-say-bless-you-id-also-like-to-work/",
     "title": "My AI Can Say “Bless You.” I’d Also Like to Work.",
     "author": "https://thecynicalnerd.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-11-29T20:00:51.334Z",
-    "last_updated": "2026-11-29T21:00:51.379Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-29T19:26Z"
   },
   {
@@ -606,9 +606,9 @@
     "url": "https://kami.bearblog.dev/i-made-a-blog-that-only-lets-you-view-a-single-random-post/",
     "title": "I made a blog that only lets you view a single, random post",
     "author": "https://kami.bearblog.dev",
-    "toasts": 23,
+    "toasts": 24,
     "first_seen": "2026-11-29T20:00:51.334Z",
-    "last_updated": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-29T18:15Z"
   },
   {
@@ -642,9 +642,9 @@
     "url": "https://skuka.online/ai-written-script-vs-my-script/",
     "title": "ai-written script vs my script",
     "author": "https://skuka.online",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-11-29T21:00:51.379Z",
-    "last_updated": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-29T20:05Z"
   },
   {
@@ -826,5 +826,14 @@
     "first_seen": "2026-11-30T12:00:51.253Z",
     "last_updated": "2026-11-30T16:00:51.242Z",
     "published": "2026-11-29T21:45Z"
+  },
+  {
+    "url": "https://igorstechnoclub.com/great-things-we-did-in-2026/",
+    "title": "Great Things We Did in 2026",
+    "author": "https://igorstechnoclub.com",
+    "toasts": 3,
+    "first_seen": "2026-11-30T17:00:51.299Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
+    "published": "2026-11-29T22:36Z"
   }
 ]

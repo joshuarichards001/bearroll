@@ -66,9 +66,9 @@
     "url": "https://blog.lauramichet.com/i-missed-all-the-earthquakes-in-la/",
     "title": "I missed all the earthquakes in LA",
     "author": "https://blog.lauramichet.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-30T04:00:51.426Z",
-    "last_updated": "2026-11-30T04:00:51.426Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-30T03:19Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://dead-internet.bearblog.dev/do-you-know-who-i-am/",
     "title": "Do you know who I am?",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-30T09:00:51.225Z",
-    "last_updated": "2026-11-30T11:00:51.235Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-30T03:40Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://itsme.bearblog.dev/the-moon-is-a-great-place-for-a-data-centre/",
     "title": "The moon is a great place for a data centre.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-11-30T14:00:51.237Z",
-    "last_updated": "2026-11-30T16:00:51.242Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-30T13:22Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://ordinarythings.org/being-a-hopeful-skeptic/",
     "title": "Being a Hopeful Skeptic",
     "author": "https://ordinarythings.org",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-11-30T15:00:51.237Z",
-    "last_updated": "2026-11-30T15:00:51.237Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-30T13:37Z"
   },
   {
@@ -435,9 +435,18 @@
     "url": "https://insidetherift.bearblog.dev/dailyface/",
     "title": "Um rosto por dia",
     "author": "https://insidetherift.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-30T16:00:51.242Z",
-    "last_updated": "2026-11-30T16:00:51.242Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
     "published": "2026-11-30T14:17Z"
+  },
+  {
+    "url": "https://volu.bearblog.dev/la-pile-novembre-2026/",
+    "title": "La Pile - Novembre 2026",
+    "author": "https://volu.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T17:00:51.299Z",
+    "last_updated": "2026-11-30T17:00:51.299Z",
+    "published": "2026-11-30T15:34Z"
   }
 ]
