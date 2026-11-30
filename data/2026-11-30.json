@@ -165,9 +165,9 @@
     "url": "https://thelearningloop.bearblog.dev/discovering-not-inventing-myself/",
     "title": "Discovering, not inventing myself",
     "author": "https://thelearningloop.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-30T07:00:51.334Z",
-    "last_updated": "2026-11-30T11:00:51.235Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
     "published": "2026-11-30T06:14Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://emma.bearblog.dev/the-term-slop/",
     "title": "We really should call it 'slop' when we see it",
     "author": "https://emma.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-11-30T09:00:51.225Z",
-    "last_updated": "2026-11-30T12:00:51.253Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
     "published": "2026-11-30T08:05Z"
   },
   {
@@ -219,9 +219,9 @@
     "url": "https://livingkindfully.bearblog.dev/my-single-digit-readership-follow-up-thank-you/",
     "title": "My Single Digit Readership Follow Up | Thank You",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-11-30T10:00:51.306Z",
-    "last_updated": "2026-11-30T12:00:51.253Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
     "published": "2026-11-30T09:09Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://paratexto.net/espana-el-triunfo-de-la-estupidez/",
     "title": "España: el triunfo de la estupidez",
     "author": "https://paratexto.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-30T12:00:51.253Z",
-    "last_updated": "2026-11-30T12:00:51.253Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
     "published": "2026-11-30T11:20Z"
   },
   {
@@ -264,9 +264,81 @@
     "url": "https://nburchett.com/the-town-where-its-always-sunday/",
     "title": "The Town Where It's Always Sunday",
     "author": "https://nburchett.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-30T13:00:51.315Z",
-    "last_updated": "2026-11-30T13:00:51.315Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
     "published": "2026-11-30T13:00Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/the-moon-is-a-great-place-for-a-data-centre/",
+    "title": "The moon is a great place for a data centre.",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 6,
+    "first_seen": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
+    "published": "2026-11-30T13:22Z"
+  },
+  {
+    "url": "https://benfattori.com/upcast-and-avx2/",
+    "title": "UPCAST and AVX2",
+    "author": "https://benfattori.com",
+    "toasts": 5,
+    "first_seen": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
+    "published": "2026-11-30T13:07Z"
+  },
+  {
+    "url": "https://theashesofphoenix.com/the-point-v020-punkt-v020/",
+    "title": "The point v0.2.0 [Punkt v0.2.0]",
+    "author": "https://theashesofphoenix.com",
+    "toasts": 2,
+    "first_seen": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
+    "published": "2026-11-30T13:19Z"
+  },
+  {
+    "url": "https://robertbirming.com/watching/",
+    "title": "Watching",
+    "author": "https://robertbirming.com",
+    "toasts": 2,
+    "first_seen": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
+    "published": "2026-11-30T12:59Z"
+  },
+  {
+    "url": "https://etan.bearblog.dev/what-should-be-the-goal-in-which-your-activity-comes-to-rest-the-way-of-chuang-tzu-thomas-merton/",
+    "title": "\"What should be the goal in which your activity comes to rest?\" - The Way of Chuang Tzu - Thomas Merton",
+    "author": "https://etan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
+    "published": "2026-11-30T12:30Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/we-had-always-assumed-encryption-will-be-broken/",
+    "title": "We Had Always Assumed Encryption Will Be Broken",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
+    "published": "2026-11-30T12:02Z"
+  },
+  {
+    "url": "https://neutrinoblu.bearblog.dev/written-on-the-last-day-of-november-2026/",
+    "title": "written on the last day of November, 2026",
+    "author": "https://neutrinoblu.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
+    "published": "2026-11-30T11:16Z"
+  },
+  {
+    "url": "https://www.eremosuk.com/flee-be-silent-pray/",
+    "title": "flee, be silent, pray - 2nd day of advent",
+    "author": "https://www.eremosuk.com",
+    "toasts": 2,
+    "first_seen": "2026-11-30T14:00:51.237Z",
+    "last_updated": "2026-11-30T14:00:51.237Z",
+    "published": "2026-11-30T09:59Z"
   }
 ]
