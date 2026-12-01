@@ -57,9 +57,9 @@
     "url": "https://rnotte.art/it-has-never-been-easierharder-to-be-an-artist/",
     "title": "it has never been (easier/harder) to be an artist",
     "author": "https://rnotte.art",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-01T03:00:51.428Z",
-    "last_updated": "2026-12-01T03:00:51.428Z",
+    "last_updated": "2026-12-01T05:00:51.335Z",
     "published": "2026-12-01T02:47Z"
   },
   {
@@ -79,5 +79,41 @@
     "first_seen": "2026-12-01T04:00:51.429Z",
     "last_updated": "2026-12-01T04:00:51.429Z",
     "published": "2026-12-01T01:46Z"
+  },
+  {
+    "url": "https://string.bearblog.dev/when-forces-interact/",
+    "title": "When Forces Interact",
+    "author": "https://string.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-01T05:00:51.335Z",
+    "last_updated": "2026-12-01T05:00:51.335Z",
+    "published": "2026-12-01T03:59Z"
+  },
+  {
+    "url": "https://dead-internet.bearblog.dev/think-claude-think/",
+    "title": "Think Claude THINK",
+    "author": "https://dead-internet.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-01T05:00:51.335Z",
+    "last_updated": "2026-12-01T05:00:51.335Z",
+    "published": "2026-12-01T03:31Z"
+  },
+  {
+    "url": "https://brackish-draught.bearblog.dev/design-diary-new-announcements-and-ennies-emporium-reflections/",
+    "title": "Design Diary: New Announcements and Ennies Emporium Reflections",
+    "author": "https://brackish-draught.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T05:00:51.335Z",
+    "last_updated": "2026-12-01T05:00:51.335Z",
+    "published": "2026-12-01T04:48Z"
+  },
+  {
+    "url": "https://string.bearblog.dev/spark-extinguishing/",
+    "title": "spark extinguishing",
+    "author": "https://string.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T05:00:51.335Z",
+    "last_updated": "2026-12-01T05:00:51.335Z",
+    "published": "2026-12-01T04:02Z"
   }
 ]
