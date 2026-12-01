@@ -156,9 +156,9 @@
     "url": "https://folkmoss.bearblog.dev/the-end-of-grief/",
     "title": "The end of grief",
     "author": "https://folkmoss.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-01T07:00:51.209Z",
-    "last_updated": "2026-12-01T14:00:51.315Z",
+    "last_updated": "2026-12-01T15:00:51.311Z",
     "published": "2026-12-01T06:59Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://khoaly.xyz/re-one-of-the-loveliest-blog-comments-hes-ever-received/",
     "title": "Re: ...one of the loveliest blog comments he's ever received.",
     "author": "https://khoaly.xyz",
-    "toasts": 4,
+    "toasts": 7,
     "first_seen": "2026-12-01T09:00:51.340Z",
-    "last_updated": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T15:00:51.311Z",
     "published": "2026-12-01T04:49Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://unturnedhovel.bearblog.dev/from-gods-hand-a-troika-homehack-for-the-elder-scrolls-iii-morrowind/",
     "title": "From God's Hand: A Troika! Homehack for The Elder Scrolls III Morrowind",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-01T14:00:51.315Z",
-    "last_updated": "2026-12-01T14:00:51.315Z",
+    "last_updated": "2026-12-01T15:00:51.311Z",
     "published": "2026-12-01T13:20Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://rickw.bearblog.dev/working-on-a-novel-with-claude/",
     "title": "Working on a Novel with Claude",
     "author": "https://rickw.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-01T14:00:51.315Z",
-    "last_updated": "2026-12-01T14:00:51.315Z",
+    "last_updated": "2026-12-01T15:00:51.311Z",
     "published": "2026-12-01T13:02Z"
   },
   {
@@ -439,5 +439,41 @@
     "first_seen": "2026-12-01T14:00:51.315Z",
     "last_updated": "2026-12-01T14:00:51.315Z",
     "published": "2026-12-01T12:30Z"
+  },
+  {
+    "url": "https://coreyblogs.com/a-question-for-bear-blog-are-you-a-good-packer/",
+    "title": "...a question for Bear Blog: are you a good packer?",
+    "author": "https://coreyblogs.com",
+    "toasts": 2,
+    "first_seen": "2026-12-01T15:00:51.311Z",
+    "last_updated": "2026-12-01T15:00:51.311Z",
+    "published": "2026-12-01T14:38Z"
+  },
+  {
+    "url": "https://kangminsuk.com/the-days-of-wooreenoon/",
+    "title": "새로운 웹사이트: The Days of 우리는",
+    "author": "https://kangminsuk.com",
+    "toasts": 2,
+    "first_seen": "2026-12-01T15:00:51.311Z",
+    "last_updated": "2026-12-01T15:00:51.311Z",
+    "published": "2026-12-01T14:27Z"
+  },
+  {
+    "url": "https://blog.bentyrer.uk/why-does-microsoft-host-the-tools-used-to-pirate-its-own-software/",
+    "title": "Why does Microsoft host the tools used to pirate its own software? I asked the developers.",
+    "author": "https://blog.bentyrer.uk",
+    "toasts": 2,
+    "first_seen": "2026-12-01T15:00:51.311Z",
+    "last_updated": "2026-12-01T15:00:51.311Z",
+    "published": "2026-12-01T13:48Z"
+  },
+  {
+    "url": "https://bencology.bearblog.dev/counting-collembola/",
+    "title": "Four methods to count Collembola",
+    "author": "https://bencology.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T15:00:51.311Z",
+    "last_updated": "2026-12-01T15:00:51.311Z",
+    "published": "2026-12-01T13:36Z"
   }
 ]
