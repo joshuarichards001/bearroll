@@ -3,9 +3,9 @@
     "url": "https://seasons.bearblog.dev/20-goals-in-25-weeks-progress/",
     "title": "20 Goals in 25 Weeks Progress",
     "author": "https://seasons.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-01T01:00:51.288Z",
-    "last_updated": "2026-12-01T02:00:51.445Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T00:13Z"
   },
   {
@@ -48,18 +48,18 @@
     "url": "https://afterstan.bearblog.dev/brendas-birthday/",
     "title": "Brenda's birthday",
     "author": "https://afterstan.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-01T03:00:51.428Z",
-    "last_updated": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T02:20Z"
   },
   {
     "url": "https://rnotte.art/it-has-never-been-easierharder-to-be-an-artist/",
     "title": "it has never been (easier/harder) to be an artist",
     "author": "https://rnotte.art",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-01T03:00:51.428Z",
-    "last_updated": "2026-12-01T08:00:51.218Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T02:47Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://string.bearblog.dev/spark-extinguishing/",
     "title": "spark extinguishing",
     "author": "https://string.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-01T05:00:51.335Z",
-    "last_updated": "2026-12-01T07:00:51.209Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T04:02Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://perfumeandletters.bearblog.dev/call-it-what-you-want/",
     "title": "call it what you want",
     "author": "https://perfumeandletters.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-01T06:00:51.221Z",
-    "last_updated": "2026-12-01T10:00:51.700Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T05:11Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://folkmoss.bearblog.dev/the-end-of-grief/",
     "title": "The end of grief",
     "author": "https://folkmoss.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-01T07:00:51.209Z",
-    "last_updated": "2026-12-01T09:00:51.340Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T06:59Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://khoaly.xyz/re-one-of-the-loveliest-blog-comments-hes-ever-received/",
     "title": "Re: ...one of the loveliest blog comments he's ever received.",
     "author": "https://khoaly.xyz",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-01T09:00:51.340Z",
-    "last_updated": "2026-12-01T09:00:51.340Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T04:49Z"
   },
   {
@@ -219,27 +219,27 @@
     "url": "https://pri7am.bearblog.dev/prime-video-ad-muter/",
     "title": "I taught my TV to mute Prime Video ads",
     "author": "https://pri7am.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-01T10:00:51.700Z",
-    "last_updated": "2026-12-01T10:00:51.700Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T09:08Z"
   },
   {
     "url": "https://blog.dessy.me/my-blogging-dashboard/",
     "title": "How I publish my posts using the new Bear Blog API",
     "author": "https://blog.dessy.me",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-01T10:00:51.700Z",
-    "last_updated": "2026-12-01T10:00:51.700Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T09:28Z"
   },
   {
     "url": "https://pri7am.bearblog.dev/why-bear-blog/",
     "title": "Why I write on Bear Blog",
     "author": "https://pri7am.bearblog.dev",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-01T10:00:51.700Z",
-    "last_updated": "2026-12-01T10:00:51.700Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T08:24Z"
   },
   {
@@ -268,5 +268,59 @@
     "first_seen": "2026-12-01T10:00:51.700Z",
     "last_updated": "2026-12-01T10:00:51.700Z",
     "published": "2026-12-01T09:31Z"
+  },
+  {
+    "url": "https://sekar.web.id/jv-warisan-seko-methik-pete/",
+    "title": "[JV] Warisan seko Methik Pete",
+    "author": "https://sekar.web.id",
+    "toasts": 5,
+    "first_seen": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
+    "published": "2026-12-01T10:22Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/blogging-advent/",
+    "title": "hello december! let's go!",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
+    "published": "2026-12-01T09:59Z"
+  },
+  {
+    "url": "https://chupacabra.bearblog.dev/deleted-my-tumblr-to-combat-two-addictions/",
+    "title": "Deleted my Tumblr to combat two addictions",
+    "author": "https://chupacabra.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
+    "published": "2026-12-01T02:02Z"
+  },
+  {
+    "url": "https://danielducharmelectures.net/emmanuelle-pierrot-la-version-qui-ninteresse-personne/",
+    "title": "Emmanuelle Pierrot - La version qui n'intéresse personne",
+    "author": "https://danielducharmelectures.net",
+    "toasts": 2,
+    "first_seen": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
+    "published": "2026-12-01T11:00Z"
+  },
+  {
+    "url": "https://blogdoth.bearblog.dev/vem-verao/",
+    "title": "Vem, verão.",
+    "author": "https://blogdoth.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
+    "published": "2026-12-01T10:39Z"
+  },
+  {
+    "url": "https://killingmythscom.bearblog.dev/war-a-million-corpses-vs-crayons/",
+    "title": "War: A Million Corpses vs. Crayons",
+    "author": "https://killingmythscom.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T11:00:51.223Z",
+    "published": "2026-12-01T10:26Z"
   }
 ]
