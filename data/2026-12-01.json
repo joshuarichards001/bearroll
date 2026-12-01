@@ -57,9 +57,9 @@
     "url": "https://rnotte.art/it-has-never-been-easierharder-to-be-an-artist/",
     "title": "it has never been (easier/harder) to be an artist",
     "author": "https://rnotte.art",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-01T03:00:51.428Z",
-    "last_updated": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T07:00:51.209Z",
     "published": "2026-12-01T02:47Z"
   },
   {
@@ -102,18 +102,18 @@
     "url": "https://brackish-draught.bearblog.dev/design-diary-new-announcements-and-ennies-emporium-reflections/",
     "title": "Design Diary: New Announcements and Ennies Emporium Reflections",
     "author": "https://brackish-draught.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-01T05:00:51.335Z",
-    "last_updated": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T07:00:51.209Z",
     "published": "2026-12-01T04:48Z"
   },
   {
     "url": "https://string.bearblog.dev/spark-extinguishing/",
     "title": "spark extinguishing",
     "author": "https://string.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-01T05:00:51.335Z",
-    "last_updated": "2026-12-01T05:00:51.335Z",
+    "last_updated": "2026-12-01T07:00:51.209Z",
     "published": "2026-12-01T04:02Z"
   },
   {
@@ -129,18 +129,18 @@
     "url": "https://perfumeandletters.bearblog.dev/call-it-what-you-want/",
     "title": "call it what you want",
     "author": "https://perfumeandletters.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-01T06:00:51.221Z",
-    "last_updated": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T07:00:51.209Z",
     "published": "2026-12-01T05:11Z"
   },
   {
     "url": "https://jetgirl.art/the-disposable-women-of-dragon-ball/",
     "title": "The Disposable Women of Dragon Ball",
     "author": "https://jetgirl.art",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-01T06:00:51.221Z",
-    "last_updated": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T07:00:51.209Z",
     "published": "2026-12-01T05:19Z"
   },
   {
@@ -151,5 +151,23 @@
     "first_seen": "2026-12-01T06:00:51.221Z",
     "last_updated": "2026-12-01T06:00:51.221Z",
     "published": "2026-12-01T05:04Z"
+  },
+  {
+    "url": "https://folkmoss.bearblog.dev/the-end-of-grief/",
+    "title": "The end of grief",
+    "author": "https://folkmoss.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-01T07:00:51.209Z",
+    "last_updated": "2026-12-01T07:00:51.209Z",
+    "published": "2026-12-01T06:59Z"
+  },
+  {
+    "url": "https://white-ceiling.bearblog.dev/9475/",
+    "title": "靈性與學術",
+    "author": "https://white-ceiling.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-01T07:00:51.209Z",
+    "last_updated": "2026-12-01T07:00:51.209Z",
+    "published": "2026-12-01T06:05Z"
   }
 ]
