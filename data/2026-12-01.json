@@ -156,9 +156,9 @@
     "url": "https://folkmoss.bearblog.dev/the-end-of-grief/",
     "title": "The end of grief",
     "author": "https://folkmoss.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-01T07:00:51.209Z",
-    "last_updated": "2026-12-01T07:00:51.209Z",
+    "last_updated": "2026-12-01T09:00:51.340Z",
     "published": "2026-12-01T06:59Z"
   },
   {
@@ -169,5 +169,50 @@
     "first_seen": "2026-12-01T07:00:51.209Z",
     "last_updated": "2026-12-01T07:00:51.209Z",
     "published": "2026-12-01T06:05Z"
+  },
+  {
+    "url": "https://combatdavey.net/november-30-2026/",
+    "title": "november 30 end",
+    "author": "https://combatdavey.net",
+    "toasts": 5,
+    "first_seen": "2026-12-01T09:00:51.340Z",
+    "last_updated": "2026-12-01T09:00:51.340Z",
+    "published": "2026-12-01T04:59Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/want-to-see-something-terrible/",
+    "title": "Want to see something terrible?",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 3,
+    "first_seen": "2026-12-01T09:00:51.340Z",
+    "last_updated": "2026-12-01T09:00:51.340Z",
+    "published": "2026-12-01T07:10Z"
+  },
+  {
+    "url": "https://khoaly.xyz/re-one-of-the-loveliest-blog-comments-hes-ever-received/",
+    "title": "Re: ...one of the loveliest blog comments he's ever received.",
+    "author": "https://khoaly.xyz",
+    "toasts": 3,
+    "first_seen": "2026-12-01T09:00:51.340Z",
+    "last_updated": "2026-12-01T09:00:51.340Z",
+    "published": "2026-12-01T04:49Z"
+  },
+  {
+    "url": "https://jpwrites.bearblog.dev/you-can-grip-everything/",
+    "title": "You Can Grip Everything",
+    "author": "https://jpwrites.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T09:00:51.340Z",
+    "last_updated": "2026-12-01T09:00:51.340Z",
+    "published": "2026-12-01T08:30Z"
+  },
+  {
+    "url": "https://pri7am.bearblog.dev/local-ai-chat-ollama-open-webui/",
+    "title": "Your own ChatGPT, offline: Ollama + Open WebUI",
+    "author": "https://pri7am.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T09:00:51.340Z",
+    "last_updated": "2026-12-01T09:00:51.340Z",
+    "published": "2026-12-01T07:58Z"
   }
 ]
