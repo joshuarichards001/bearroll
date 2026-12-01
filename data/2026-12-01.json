@@ -327,9 +327,9 @@
     "url": "https://monogatarimono.ink/the-night-burns-honest/",
     "title": "The Night Burns Honest",
     "author": "https://monogatarimono.ink",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-01T12:00:51.321Z",
-    "last_updated": "2026-12-01T12:00:51.321Z",
+    "last_updated": "2026-12-01T13:00:51.270Z",
     "published": "2026-12-01T11:48Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://logs.bearblog.dev/saudades-do-verao/",
     "title": "Saudades do verão",
     "author": "https://logs.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-01T12:00:51.321Z",
-    "last_updated": "2026-12-01T12:00:51.321Z",
+    "last_updated": "2026-12-01T13:00:51.270Z",
     "published": "2026-12-01T10:58Z"
   },
   {
@@ -367,5 +367,14 @@
     "first_seen": "2026-12-01T12:00:51.321Z",
     "last_updated": "2026-12-01T12:00:51.321Z",
     "published": "2026-12-01T11:26Z"
+  },
+  {
+    "url": "https://monogatarimono.ink/the-hands-that-healed-me/",
+    "title": "The Hands That Healed Me",
+    "author": "https://monogatarimono.ink",
+    "toasts": 5,
+    "first_seen": "2026-12-01T13:00:51.270Z",
+    "last_updated": "2026-12-01T13:00:51.270Z",
+    "published": "2026-12-01T12:01Z"
   }
 ]
