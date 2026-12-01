@@ -48,18 +48,18 @@
     "url": "https://afterstan.bearblog.dev/brendas-birthday/",
     "title": "Brenda's birthday",
     "author": "https://afterstan.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-01T03:00:51.428Z",
-    "last_updated": "2026-12-01T03:00:51.428Z",
+    "last_updated": "2026-12-01T06:00:51.221Z",
     "published": "2026-12-01T02:20Z"
   },
   {
     "url": "https://rnotte.art/it-has-never-been-easierharder-to-be-an-artist/",
     "title": "it has never been (easier/harder) to be an artist",
     "author": "https://rnotte.art",
-    "toasts": 3,
+    "toasts": 6,
     "first_seen": "2026-12-01T03:00:51.428Z",
-    "last_updated": "2026-12-01T05:00:51.335Z",
+    "last_updated": "2026-12-01T06:00:51.221Z",
     "published": "2026-12-01T02:47Z"
   },
   {
@@ -102,9 +102,9 @@
     "url": "https://brackish-draught.bearblog.dev/design-diary-new-announcements-and-ennies-emporium-reflections/",
     "title": "Design Diary: New Announcements and Ennies Emporium Reflections",
     "author": "https://brackish-draught.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-01T05:00:51.335Z",
-    "last_updated": "2026-12-01T05:00:51.335Z",
+    "last_updated": "2026-12-01T06:00:51.221Z",
     "published": "2026-12-01T04:48Z"
   },
   {
@@ -115,5 +115,41 @@
     "first_seen": "2026-12-01T05:00:51.335Z",
     "last_updated": "2026-12-01T05:00:51.335Z",
     "published": "2026-12-01T04:02Z"
+  },
+  {
+    "url": "https://vishalblog.bearblog.dev/mr-simon-firth/",
+    "title": "Mr. Simon Firth",
+    "author": "https://vishalblog.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T06:00:51.221Z",
+    "published": "2026-12-01T04:51Z"
+  },
+  {
+    "url": "https://perfumeandletters.bearblog.dev/call-it-what-you-want/",
+    "title": "call it what you want",
+    "author": "https://perfumeandletters.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T06:00:51.221Z",
+    "published": "2026-12-01T05:11Z"
+  },
+  {
+    "url": "https://jetgirl.art/the-disposable-women-of-dragon-ball/",
+    "title": "The Disposable Women of Dragon Ball",
+    "author": "https://jetgirl.art",
+    "toasts": 2,
+    "first_seen": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T06:00:51.221Z",
+    "published": "2026-12-01T05:19Z"
+  },
+  {
+    "url": "https://homebuddy.bearblog.dev/good-days-ahead-for-india/",
+    "title": "Good days ahead for India",
+    "author": "https://homebuddy.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T06:00:51.221Z",
+    "last_updated": "2026-12-01T06:00:51.221Z",
+    "published": "2026-12-01T05:04Z"
   }
 ]
