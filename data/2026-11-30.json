@@ -273,9 +273,9 @@
     "url": "https://itsme.bearblog.dev/the-moon-is-a-great-place-for-a-data-centre/",
     "title": "The moon is a great place for a data centre.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 18,
+    "toasts": 20,
     "first_seen": "2026-11-30T14:00:51.237Z",
-    "last_updated": "2026-12-01T00:00:51.930Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
     "published": "2026-11-30T13:22Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://womanyellsat.cloud/eusocial-technologies/",
     "title": "Eusocial Technologies",
     "author": "https://womanyellsat.cloud",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-11-30T15:00:51.237Z",
-    "last_updated": "2026-11-30T16:00:51.242Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
     "published": "2026-11-30T13:47Z"
   },
   {
@@ -687,9 +687,9 @@
     "url": "https://robertbirming.com/blogging-hell-ride/",
     "title": "Blogging is a hell of a ride",
     "author": "https://robertbirming.com",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2026-11-30T22:00:51.227Z",
-    "last_updated": "2026-12-01T00:00:51.930Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
     "published": "2026-11-30T21:12Z"
   },
   {
@@ -750,9 +750,9 @@
     "url": "https://ambers.blog/once-upon-a-november-in-dahab-egypt/",
     "title": "Once upon a November, in a cozy coastal town in Egypt.",
     "author": "https://ambers.blog",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-11-30T23:00:51.354Z",
-    "last_updated": "2026-11-30T23:00:51.354Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
     "published": "2026-11-30T22:29Z"
   },
   {
@@ -777,18 +777,18 @@
     "url": "https://jollyanchorblog.bearblog.dev/first-day-doneeee/",
     "title": "first day doneeee",
     "author": "https://jollyanchorblog.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-01T00:00:51.930Z",
-    "last_updated": "2026-12-01T00:00:51.930Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
     "published": "2026-11-30T23:28Z"
   },
   {
     "url": "https://alieniloquy.bearblog.dev/ups-and-downs-and-the-importance-of-noticing-each-other/",
     "title": "Ups and downs, and the importance of noticing each other.",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-01T00:00:51.930Z",
-    "last_updated": "2026-12-01T00:00:51.930Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
     "published": "2026-11-30T23:20Z"
   },
   {
@@ -799,5 +799,32 @@
     "first_seen": "2026-12-01T00:00:51.930Z",
     "last_updated": "2026-12-01T00:00:51.930Z",
     "published": "2026-11-30T23:03Z"
+  },
+  {
+    "url": "https://thehourisblue.com/italo-calvino-and-the-passing-of-an-afternoon/",
+    "title": "Italo Calvino and the Passing of an Afternoon",
+    "author": "https://thehourisblue.com",
+    "toasts": 3,
+    "first_seen": "2026-12-01T01:00:51.288Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
+    "published": "2026-11-30T23:14Z"
+  },
+  {
+    "url": "https://nayakim.bearblog.dev/the-most-random-things-i-researched/",
+    "title": "The most random things I researched",
+    "author": "https://nayakim.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T01:00:51.288Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
+    "published": "2026-11-30T23:44Z"
+  },
+  {
+    "url": "https://nayakim.bearblog.dev/how-to-believe-in-yourself-completely/",
+    "title": "How to believe in yourself completely?",
+    "author": "https://nayakim.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T01:00:51.288Z",
+    "last_updated": "2026-12-01T01:00:51.288Z",
+    "published": "2026-11-30T23:30Z"
   }
 ]
