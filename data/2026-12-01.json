@@ -57,9 +57,9 @@
     "url": "https://rnotte.art/it-has-never-been-easierharder-to-be-an-artist/",
     "title": "it has never been (easier/harder) to be an artist",
     "author": "https://rnotte.art",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-01T03:00:51.428Z",
-    "last_updated": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T12:00:51.321Z",
     "published": "2026-12-01T02:47Z"
   },
   {
@@ -228,9 +228,9 @@
     "url": "https://blog.dessy.me/my-blogging-dashboard/",
     "title": "How I publish my posts using the new Bear Blog API",
     "author": "https://blog.dessy.me",
-    "toasts": 8,
+    "toasts": 11,
     "first_seen": "2026-12-01T10:00:51.700Z",
-    "last_updated": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T12:00:51.321Z",
     "published": "2026-12-01T09:28Z"
   },
   {
@@ -309,9 +309,9 @@
     "url": "https://blogdoth.bearblog.dev/vem-verao/",
     "title": "Vem, verão.",
     "author": "https://blogdoth.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-01T11:00:51.223Z",
-    "last_updated": "2026-12-01T11:00:51.223Z",
+    "last_updated": "2026-12-01T12:00:51.321Z",
     "published": "2026-12-01T10:39Z"
   },
   {
@@ -322,5 +322,50 @@
     "first_seen": "2026-12-01T11:00:51.223Z",
     "last_updated": "2026-12-01T11:00:51.223Z",
     "published": "2026-12-01T10:26Z"
+  },
+  {
+    "url": "https://monogatarimono.ink/the-night-burns-honest/",
+    "title": "The Night Burns Honest",
+    "author": "https://monogatarimono.ink",
+    "toasts": 5,
+    "first_seen": "2026-12-01T12:00:51.321Z",
+    "last_updated": "2026-12-01T12:00:51.321Z",
+    "published": "2026-12-01T11:48Z"
+  },
+  {
+    "url": "https://sayuriksepulveda.bearblog.dev/heloise-open-shelf/",
+    "title": "Heloise from the open shelf",
+    "author": "https://sayuriksepulveda.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-01T12:00:51.321Z",
+    "last_updated": "2026-12-01T12:00:51.321Z",
+    "published": "2026-12-01T11:27Z"
+  },
+  {
+    "url": "https://logs.bearblog.dev/saudades-do-verao/",
+    "title": "Saudades do verão",
+    "author": "https://logs.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-01T12:00:51.321Z",
+    "last_updated": "2026-12-01T12:00:51.321Z",
+    "published": "2026-12-01T10:58Z"
+  },
+  {
+    "url": "https://g43ld.bearblog.dev/vibe-of-the-day/",
+    "title": "Vibe of the day (bad)",
+    "author": "https://g43ld.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T12:00:51.321Z",
+    "last_updated": "2026-12-01T12:00:51.321Z",
+    "published": "2026-12-01T11:30Z"
+  },
+  {
+    "url": "https://unlockmentachieved-hottakes.bearblog.dev/i-dikeologia-tis-periousias-zackie/",
+    "title": "Hot Take 2 - Η δικαιολογία της προστασίας της περιουσίας.",
+    "author": "https://unlockmentachieved-hottakes.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-01T12:00:51.321Z",
+    "last_updated": "2026-12-01T12:00:51.321Z",
+    "published": "2026-12-01T11:26Z"
   }
 ]
