@@ -111,9 +111,9 @@
     "url": "https://vinceblog.net/beautiful-sandwich/",
     "title": "BEAUTIFUL SANDWICH",
     "author": "https://vinceblog.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T10:00:51.238Z",
+    "last_updated": "2026-12-02T13:00:51.483Z",
     "published": "2026-12-02T04:38Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://reverie.bearblog.dev/blogging-advent-i-yearly-digest/",
     "title": "blogging advent (i) | yearly digest",
     "author": "https://reverie.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T09:00:51.279Z",
-    "last_updated": "2026-12-02T09:00:51.279Z",
+    "last_updated": "2026-12-02T13:00:51.483Z",
     "published": "2026-12-02T02:32Z"
   },
   {
@@ -219,9 +219,9 @@
     "url": "https://turbiegaming.bearblog.dev/wednesday-cleaning-decluttering-removing-big-items-bit-by-bit/",
     "title": "Wednesday Cleaning: DECLUTTERING, REMOVING BIG ITEMS BIT BY BIT",
     "author": "https://turbiegaming.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T10:00:51.238Z",
-    "last_updated": "2026-12-02T10:00:51.238Z",
+    "last_updated": "2026-12-02T13:00:51.483Z",
     "published": "2026-12-02T09:08Z"
   },
   {
@@ -250,5 +250,50 @@
     "first_seen": "2026-12-02T11:00:51.245Z",
     "last_updated": "2026-12-02T11:00:51.245Z",
     "published": "2026-12-02T10:47Z"
+  },
+  {
+    "url": "https://eagleraviorange.bearblog.dev/touhouthe-most-despicable-and-most-disastrous-are-themselves-absolute-losers/",
+    "title": "【東方・Touhou】The Most Despicable and Most Disastrous are themselves Absolute Losers",
+    "author": "https://eagleraviorange.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T13:00:51.483Z",
+    "published": "2026-12-02T12:59Z"
+  },
+  {
+    "url": "https://jennfrank.bearblog.dev/weird-science/",
+    "title": "weird science",
+    "author": "https://jennfrank.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T13:00:51.483Z",
+    "published": "2026-12-02T12:24Z"
+  },
+  {
+    "url": "https://reveriesofahuman.com/you-might-want-to-save-a-copy-of-your-bank-statements/",
+    "title": "You might want to save a copy of your bank statements",
+    "author": "https://reveriesofahuman.com",
+    "toasts": 3,
+    "first_seen": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T13:00:51.483Z",
+    "published": "2026-12-02T12:15Z"
+  },
+  {
+    "url": "https://lelelife.bearblog.dev/7729/",
+    "title": "小狗斑比",
+    "author": "https://lelelife.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T13:00:51.483Z",
+    "published": "2026-12-02T12:58Z"
+  },
+  {
+    "url": "https://bendaubney.com/some-thoughts-about-absurd-city/",
+    "title": "Some thoughts about 'Absurd City'",
+    "author": "https://bendaubney.com",
+    "toasts": 2,
+    "first_seen": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T13:00:51.483Z",
+    "published": "2026-12-02T12:02Z"
   }
 ]
