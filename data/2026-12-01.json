@@ -219,9 +219,9 @@
     "url": "https://pri7am.bearblog.dev/prime-video-ad-muter/",
     "title": "I taught my TV to mute Prime Video ads",
     "author": "https://pri7am.bearblog.dev",
-    "toasts": 16,
+    "toasts": 17,
     "first_seen": "2026-12-01T10:00:51.700Z",
-    "last_updated": "2026-12-02T05:00:51.376Z",
+    "last_updated": "2026-12-02T06:00:51.419Z",
     "published": "2026-12-01T09:08Z"
   },
   {
@@ -444,9 +444,9 @@
     "url": "https://coreyblogs.com/a-question-for-bear-blog-are-you-a-good-packer/",
     "title": "...a question for Bear Blog: are you a good packer? [Updated x2]",
     "author": "https://coreyblogs.com",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-01T15:00:51.311Z",
-    "last_updated": "2026-12-02T05:00:51.376Z",
+    "last_updated": "2026-12-02T06:00:51.419Z",
     "published": "2026-12-01T14:38Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://blog.absurdpirate.com/my-mom-beat-cancer/",
     "title": "My Mom Beat Cancer!",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 37,
+    "toasts": 39,
     "first_seen": "2026-12-01T18:00:51.291Z",
-    "last_updated": "2026-12-02T04:00:51.446Z",
+    "last_updated": "2026-12-02T06:00:51.419Z",
     "published": "2026-12-01T16:43Z"
   },
   {
@@ -853,5 +853,14 @@
     "first_seen": "2026-12-02T03:00:51.291Z",
     "last_updated": "2026-12-02T03:00:51.291Z",
     "published": "2026-12-01T22:49Z"
+  },
+  {
+    "url": "https://pinkpetalparty.bearblog.dev/dedicember/",
+    "title": "Dedicember",
+    "author": "https://pinkpetalparty.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T06:00:51.419Z",
+    "last_updated": "2026-12-02T06:00:51.419Z",
+    "published": "2026-12-01T22:20Z"
   }
 ]
