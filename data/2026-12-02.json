@@ -21,9 +21,9 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-1-2026/",
     "title": "Blogmas dia 1: Boas-vindas ao Blogmas!",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T03:00:51.291Z",
-    "last_updated": "2026-12-02T03:00:51.291Z",
+    "last_updated": "2026-12-02T10:00:51.238Z",
     "published": "2026-12-02T02:04Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://vinceblog.net/beautiful-sandwich/",
     "title": "BEAUTIFUL SANDWICH",
     "author": "https://vinceblog.net",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T10:00:51.238Z",
     "published": "2026-12-02T04:38Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://shilin.ca/beyond-reach/",
     "title": "Beyond reach",
     "author": "https://shilin.ca",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T10:00:51.238Z",
     "published": "2026-12-02T04:57Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://unturnedhovel.bearblog.dev/epstein-relationship-alignment-axis/",
     "title": "Epstein Relationship Alignment Axis",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 4,
+    "toasts": 7,
     "first_seen": "2026-12-02T08:00:51.299Z",
-    "last_updated": "2026-12-02T09:00:51.279Z",
+    "last_updated": "2026-12-02T10:00:51.238Z",
     "published": "2026-12-02T06:35Z"
   },
   {
@@ -196,5 +196,41 @@
     "first_seen": "2026-12-02T09:00:51.279Z",
     "last_updated": "2026-12-02T09:00:51.279Z",
     "published": "2026-12-02T02:32Z"
+  },
+  {
+    "url": "https://brassicaoleracea.com/b-oleracea-now-in-bonbon/",
+    "title": "B.oleracea - now in BonBon",
+    "author": "https://brassicaoleracea.com",
+    "toasts": 3,
+    "first_seen": "2026-12-02T10:00:51.238Z",
+    "last_updated": "2026-12-02T10:00:51.238Z",
+    "published": "2026-12-02T08:45Z"
+  },
+  {
+    "url": "https://serinkaya.fyi/gound-an-animated-short/",
+    "title": "Gound // An Animated Short",
+    "author": "https://serinkaya.fyi",
+    "toasts": 2,
+    "first_seen": "2026-12-02T10:00:51.238Z",
+    "last_updated": "2026-12-02T10:00:51.238Z",
+    "published": "2026-12-02T09:13Z"
+  },
+  {
+    "url": "https://turbiegaming.bearblog.dev/wednesday-cleaning-decluttering-removing-big-items-bit-by-bit/",
+    "title": "Wednesday Cleaning: DECLUTTERING, REMOVING BIG ITEMS BIT BY BIT",
+    "author": "https://turbiegaming.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T10:00:51.238Z",
+    "last_updated": "2026-12-02T10:00:51.238Z",
+    "published": "2026-12-02T09:08Z"
+  },
+  {
+    "url": "https://emeraldsip.cafe/matcha-zenchay/",
+    "title": "Matcha @ Zen Chay, Cologne",
+    "author": "https://emeraldsip.cafe",
+    "toasts": 2,
+    "first_seen": "2026-12-02T10:00:51.238Z",
+    "last_updated": "2026-12-02T10:00:51.238Z",
+    "published": "2026-12-02T08:00Z"
   }
 ]
