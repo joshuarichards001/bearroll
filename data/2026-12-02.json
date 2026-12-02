@@ -120,9 +120,9 @@
     "url": "https://www.jenn.site/berkeley/",
     "title": "Berkeley",
     "author": "https://www.jenn.site",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
     "published": "2026-12-02T06:01Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://itsme.bearblog.dev/the-promise-of-greatness/",
     "title": "The promise of greatness.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-02T14:00:51.856Z",
-    "last_updated": "2026-12-02T20:00:51.323Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
     "published": "2026-12-02T13:17Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://blog.amilie.dev/linux-fedora-keys/",
     "title": "LINUX Fedora Keys",
     "author": "https://blog.amilie.dev",
-    "toasts": 17,
+    "toasts": 21,
     "first_seen": "2026-12-02T17:00:51.323Z",
-    "last_updated": "2026-12-02T21:00:51.591Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
     "published": "2026-12-02T15:47Z"
   },
   {
@@ -579,27 +579,27 @@
     "url": "https://bruja.bearblog.dev/adeus-substack/",
     "title": "Adeus, Substack",
     "author": "https://bruja.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T20:00:51.323Z",
-    "last_updated": "2026-12-02T21:00:51.591Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
     "published": "2026-12-02T19:53Z"
   },
   {
     "url": "https://blog.amilie.dev/ublue-update-nvidia/",
     "title": "Fedora NVIDIA Ublue Update Script",
     "author": "https://blog.amilie.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T20:00:51.323Z",
-    "last_updated": "2026-12-02T20:00:51.323Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
     "published": "2026-12-02T17:38Z"
   },
   {
     "url": "https://semdominio.bearblog.dev/epidemia-de-solidao/",
     "title": "Epidemia de solidão",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-02T21:00:51.591Z",
-    "last_updated": "2026-12-02T21:00:51.591Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
     "published": "2026-12-02T20:17Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://selggiw.bearblog.dev/i-am-a-god-i-replaced-my-cameras-broken-screen-without-a-tutorial/",
     "title": "I AM A GOD (I replaced my camera's broken screen without a tutorial)",
     "author": "https://selggiw.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T21:00:51.591Z",
-    "last_updated": "2026-12-02T21:00:51.591Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
     "published": "2026-12-02T20:12Z"
   },
   {
@@ -673,5 +673,50 @@
     "first_seen": "2026-12-02T21:00:51.591Z",
     "last_updated": "2026-12-02T21:00:51.591Z",
     "published": "2026-12-02T19:45Z"
+  },
+  {
+    "url": "https://lpfm.bearblog.dev/que-bunito/",
+    "title": "que bunito =)",
+    "author": "https://lpfm.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
+    "published": "2026-12-02T21:48Z"
+  },
+  {
+    "url": "https://froglizardant.com/49-fix-my-heart-or-die/",
+    "title": "49: fix my heart or die",
+    "author": "https://froglizardant.com",
+    "toasts": 2,
+    "first_seen": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
+    "published": "2026-12-02T21:42Z"
+  },
+  {
+    "url": "https://whereabout-f.bearblog.dev/good-news-the-worst-of-all-worlds-so-far/",
+    "title": "Good news — The worst of all worlds so far",
+    "author": "https://whereabout-f.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
+    "published": "2026-12-02T21:30Z"
+  },
+  {
+    "url": "https://beachcomber.bearblog.dev/0133/",
+    "title": "0133",
+    "author": "https://beachcomber.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
+    "published": "2026-12-02T21:01Z"
+  },
+  {
+    "url": "https://thehourisblue.com/millions-of-caresses/",
+    "title": "Millions of Caresses",
+    "author": "https://thehourisblue.com",
+    "toasts": 2,
+    "first_seen": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-02T22:00:51.242Z",
+    "published": "2026-12-02T18:58Z"
   }
 ]
