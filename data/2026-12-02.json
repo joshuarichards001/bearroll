@@ -3,9 +3,9 @@
     "url": "https://brainjour.com/buffett-final-letter/",
     "title": "Buffett's Final Letter",
     "author": "https://brainjour.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T01:00:51.583Z",
-    "last_updated": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
     "published": "2026-12-02T00:52Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://vinceblog.net/beautiful-sandwich/",
     "title": "BEAUTIFUL SANDWICH",
     "author": "https://vinceblog.net",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
     "published": "2026-12-02T04:38Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://zeina.bearblog.dev/november-2026-in-photos/",
     "title": "November, from my camera roll",
     "author": "https://zeina.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T08:00:51.299Z",
-    "last_updated": "2026-12-02T08:00:51.299Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
     "published": "2026-12-02T04:26Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://lelelife.bearblog.dev/7729/",
     "title": "小狗斑比",
     "author": "https://lelelife.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T13:00:51.483Z",
-    "last_updated": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
     "published": "2026-12-02T12:58Z"
   },
   {
@@ -354,18 +354,18 @@
     "url": "https://tp65p.bearblog.dev/kpop-2/",
     "title": "kpop",
     "author": "https://tp65p.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T15:00:51.619Z",
-    "last_updated": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
     "published": "2026-12-02T14:09Z"
   },
   {
     "url": "https://marblethoughts.bearblog.dev/everything-does-not-need-a-reboot/",
     "title": "234. Everything does not need a reboot: thoughts about nostalgia and reality",
     "author": "https://marblethoughts.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T15:00:51.619Z",
-    "last_updated": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
     "published": "2026-12-02T14:44Z"
   },
   {
@@ -430,5 +430,50 @@
     "first_seen": "2026-12-02T16:00:51.380Z",
     "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T15:13Z"
+  },
+  {
+    "url": "https://blog.amilie.dev/linux-fedora-keys/",
+    "title": "LINUX Fedora Keys",
+    "author": "https://blog.amilie.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
+    "published": "2026-12-02T15:47Z"
+  },
+  {
+    "url": "https://notes.partlark.com/2026-vancouver-trip-report/",
+    "title": "2026 Vancouver Trip Report",
+    "author": "https://notes.partlark.com",
+    "toasts": 3,
+    "first_seen": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
+    "published": "2026-12-02T05:38Z"
+  },
+  {
+    "url": "https://marginstoonarrow.com/dedicember/",
+    "title": "Dedicember",
+    "author": "https://marginstoonarrow.com",
+    "toasts": 2,
+    "first_seen": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
+    "published": "2026-12-02T16:23Z"
+  },
+  {
+    "url": "https://aftermeds.bearblog.dev/20261202/",
+    "title": "胃药 - 倒数第 5 粒",
+    "author": "https://aftermeds.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
+    "published": "2026-12-02T16:04Z"
+  },
+  {
+    "url": "https://vinceblog.net/cycling-taipei-to-tamsui/",
+    "title": "Cycling Taipei to Tamsui",
+    "author": "https://vinceblog.net",
+    "toasts": 2,
+    "first_seen": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T17:00:51.323Z",
+    "published": "2026-12-02T15:07Z"
   }
 ]
