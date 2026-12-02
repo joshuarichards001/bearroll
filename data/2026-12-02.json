@@ -192,9 +192,9 @@
     "url": "https://reverie.bearblog.dev/blogging-advent-i-yearly-digest/",
     "title": "blogging advent (i) | yearly digest",
     "author": "https://reverie.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-02T09:00:51.279Z",
-    "last_updated": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
     "published": "2026-12-02T02:32Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://blog.amilie.dev/linux-fedora-keys/",
     "title": "LINUX Fedora Keys",
     "author": "https://blog.amilie.dev",
-    "toasts": 21,
+    "toasts": 26,
     "first_seen": "2026-12-02T17:00:51.323Z",
-    "last_updated": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
     "published": "2026-12-02T15:47Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://selggiw.bearblog.dev/i-am-a-god-i-replaced-my-cameras-broken-screen-without-a-tutorial/",
     "title": "I AM A GOD (I replaced my camera's broken screen without a tutorial)",
     "author": "https://selggiw.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T21:00:51.591Z",
-    "last_updated": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
     "published": "2026-12-02T20:12Z"
   },
   {
@@ -642,9 +642,9 @@
     "url": "https://lettersfrombeeftown.bearblog.dev/doodle-dump/",
     "title": "doodle dump #1",
     "author": "https://lettersfrombeeftown.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T21:00:51.591Z",
-    "last_updated": "2026-12-02T21:00:51.591Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
     "published": "2026-12-02T20:07Z"
   },
   {
@@ -696,9 +696,9 @@
     "url": "https://whereabout-f.bearblog.dev/good-news-the-worst-of-all-worlds-so-far/",
     "title": "Good news — The worst of all worlds so far",
     "author": "https://whereabout-f.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T22:00:51.242Z",
-    "last_updated": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
     "published": "2026-12-02T21:30Z"
   },
   {
@@ -718,5 +718,41 @@
     "first_seen": "2026-12-02T22:00:51.242Z",
     "last_updated": "2026-12-02T22:00:51.242Z",
     "published": "2026-12-02T18:58Z"
+  },
+  {
+    "url": "https://dmxrob.net/a-broken-clock-is-right-twice-a-day/",
+    "title": "A Broken Clock is Right Twice a Day",
+    "author": "https://dmxrob.net",
+    "toasts": 3,
+    "first_seen": "2026-12-02T23:00:51.192Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
+    "published": "2026-12-02T22:10Z"
+  },
+  {
+    "url": "https://sultansmusings.bearblog.dev/ocean-dd-29/",
+    "title": "Ocean D&D 29",
+    "author": "https://sultansmusings.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T23:00:51.192Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
+    "published": "2026-12-02T21:58Z"
+  },
+  {
+    "url": "https://elliesunsettledmind.bearblog.dev/book-brave-new-world-afterthoughts/",
+    "title": "Book: Brave New World. Afterthoughts.",
+    "author": "https://elliesunsettledmind.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T23:00:51.192Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
+    "published": "2026-12-02T16:03Z"
+  },
+  {
+    "url": "https://jdtorian.com/the-gateway-to-the-grateful-dead/",
+    "title": "The Gateway to The Grateful Dead?",
+    "author": "https://jdtorian.com",
+    "toasts": 2,
+    "first_seen": "2026-12-02T23:00:51.192Z",
+    "last_updated": "2026-12-02T23:00:51.192Z",
+    "published": "2026-12-02T20:57Z"
   }
 ]
