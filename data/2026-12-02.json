@@ -3,9 +3,9 @@
     "url": "https://brainjour.com/buffett-final-letter/",
     "title": "Buffett's Final Letter",
     "author": "https://brainjour.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T01:00:51.583Z",
-    "last_updated": "2026-12-02T01:00:51.583Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-02T00:52Z"
   },
   {
@@ -111,9 +111,45 @@
     "url": "https://vinceblog.net/beautiful-sandwich/",
     "title": "BEAUTIFUL SANDWICH",
     "author": "https://vinceblog.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T06:00:51.419Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-02T04:38Z"
+  },
+  {
+    "url": "https://www.jenn.site/berkeley/",
+    "title": "Berkeley",
+    "author": "https://www.jenn.site",
+    "toasts": 6,
+    "first_seen": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
+    "published": "2026-12-02T06:01Z"
+  },
+  {
+    "url": "https://shilin.ca/beyond-reach/",
+    "title": "Beyond reach",
+    "author": "https://shilin.ca",
+    "toasts": 6,
+    "first_seen": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
+    "published": "2026-12-02T04:57Z"
+  },
+  {
+    "url": "https://peelingtheonion.bearblog.dev/stop-lying-to-yourself/",
+    "title": "stop lying to yourself",
+    "author": "https://peelingtheonion.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
+    "published": "2026-12-02T00:57Z"
+  },
+  {
+    "url": "https://hanifahahmads.bearblog.dev/what-a-year/",
+    "title": "The good business of living",
+    "author": "https://hanifahahmads.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
+    "published": "2026-12-02T05:35Z"
   }
 ]

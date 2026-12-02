@@ -129,9 +129,9 @@
     "url": "https://perfumeandletters.bearblog.dev/call-it-what-you-want/",
     "title": "call it what you want",
     "author": "https://perfumeandletters.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-01T06:00:51.221Z",
-    "last_updated": "2026-12-01T17:00:51.279Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-01T05:11Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://blog.absurdpirate.com/my-mom-beat-cancer/",
     "title": "My Mom Beat Cancer!",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 39,
+    "toasts": 42,
     "first_seen": "2026-12-01T18:00:51.291Z",
-    "last_updated": "2026-12-02T06:00:51.419Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-01T16:43Z"
   },
   {
@@ -732,9 +732,9 @@
     "url": "https://pzumk.com/dedicember/",
     "title": "Dedicember",
     "author": "https://pzumk.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-01T21:00:51.203Z",
-    "last_updated": "2026-12-01T22:00:51.459Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-01T20:50Z"
   },
   {
@@ -768,9 +768,9 @@
     "url": "https://maythecliche.bearblog.dev/annie-bot-the-ai-girlfriend-who-became-too-real/",
     "title": "Annie Bot: The AI Girlfriend Who Became Too Real",
     "author": "https://maythecliche.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-01T22:00:51.459Z",
-    "last_updated": "2026-12-01T23:00:51.302Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-01T21:42Z"
   },
   {
@@ -795,9 +795,9 @@
     "url": "https://blog.platinumtulip.net/new-layout/",
     "title": "new layout!",
     "author": "https://blog.platinumtulip.net",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-01T23:00:51.302Z",
-    "last_updated": "2026-12-02T05:00:51.376Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-01T22:50Z"
   },
   {
@@ -858,9 +858,18 @@
     "url": "https://pinkpetalparty.bearblog.dev/dedicember/",
     "title": "Dedicember",
     "author": "https://pinkpetalparty.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T06:00:51.419Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-01T22:20Z"
+  },
+  {
+    "url": "https://streamunconsciousness.com/writings/follicle-ing-in-love/",
+    "title": "Follicle-ing in Love",
+    "author": "https://streamunconsciousness.com",
+    "toasts": 3,
+    "first_seen": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T07:00:51.359Z",
+    "published": "2026-12-01T19:24Z"
   }
 ]
