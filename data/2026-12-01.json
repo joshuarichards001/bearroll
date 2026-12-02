@@ -561,9 +561,9 @@
     "url": "https://blog.absurdpirate.com/my-mom-beat-cancer/",
     "title": "My Mom Beat Cancer!",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 42,
+    "toasts": 46,
     "first_seen": "2026-12-01T18:00:51.291Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T09:00:51.279Z",
     "published": "2026-12-01T16:43Z"
   },
   {
@@ -660,18 +660,18 @@
     "url": "https://robertbirming.com/dedicember/",
     "title": "Dedicember, a gift for your favorite blogger",
     "author": "https://robertbirming.com",
-    "toasts": 22,
+    "toasts": 23,
     "first_seen": "2026-12-01T20:00:51.311Z",
-    "last_updated": "2026-12-02T08:00:51.299Z",
+    "last_updated": "2026-12-02T09:00:51.279Z",
     "published": "2026-12-01T19:37Z"
   },
   {
     "url": "https://jasons.blog/pain-publishing-and-the-wonder-years/",
     "title": "Pain, Publishing, and The Wonder Years",
     "author": "https://jasons.blog",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-01T20:00:51.311Z",
-    "last_updated": "2026-12-01T23:00:51.302Z",
+    "last_updated": "2026-12-02T09:00:51.279Z",
     "published": "2026-12-01T19:45Z"
   },
   {
@@ -768,9 +768,9 @@
     "url": "https://maythecliche.bearblog.dev/annie-bot-the-ai-girlfriend-who-became-too-real/",
     "title": "Annie Bot: The AI Girlfriend Who Became Too Real",
     "author": "https://maythecliche.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-01T22:00:51.459Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T09:00:51.279Z",
     "published": "2026-12-01T21:42Z"
   },
   {
@@ -795,9 +795,9 @@
     "url": "https://blog.platinumtulip.net/new-layout/",
     "title": "new layout!",
     "author": "https://blog.platinumtulip.net",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-01T23:00:51.302Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T09:00:51.279Z",
     "published": "2026-12-01T22:50Z"
   },
   {
@@ -858,9 +858,9 @@
     "url": "https://pinkpetalparty.bearblog.dev/dedicember/",
     "title": "Dedicember",
     "author": "https://pinkpetalparty.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T09:00:51.279Z",
     "published": "2026-12-01T22:20Z"
   },
   {
@@ -871,5 +871,14 @@
     "first_seen": "2026-12-02T07:00:51.359Z",
     "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-01T19:24Z"
+  },
+  {
+    "url": "https://angelneedsattention.bearblog.dev/ok-reviving-this-blog-and-trying-to-learn-how-to-do-cool-website-stuff/",
+    "title": "Ok reviving this blog and trying to learn how to do cool website stuff",
+    "author": "https://angelneedsattention.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T09:00:51.279Z",
+    "last_updated": "2026-12-02T09:00:51.279Z",
+    "published": "2026-12-01T21:50Z"
   }
 ]
