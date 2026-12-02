@@ -111,27 +111,27 @@
     "url": "https://vinceblog.net/beautiful-sandwich/",
     "title": "BEAUTIFUL SANDWICH",
     "author": "https://vinceblog.net",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T15:00:51.619Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T04:38Z"
   },
   {
     "url": "https://www.jenn.site/berkeley/",
     "title": "Berkeley",
     "author": "https://www.jenn.site",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T11:00:51.245Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T06:01Z"
   },
   {
     "url": "https://shilin.ca/beyond-reach/",
     "title": "Beyond reach",
     "author": "https://shilin.ca",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T11:00:51.245Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T04:57Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://reverie.bearblog.dev/blogging-advent-i-yearly-digest/",
     "title": "blogging advent (i) | yearly digest",
     "author": "https://reverie.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T09:00:51.279Z",
-    "last_updated": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T02:32Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://rants.jlopes.eu/in-spelling-mistakes-we-trust/",
     "title": "In Spelling Mistakes We Trust",
     "author": "https://rants.jlopes.eu",
-    "toasts": 5,
+    "toasts": 9,
     "first_seen": "2026-12-02T11:00:51.245Z",
-    "last_updated": "2026-12-02T11:00:51.245Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T10:23Z"
   },
   {
@@ -264,18 +264,18 @@
     "url": "https://jennfrank.bearblog.dev/weird-science/",
     "title": "weird science",
     "author": "https://jennfrank.bearblog.dev",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-02T13:00:51.483Z",
-    "last_updated": "2026-12-02T15:00:51.619Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T12:24Z"
   },
   {
     "url": "https://reveriesofahuman.com/you-might-want-to-save-a-copy-of-your-bank-statements/",
     "title": "You might want to save a copy of your bank statements",
     "author": "https://reveriesofahuman.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T13:00:51.483Z",
-    "last_updated": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T12:15Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://itsme.bearblog.dev/the-promise-of-greatness/",
     "title": "The promise of greatness.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T14:00:51.856Z",
-    "last_updated": "2026-12-02T15:00:51.619Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T13:17Z"
   },
   {
@@ -354,18 +354,18 @@
     "url": "https://tp65p.bearblog.dev/kpop-2/",
     "title": "kpop",
     "author": "https://tp65p.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T15:00:51.619Z",
-    "last_updated": "2026-12-02T15:00:51.619Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T14:09Z"
   },
   {
     "url": "https://marblethoughts.bearblog.dev/everything-does-not-need-a-reboot/",
     "title": "234. Everything does not need a reboot: thoughts about nostalgia and reality",
     "author": "https://marblethoughts.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-02T15:00:51.619Z",
-    "last_updated": "2026-12-02T15:00:51.619Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
     "published": "2026-12-02T14:44Z"
   },
   {
@@ -412,5 +412,23 @@
     "first_seen": "2026-12-02T15:00:51.619Z",
     "last_updated": "2026-12-02T15:00:51.619Z",
     "published": "2026-12-02T12:35Z"
+  },
+  {
+    "url": "https://neutrinobathing.com/the-howling-existential-smoothie/",
+    "title": "The Howling Existential Smoothie",
+    "author": "https://neutrinobathing.com",
+    "toasts": 5,
+    "first_seen": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
+    "published": "2026-12-02T15:52Z"
+  },
+  {
+    "url": "https://lassmaya.bearblog.dev/friendships-are-so-hard/",
+    "title": "friendships are so hard",
+    "author": "https://lassmaya.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T16:00:51.380Z",
+    "published": "2026-12-02T15:13Z"
   }
 ]
