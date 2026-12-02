@@ -111,9 +111,9 @@
     "url": "https://vinceblog.net/beautiful-sandwich/",
     "title": "BEAUTIFUL SANDWICH",
     "author": "https://vinceblog.net",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
     "published": "2026-12-02T04:38Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://peelingtheonion.bearblog.dev/stop-lying-to-yourself/",
     "title": "stop lying to yourself",
     "author": "https://peelingtheonion.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
     "published": "2026-12-02T00:57Z"
   },
   {
@@ -273,18 +273,18 @@
     "url": "https://reveriesofahuman.com/you-might-want-to-save-a-copy-of-your-bank-statements/",
     "title": "You might want to save a copy of your bank statements",
     "author": "https://reveriesofahuman.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T13:00:51.483Z",
-    "last_updated": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
     "published": "2026-12-02T12:15Z"
   },
   {
     "url": "https://lelelife.bearblog.dev/7729/",
     "title": "小狗斑比",
     "author": "https://lelelife.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T13:00:51.483Z",
-    "last_updated": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
     "published": "2026-12-02T12:58Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://marblethoughts.bearblog.dev/everything-does-not-need-a-reboot/",
     "title": "234. Everything does not need a reboot: thoughts about nostalgia and reality",
     "author": "https://marblethoughts.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-02T15:00:51.619Z",
-    "last_updated": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
     "published": "2026-12-02T14:44Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://blog.amilie.dev/linux-fedora-keys/",
     "title": "LINUX Fedora Keys",
     "author": "https://blog.amilie.dev",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-02T17:00:51.323Z",
-    "last_updated": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
     "published": "2026-12-02T15:47Z"
   },
   {
@@ -480,18 +480,18 @@
     "url": "https://loveisverbing.bearblog.dev/dedicember/",
     "title": "dedicember",
     "author": "https://loveisverbing.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T18:00:51.289Z",
-    "last_updated": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
     "published": "2026-12-02T17:40Z"
   },
   {
     "url": "https://coreyblogs.com/a-quick-hello-from-cozy-london/",
     "title": "...a quick hello from cozy London.",
     "author": "https://coreyblogs.com",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-02T18:00:51.289Z",
-    "last_updated": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
     "published": "2026-12-02T16:48Z"
   },
   {
@@ -556,5 +556,23 @@
     "first_seen": "2026-12-02T18:00:51.289Z",
     "last_updated": "2026-12-02T18:00:51.289Z",
     "published": "2026-12-02T16:31Z"
+  },
+  {
+    "url": "https://tbr.bearblog.dev/short-shot-advice-for-his-majesty-the-worm/",
+    "title": "Short-Shot Advice for His Majesty the Worm",
+    "author": "https://tbr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T19:00:51.851Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
+    "published": "2026-12-02T18:04Z"
+  },
+  {
+    "url": "https://jamesbaker.uk/packing-for-three-months-in-south-east-asia/",
+    "title": "🧳 Packing For Three Months In South East Asia",
+    "author": "https://jamesbaker.uk",
+    "toasts": 2,
+    "first_seen": "2026-12-02T19:00:51.851Z",
+    "last_updated": "2026-12-02T19:00:51.851Z",
+    "published": "2026-12-02T16:37Z"
   }
 ]
