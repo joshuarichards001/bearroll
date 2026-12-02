@@ -21,9 +21,9 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-1-2026/",
     "title": "Blogmas dia 1: Boas-vindas ao Blogmas!",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-02T03:00:51.291Z",
-    "last_updated": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
     "published": "2026-12-02T02:04Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://itsme.bearblog.dev/the-promise-of-greatness/",
     "title": "The promise of greatness.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T14:00:51.856Z",
-    "last_updated": "2026-12-02T16:00:51.380Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
     "published": "2026-12-02T13:17Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://blog.amilie.dev/linux-fedora-keys/",
     "title": "LINUX Fedora Keys",
     "author": "https://blog.amilie.dev",
-    "toasts": 3,
+    "toasts": 6,
     "first_seen": "2026-12-02T17:00:51.323Z",
-    "last_updated": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
     "published": "2026-12-02T15:47Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://marginstoonarrow.com/dedicember/",
     "title": "Dedicember",
     "author": "https://marginstoonarrow.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T17:00:51.323Z",
-    "last_updated": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
     "published": "2026-12-02T16:23Z"
   },
   {
@@ -475,5 +475,86 @@
     "first_seen": "2026-12-02T17:00:51.323Z",
     "last_updated": "2026-12-02T17:00:51.323Z",
     "published": "2026-12-02T15:07Z"
+  },
+  {
+    "url": "https://loveisverbing.bearblog.dev/dedicember/",
+    "title": "dedicember",
+    "author": "https://loveisverbing.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T17:40Z"
+  },
+  {
+    "url": "https://coreyblogs.com/a-quick-hello-from-cozy-london/",
+    "title": "...a quick hello from cozy London.",
+    "author": "https://coreyblogs.com",
+    "toasts": 3,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T16:48Z"
+  },
+  {
+    "url": "https://francescrossley.com/the-errand-friend-trend/",
+    "title": "The errand friend trend",
+    "author": "https://francescrossley.com",
+    "toasts": 2,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T18:00Z"
+  },
+  {
+    "url": "https://emma.bearblog.dev/human-slug/",
+    "title": "What a slug taught me about leadership and extreme ownership",
+    "author": "https://emma.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T17:34Z"
+  },
+  {
+    "url": "https://wow-bench-blog.bearblog.dev/welcome-to-wowbench-v001/",
+    "title": "Welcome to WowBench, v0.0.1",
+    "author": "https://wow-bench-blog.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T17:05Z"
+  },
+  {
+    "url": "https://anani.bearblog.dev/how-a-court-order-ended-the-1995-baseball-strike/",
+    "title": "How a Court Order Ended the 1995 Baseball Strike*",
+    "author": "https://anani.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T17:01Z"
+  },
+  {
+    "url": "https://emersonwick.page/2026-holiday-wishlist/",
+    "title": "2026 Holiday Wishlist",
+    "author": "https://emersonwick.page",
+    "toasts": 2,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T16:56Z"
+  },
+  {
+    "url": "https://fornoone.org/ive-been-boring-i-know/",
+    "title": "I've been boring, I know",
+    "author": "https://fornoone.org",
+    "toasts": 2,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T16:43Z"
+  },
+  {
+    "url": "https://conniesue.me/my-comfort-zone-conundrum/",
+    "title": "My Comfort Zone Conundrum",
+    "author": "https://conniesue.me",
+    "toasts": 2,
+    "first_seen": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-02T18:00:51.289Z",
+    "published": "2026-12-02T16:31Z"
   }
 ]
