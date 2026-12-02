@@ -120,18 +120,18 @@
     "url": "https://www.jenn.site/berkeley/",
     "title": "Berkeley",
     "author": "https://www.jenn.site",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T08:00:51.299Z",
+    "last_updated": "2026-12-02T11:00:51.245Z",
     "published": "2026-12-02T06:01Z"
   },
   {
     "url": "https://shilin.ca/beyond-reach/",
     "title": "Beyond reach",
     "author": "https://shilin.ca",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T10:00:51.238Z",
+    "last_updated": "2026-12-02T11:00:51.245Z",
     "published": "2026-12-02T04:57Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://unturnedhovel.bearblog.dev/epstein-relationship-alignment-axis/",
     "title": "Epstein Relationship Alignment Axis",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-02T08:00:51.299Z",
-    "last_updated": "2026-12-02T10:00:51.238Z",
+    "last_updated": "2026-12-02T11:00:51.245Z",
     "published": "2026-12-02T06:35Z"
   },
   {
@@ -232,5 +232,23 @@
     "first_seen": "2026-12-02T10:00:51.238Z",
     "last_updated": "2026-12-02T10:00:51.238Z",
     "published": "2026-12-02T08:00Z"
+  },
+  {
+    "url": "https://rants.jlopes.eu/in-spelling-mistakes-we-trust/",
+    "title": "In Spelling Mistakes We Trust",
+    "author": "https://rants.jlopes.eu",
+    "toasts": 5,
+    "first_seen": "2026-12-02T11:00:51.245Z",
+    "last_updated": "2026-12-02T11:00:51.245Z",
+    "published": "2026-12-02T10:23Z"
+  },
+  {
+    "url": "https://ttalkings.bearblog.dev/5036/",
+    "title": "Физика, а не фикция или Фикция, а не физика",
+    "author": "https://ttalkings.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T11:00:51.245Z",
+    "last_updated": "2026-12-02T11:00:51.245Z",
+    "published": "2026-12-02T10:47Z"
   }
 ]
