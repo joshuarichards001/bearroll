@@ -3,9 +3,9 @@
     "url": "https://brainjour.com/buffett-final-letter/",
     "title": "Buffett's Final Letter",
     "author": "https://brainjour.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T01:00:51.583Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
     "published": "2026-12-02T00:52Z"
   },
   {
@@ -21,9 +21,9 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-1-2026/",
     "title": "Blogmas dia 1: Boas-vindas ao Blogmas!",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-02T03:00:51.291Z",
-    "last_updated": "2026-12-02T12:00:51.320Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
     "published": "2026-12-02T02:04Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://vinceblog.net/beautiful-sandwich/",
     "title": "BEAUTIFUL SANDWICH",
     "author": "https://vinceblog.net",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-02T13:00:51.483Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
     "published": "2026-12-02T04:38Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://unturnedhovel.bearblog.dev/epstein-relationship-alignment-axis/",
     "title": "Epstein Relationship Alignment Axis",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-02T08:00:51.299Z",
-    "last_updated": "2026-12-02T12:00:51.320Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
     "published": "2026-12-02T06:35Z"
   },
   {
@@ -295,5 +295,59 @@
     "first_seen": "2026-12-02T13:00:51.483Z",
     "last_updated": "2026-12-02T13:00:51.483Z",
     "published": "2026-12-02T12:02Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/advent-day-2-2/",
+    "title": "advent day 2 ⚹ qi gong advent",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
+    "published": "2026-12-02T06:00Z"
+  },
+  {
+    "url": "https://anani.bearblog.dev/the-summer-game-in-winter-clothes/",
+    "title": "The Summer Game in Winter Clothes",
+    "author": "https://anani.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
+    "published": "2026-12-02T13:48Z"
+  },
+  {
+    "url": "https://blog.alonso-canales.com/5-game-production-newsletters-worth-checking-out/",
+    "title": "5 game production newsletters worth checking out",
+    "author": "https://blog.alonso-canales.com",
+    "toasts": 2,
+    "first_seen": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
+    "published": "2026-12-02T13:23Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/the-promise-of-greatness/",
+    "title": "The promise of greatness.",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
+    "published": "2026-12-02T13:17Z"
+  },
+  {
+    "url": "https://cult247.bearblog.dev/whalefall-2026/",
+    "title": "Whalefall (2026)",
+    "author": "https://cult247.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
+    "published": "2026-12-02T13:10Z"
+  },
+  {
+    "url": "https://books.josephabell.co.uk/custom-leather-bound-edition-of-tress-and-the-emerald-sea/",
+    "title": "Custom Leather bound edition of Tress and the Emerald Sea",
+    "author": "https://books.josephabell.co.uk",
+    "toasts": 2,
+    "first_seen": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-02T14:00:51.856Z",
+    "published": "2026-12-02T10:52Z"
   }
 ]
