@@ -120,9 +120,9 @@
     "url": "https://www.jenn.site/berkeley/",
     "title": "Berkeley",
     "author": "https://www.jenn.site",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T07:00:51.359Z",
+    "last_updated": "2026-12-02T08:00:51.299Z",
     "published": "2026-12-02T06:01Z"
   },
   {
@@ -151,5 +151,32 @@
     "first_seen": "2026-12-02T07:00:51.359Z",
     "last_updated": "2026-12-02T07:00:51.359Z",
     "published": "2026-12-02T05:35Z"
+  },
+  {
+    "url": "https://unturnedhovel.bearblog.dev/epstein-relationship-alignment-axis/",
+    "title": "Epstein Relationship Alignment Axis",
+    "author": "https://unturnedhovel.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T08:00:51.299Z",
+    "last_updated": "2026-12-02T08:00:51.299Z",
+    "published": "2026-12-02T06:35Z"
+  },
+  {
+    "url": "https://zeina.bearblog.dev/november-2026-in-photos/",
+    "title": "November, from my camera roll",
+    "author": "https://zeina.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-02T08:00:51.299Z",
+    "last_updated": "2026-12-02T08:00:51.299Z",
+    "published": "2026-12-02T04:26Z"
+  },
+  {
+    "url": "https://morrowindnostalgia.bearblog.dev/beyond-vanilla-mods-that-redefine-the-game/",
+    "title": "Beyond Vanilla: Mods that Redefine the Game",
+    "author": "https://morrowindnostalgia.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-02T08:00:51.299Z",
+    "last_updated": "2026-12-02T08:00:51.299Z",
+    "published": "2026-12-02T08:00Z"
   }
 ]
