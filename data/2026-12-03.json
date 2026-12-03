@@ -39,9 +39,9 @@
     "url": "https://cultnorthwest.com/the-school-on-tulalip-bay/",
     "title": "The School on Tulalip Bay",
     "author": "https://cultnorthwest.com",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-03T03:00:51.479Z",
-    "last_updated": "2026-12-03T13:00:51.266Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
     "published": "2026-12-03T02:21Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://jetgirl.art/i-cant-keep-your-writing-away-from-ai/",
     "title": "I can't keep your writing away from AI.",
     "author": "https://jetgirl.art",
-    "toasts": 16,
+    "toasts": 17,
     "first_seen": "2026-12-03T08:00:51.224Z",
-    "last_updated": "2026-12-03T21:00:51.287Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
     "published": "2026-12-03T06:19Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://marblethoughts.bearblog.dev/walking-pneumonia/",
     "title": "235. “Walking pneumonia”",
     "author": "https://marblethoughts.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-03T14:00:51.232Z",
-    "last_updated": "2026-12-03T20:00:51.499Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
     "published": "2026-12-03T13:35Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://kelsey.bearblog.dev/too-woke-for-bad-santa/",
     "title": "too woke for bad santa",
     "author": "https://kelsey.bearblog.dev",
-    "toasts": 17,
+    "toasts": 19,
     "first_seen": "2026-12-03T15:00:51.265Z",
-    "last_updated": "2026-12-03T22:00:51.465Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
     "published": "2026-12-03T14:57Z"
   },
   {
@@ -525,9 +525,9 @@
     "url": "https://blog.hyeonje.website/why-im-deleting-my-instagram/",
     "title": "why I'm deleting my Instagram",
     "author": "https://blog.hyeonje.website",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-03T21:00:51.287Z",
-    "last_updated": "2026-12-03T22:00:51.465Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
     "published": "2026-12-03T20:34Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://writeodd.bearblog.dev/bootleg-boothill-pt2/",
     "title": "To Bootleg Boothill - pt.2",
     "author": "https://writeodd.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-03T22:00:51.465Z",
-    "last_updated": "2026-12-03T22:00:51.465Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
     "published": "2026-12-03T21:51Z"
   },
   {
@@ -628,5 +628,50 @@
     "first_seen": "2026-12-03T22:00:51.465Z",
     "last_updated": "2026-12-03T22:00:51.465Z",
     "published": "2026-12-03T18:04Z"
+  },
+  {
+    "url": "https://candycornsoldiers.bearblog.dev/an-apology-to-galaxian/",
+    "title": "An Apology to Galaxian",
+    "author": "https://candycornsoldiers.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
+    "published": "2026-12-03T22:42Z"
+  },
+  {
+    "url": "https://selggiw.bearblog.dev/watching-notting-hill-to-prepare-for-my-trip-to-london/",
+    "title": "Watching Notting Hill to Prepare For My Trip to London",
+    "author": "https://selggiw.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
+    "published": "2026-12-03T22:37Z"
+  },
+  {
+    "url": "https://peelingtheonion.bearblog.dev/and-when-did-you-become-such-a-boring-girl/",
+    "title": "and when did you become such a boring girl?",
+    "author": "https://peelingtheonion.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
+    "published": "2026-12-03T22:37Z"
+  },
+  {
+    "url": "https://sesame.bearblog.dev/four/",
+    "title": "four",
+    "author": "https://sesame.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
+    "published": "2026-12-03T22:17Z"
+  },
+  {
+    "url": "https://readdwarfreviews.bearblog.dev/november-wrapup/",
+    "title": "November Wrapup",
+    "author": "https://readdwarfreviews.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-03T23:00:51.318Z",
+    "published": "2026-12-03T21:44Z"
   }
 ]
