@@ -111,18 +111,18 @@
     "url": "https://vinceblog.net/beautiful-sandwich/",
     "title": "BEAUTIFUL SANDWICH",
     "author": "https://vinceblog.net",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-02T06:00:51.419Z",
-    "last_updated": "2026-12-03T00:00:51.318Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T04:38Z"
   },
   {
     "url": "https://www.jenn.site/berkeley/",
     "title": "Berkeley",
     "author": "https://www.jenn.site",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-02T07:00:51.359Z",
-    "last_updated": "2026-12-02T22:00:51.242Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T06:01Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://mrmr.bearblog.dev/advent-day-2-2/",
     "title": "advent day 2 ⚹ qi gong advent",
     "author": "https://mrmr.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-02T14:00:51.856Z",
-    "last_updated": "2026-12-02T14:00:51.856Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T06:00Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://tp65p.bearblog.dev/kpop-2/",
     "title": "kpop",
     "author": "https://tp65p.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-02T15:00:51.619Z",
-    "last_updated": "2026-12-02T17:00:51.323Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T14:09Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://rabbit-reading.bearblog.dev/day-56-ted-hughes-barry-hannah-robert-hughes/",
     "title": "Day 56: Ted Hughes, Barry Hannah, Robert Hughes",
     "author": "https://rabbit-reading.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T15:00:51.619Z",
-    "last_updated": "2026-12-02T15:00:51.619Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T14:40Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://blog.amilie.dev/linux-fedora-keys/",
     "title": "LINUX Fedora Keys",
     "author": "https://blog.amilie.dev",
-    "toasts": 28,
+    "toasts": 30,
     "first_seen": "2026-12-02T17:00:51.323Z",
-    "last_updated": "2026-12-03T00:00:51.318Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T15:47Z"
   },
   {
@@ -552,9 +552,9 @@
     "url": "https://conniesue.me/my-comfort-zone-conundrum/",
     "title": "My Comfort Zone Conundrum",
     "author": "https://conniesue.me",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-02T18:00:51.289Z",
-    "last_updated": "2026-12-02T18:00:51.289Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T16:31Z"
   },
   {
@@ -723,9 +723,9 @@
     "url": "https://dmxrob.net/a-broken-clock-is-right-twice-a-day/",
     "title": "A Broken Clock is Right Twice a Day",
     "author": "https://dmxrob.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-02T23:00:51.192Z",
-    "last_updated": "2026-12-03T00:00:51.318Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T22:10Z"
   },
   {
@@ -739,11 +739,11 @@
   },
   {
     "url": "https://elliesunsettledmind.bearblog.dev/book-brave-new-world-afterthoughts/",
-    "title": "Book: Brave New World. Afterthoughts.",
+    "title": "[Book] Brave New World. Afterthoughts.",
     "author": "https://elliesunsettledmind.bearblog.dev",
     "toasts": 3,
     "first_seen": "2026-12-02T23:00:51.192Z",
-    "last_updated": "2026-12-02T23:00:51.192Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T16:03Z"
   },
   {
@@ -786,9 +786,9 @@
     "url": "https://carlosacollazo.com/blog-design-v-23/",
     "title": "Blog Design V 2.3: Gallery, Linked Timestamps & CSS Cleanup",
     "author": "https://carlosacollazo.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-03T00:00:51.318Z",
-    "last_updated": "2026-12-03T00:00:51.318Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T23:13Z"
   },
   {
@@ -804,9 +804,36 @@
     "url": "https://lpfm.bearblog.dev/blog/que-bunito/",
     "title": "que bunito =)",
     "author": "https://lpfm.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-03T00:00:51.318Z",
-    "last_updated": "2026-12-03T00:00:51.318Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
     "published": "2026-12-02T23:04Z"
+  },
+  {
+    "url": "https://raccooness.bearblog.dev/self-titled-album/",
+    "title": "同名专",
+    "author": "https://raccooness.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-03T01:00:51.394Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
+    "published": "2026-12-02T23:49Z"
+  },
+  {
+    "url": "https://num7.paranormalis.com/teppen-is-officially-gone/",
+    "title": "Teppen is Officially Gone",
+    "author": "https://num7.paranormalis.com",
+    "toasts": 2,
+    "first_seen": "2026-12-03T01:00:51.394Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
+    "published": "2026-12-02T23:52Z"
+  },
+  {
+    "url": "https://ambers.blog/isabelle/",
+    "title": "Isabelle...",
+    "author": "https://ambers.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-03T01:00:51.394Z",
+    "last_updated": "2026-12-03T01:00:51.394Z",
+    "published": "2026-12-02T22:33Z"
   }
 ]
