@@ -12,9 +12,9 @@
     "url": "https://em-online.bearblog.dev/do-you-think-your-audience-is-dumb/",
     "title": "Do you think your audience is dumb?",
     "author": "https://em-online.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T01:00:51.394Z",
-    "last_updated": "2026-12-03T04:00:51.397Z",
+    "last_updated": "2026-12-03T10:00:51.556Z",
     "published": "2026-12-03T00:01Z"
   },
   {
@@ -93,9 +93,9 @@
     "url": "https://www.jenn.site/survivorship-bias-for-survivors/",
     "title": "Survivorship Bias for Survivors",
     "author": "https://www.jenn.site",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-03T06:00:51.221Z",
-    "last_updated": "2026-12-03T09:00:51.299Z",
+    "last_updated": "2026-12-03T10:00:51.556Z",
     "published": "2026-12-03T05:53Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://www.vaudevillegho.st/cool-music-from-2026/",
     "title": "cool music from 2026",
     "author": "https://www.vaudevillegho.st",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T08:00:51.224Z",
-    "last_updated": "2026-12-03T09:00:51.299Z",
+    "last_updated": "2026-12-03T10:00:51.556Z",
     "published": "2026-12-03T07:44Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://thoughts.pivic.com/spotify-wrapped-in-2026/",
     "title": "Spotify, wrapped in 2026",
     "author": "https://thoughts.pivic.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T08:00:51.224Z",
-    "last_updated": "2026-12-03T09:00:51.299Z",
+    "last_updated": "2026-12-03T10:00:51.556Z",
     "published": "2026-12-03T07:07Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://jetgirl.art/i-cant-keep-your-writing-away-from-ai/",
     "title": "I can't keep your writing away from AI.",
     "author": "https://jetgirl.art",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T08:00:51.224Z",
-    "last_updated": "2026-12-03T09:00:51.299Z",
+    "last_updated": "2026-12-03T10:00:51.556Z",
     "published": "2026-12-03T06:19Z"
   },
   {
@@ -178,5 +178,14 @@
     "first_seen": "2026-12-03T09:00:51.299Z",
     "last_updated": "2026-12-03T09:00:51.299Z",
     "published": "2026-12-03T06:00Z"
+  },
+  {
+    "url": "https://mataherry.bearblog.dev/oh-dear-donkey/",
+    "title": "Oh Dear Donkey",
+    "author": "https://mataherry.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-03T10:00:51.556Z",
+    "last_updated": "2026-12-03T10:00:51.556Z",
+    "published": "2026-12-03T07:38Z"
   }
 ]
