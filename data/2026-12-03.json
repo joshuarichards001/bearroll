@@ -21,9 +21,9 @@
     "url": "https://www.wmprkr.xyz/dedicember-brandon/",
     "title": "Dedicember: Brandon",
     "author": "https://www.wmprkr.xyz",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-03T02:00:51.294Z",
-    "last_updated": "2026-12-03T09:00:51.299Z",
+    "last_updated": "2026-12-03T11:00:51.323Z",
     "published": "2026-12-03T01:36Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://jetgirl.art/i-cant-keep-your-writing-away-from-ai/",
     "title": "I can't keep your writing away from AI.",
     "author": "https://jetgirl.art",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-03T08:00:51.224Z",
-    "last_updated": "2026-12-03T10:00:51.556Z",
+    "last_updated": "2026-12-03T11:00:51.323Z",
     "published": "2026-12-03T06:19Z"
   },
   {
@@ -187,5 +187,23 @@
     "first_seen": "2026-12-03T10:00:51.556Z",
     "last_updated": "2026-12-03T10:00:51.556Z",
     "published": "2026-12-03T07:38Z"
+  },
+  {
+    "url": "https://pretendtypewriter.net/making-candles-from-scratch/",
+    "title": "MAKING CANDLES FROM SCRATCH",
+    "author": "https://pretendtypewriter.net",
+    "toasts": 2,
+    "first_seen": "2026-12-03T11:00:51.323Z",
+    "last_updated": "2026-12-03T11:00:51.323Z",
+    "published": "2026-12-03T10:25Z"
+  },
+  {
+    "url": "https://malix-good.bearblog.dev/lhypermobilite-nest-pas-un-syndrome-ehler-danlos/",
+    "title": "L'hypermobilité n'est pas un syndrome Ehler-Danlos",
+    "author": "https://malix-good.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-03T11:00:51.323Z",
+    "last_updated": "2026-12-03T11:00:51.323Z",
+    "published": "2026-12-03T10:16Z"
   }
 ]

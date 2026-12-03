@@ -489,9 +489,9 @@
     "url": "https://coreyblogs.com/a-quick-hello-from-cozy-london/",
     "title": "...a quick hello from cozy London.",
     "author": "https://coreyblogs.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-02T18:00:51.289Z",
-    "last_updated": "2026-12-03T04:00:51.397Z",
+    "last_updated": "2026-12-03T11:00:51.323Z",
     "published": "2026-12-02T16:48Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://blog.amilie.dev/ublue-update-nvidia/",
     "title": "Fedora NVIDIA Ublue Update Script",
     "author": "https://blog.amilie.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-02T20:00:51.323Z",
-    "last_updated": "2026-12-03T03:00:51.479Z",
+    "last_updated": "2026-12-03T11:00:51.323Z",
     "published": "2026-12-02T17:38Z"
   },
   {
@@ -804,9 +804,9 @@
     "url": "https://lpfm.bearblog.dev/blog/que-bunito/",
     "title": "que bunito =)",
     "author": "https://lpfm.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T00:00:51.318Z",
-    "last_updated": "2026-12-03T01:00:51.394Z",
+    "last_updated": "2026-12-03T11:00:51.323Z",
     "published": "2026-12-02T23:04Z"
   },
   {
@@ -829,11 +829,11 @@
   },
   {
     "url": "https://ambers.blog/isabelle/",
-    "title": "Isabelle...",
+    "title": "Isabelle.",
     "author": "https://ambers.blog",
     "toasts": 5,
     "first_seen": "2026-12-03T01:00:51.394Z",
-    "last_updated": "2026-12-03T05:00:51.297Z",
+    "last_updated": "2026-12-03T11:00:51.323Z",
     "published": "2026-12-02T22:33Z"
   },
   {
