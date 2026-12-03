@@ -12,9 +12,9 @@
     "url": "https://em-online.bearblog.dev/do-you-think-your-audience-is-dumb/",
     "title": "Do you think your audience is dumb?",
     "author": "https://em-online.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-03T01:00:51.394Z",
-    "last_updated": "2026-12-03T01:00:51.394Z",
+    "last_updated": "2026-12-03T04:00:51.397Z",
     "published": "2026-12-03T00:01Z"
   },
   {
@@ -48,18 +48,36 @@
     "url": "https://redlantern.bearblog.dev/dancing-in-the-cold-wind-tombs-cycle-the-mindflayer/",
     "title": "Dancing in the Cold Wind (TOMBS cycle: the Mindflayer)",
     "author": "https://redlantern.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-03T03:00:51.479Z",
-    "last_updated": "2026-12-03T03:00:51.479Z",
+    "last_updated": "2026-12-03T04:00:51.397Z",
     "published": "2026-12-03T02:50Z"
   },
   {
     "url": "https://dead-internet.bearblog.dev/looking-back-on-your-own-digital-footprint/",
     "title": "Looking back on your own digital footprint",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-03T03:00:51.479Z",
-    "last_updated": "2026-12-03T03:00:51.479Z",
+    "last_updated": "2026-12-03T04:00:51.397Z",
     "published": "2026-12-03T02:22Z"
+  },
+  {
+    "url": "https://reverie.bearblog.dev/blogging-advent-ii-joyful-jealousy/",
+    "title": "blogging advent (ii)  | joyful jealousy",
+    "author": "https://reverie.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-03T04:00:51.397Z",
+    "last_updated": "2026-12-03T04:00:51.397Z",
+    "published": "2026-12-03T03:37Z"
+  },
+  {
+    "url": "https://mugofacorns.bearblog.dev/the-only-game-my-eyes-dont-glaze-over-for/",
+    "title": "The Only Game My Eyes Don't Glaze Over For",
+    "author": "https://mugofacorns.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-03T04:00:51.397Z",
+    "last_updated": "2026-12-03T04:00:51.397Z",
+    "published": "2026-12-03T02:12Z"
   }
 ]
