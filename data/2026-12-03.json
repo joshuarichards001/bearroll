@@ -93,9 +93,9 @@
     "url": "https://www.jenn.site/survivorship-bias-for-survivors/",
     "title": "Survivorship Bias for Survivors",
     "author": "https://www.jenn.site",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-03T06:00:51.221Z",
-    "last_updated": "2026-12-03T18:00:51.312Z",
+    "last_updated": "2026-12-03T19:00:51.316Z",
     "published": "2026-12-03T05:53Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://mikahgosto.bearblog.dev/vem-ficar-de-ranco-comigo-yyyeeeeeyyy-o/",
     "title": "Vem ficar de ranço comigo yyyeeeeeyyy \\o/",
     "author": "https://mikahgosto.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T17:00:51.309Z",
-    "last_updated": "2026-12-03T18:00:51.312Z",
+    "last_updated": "2026-12-03T19:00:51.316Z",
     "published": "2026-12-03T16:37Z"
   },
   {
@@ -484,5 +484,23 @@
     "first_seen": "2026-12-03T18:00:51.312Z",
     "last_updated": "2026-12-03T18:00:51.312Z",
     "published": "2026-12-03T13:22Z"
+  },
+  {
+    "url": "https://techdemo.com.br/separando-artigos-e-microblog-no-dashboard-do-bear-blog/",
+    "title": "Separando artigos e microblog no dashboard do Bear Blog",
+    "author": "https://techdemo.com.br",
+    "toasts": 2,
+    "first_seen": "2026-12-03T19:00:51.316Z",
+    "last_updated": "2026-12-03T19:00:51.316Z",
+    "published": "2026-12-03T18:59Z"
+  },
+  {
+    "url": "https://onlinegoddess.net/2026/12/dedicember-james-zhan/",
+    "title": "Dedicember - James Zhan",
+    "author": "https://onlinegoddess.net",
+    "toasts": 2,
+    "first_seen": "2026-12-03T19:00:51.316Z",
+    "last_updated": "2026-12-03T19:00:51.316Z",
+    "published": "2026-12-03T18:10Z"
   }
 ]
