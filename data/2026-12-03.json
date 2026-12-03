@@ -39,9 +39,9 @@
     "url": "https://cultnorthwest.com/the-school-on-tulalip-bay/",
     "title": "The School on Tulalip Bay",
     "author": "https://cultnorthwest.com",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-03T03:00:51.479Z",
-    "last_updated": "2026-12-03T03:00:51.479Z",
+    "last_updated": "2026-12-03T05:00:51.297Z",
     "published": "2026-12-03T02:21Z"
   },
   {
@@ -79,5 +79,14 @@
     "first_seen": "2026-12-03T04:00:51.397Z",
     "last_updated": "2026-12-03T04:00:51.397Z",
     "published": "2026-12-03T02:12Z"
+  },
+  {
+    "url": "https://mrfb.bearblog.dev/learning-to-use-paper/",
+    "title": "learning to use paper",
+    "author": "https://mrfb.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-03T05:00:51.297Z",
+    "last_updated": "2026-12-03T05:00:51.297Z",
+    "published": "2026-12-03T04:21Z"
   }
 ]
