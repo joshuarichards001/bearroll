@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T08:00:51.252Z",
+    "last_updated": "2026-12-04T09:00:51.429Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://www.jenn.site/method-acting/",
     "title": "Method Acting",
     "author": "https://www.jenn.site",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-04T06:00:51.308Z",
-    "last_updated": "2026-12-04T08:00:51.252Z",
+    "last_updated": "2026-12-04T09:00:51.429Z",
     "published": "2026-12-04T04:31Z"
   },
   {
@@ -169,5 +169,23 @@
     "first_seen": "2026-12-04T08:00:51.252Z",
     "last_updated": "2026-12-04T08:00:51.252Z",
     "published": "2026-12-04T05:19Z"
+  },
+  {
+    "url": "https://readingrecluse.bearblog.dev/we-were-forbidden-by-jacqueline-harpman/",
+    "title": "\"We Were Forbidden\" by Jacqueline Harpman",
+    "author": "https://readingrecluse.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T09:00:51.429Z",
+    "last_updated": "2026-12-04T09:00:51.429Z",
+    "published": "2026-12-04T08:54Z"
+  },
+  {
+    "url": "https://urflow.bearblog.dev/roguelites-9999/",
+    "title": "Roguelites: 9999",
+    "author": "https://urflow.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T09:00:51.429Z",
+    "last_updated": "2026-12-04T09:00:51.429Z",
+    "published": "2026-12-04T08:43Z"
   }
 ]
