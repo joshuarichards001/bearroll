@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 17,
+    "toasts": 19,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T13:00:51.370Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -165,18 +165,18 @@
     "url": "https://totallynotavampire.bearblog.dev/what-do-they-expect-us-to-do/",
     "title": "What do they expect us to do?",
     "author": "https://totallynotavampire.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T08:00:51.252Z",
-    "last_updated": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T13:00:51.370Z",
     "published": "2026-12-04T05:19Z"
   },
   {
     "url": "https://readingrecluse.bearblog.dev/we-were-forbidden-by-jacqueline-harpman/",
     "title": "\"We Were Forbidden\" by Jacqueline Harpman",
     "author": "https://readingrecluse.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-04T09:00:51.429Z",
-    "last_updated": "2026-12-04T09:00:51.429Z",
+    "last_updated": "2026-12-04T13:00:51.370Z",
     "published": "2026-12-04T08:54Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://tism.help/im-sort-of-ok-with-stuff-now/",
     "title": "I'm sort of ok with stuff now",
     "author": "https://tism.help",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-04T10:00:51.255Z",
-    "last_updated": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T13:00:51.370Z",
     "published": "2026-12-04T08:21Z"
   },
   {
@@ -277,5 +277,14 @@
     "first_seen": "2026-12-04T12:00:51.264Z",
     "last_updated": "2026-12-04T12:00:51.264Z",
     "published": "2026-12-04T05:31Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/extinction-event-programmers/",
+    "title": "Extinction event: programmers",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-04T13:00:51.370Z",
+    "last_updated": "2026-12-04T13:00:51.370Z",
+    "published": "2026-12-04T11:39Z"
   }
 ]
