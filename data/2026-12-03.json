@@ -93,9 +93,9 @@
     "url": "https://www.jenn.site/survivorship-bias-for-survivors/",
     "title": "Survivorship Bias for Survivors",
     "author": "https://www.jenn.site",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-03T06:00:51.221Z",
-    "last_updated": "2026-12-03T22:00:51.465Z",
+    "last_updated": "2026-12-04T00:00:51.197Z",
     "published": "2026-12-03T05:53Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://jetgirl.art/i-cant-keep-your-writing-away-from-ai/",
     "title": "I can't keep your writing away from AI.",
     "author": "https://jetgirl.art",
-    "toasts": 17,
+    "toasts": 18,
     "first_seen": "2026-12-03T08:00:51.224Z",
-    "last_updated": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-04T00:00:51.197Z",
     "published": "2026-12-03T06:19Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://kelsey.bearblog.dev/too-woke-for-bad-santa/",
     "title": "too woke for bad santa",
     "author": "https://kelsey.bearblog.dev",
-    "toasts": 19,
+    "toasts": 22,
     "first_seen": "2026-12-03T15:00:51.265Z",
-    "last_updated": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-04T00:00:51.197Z",
     "published": "2026-12-03T14:57Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-2-2026/",
     "title": "Blogmas dia 2: Presente do Benji e chateações.",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-03T15:00:51.265Z",
-    "last_updated": "2026-12-03T16:00:51.455Z",
+    "last_updated": "2026-12-04T00:00:51.197Z",
     "published": "2026-12-03T01:43Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://blighttown.bearblog.dev/i-dont-understand-corporate-people/",
     "title": "I don't understand corporate people",
     "author": "https://blighttown.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-03T17:00:51.309Z",
-    "last_updated": "2026-12-03T22:00:51.465Z",
+    "last_updated": "2026-12-04T00:00:51.197Z",
     "published": "2026-12-03T16:34Z"
   },
   {
@@ -651,9 +651,9 @@
     "url": "https://peelingtheonion.bearblog.dev/and-when-did-you-become-such-a-boring-girl/",
     "title": "and when did you become such a boring girl?",
     "author": "https://peelingtheonion.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-03T23:00:51.318Z",
-    "last_updated": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-04T00:00:51.197Z",
     "published": "2026-12-03T22:37Z"
   },
   {
@@ -673,5 +673,23 @@
     "first_seen": "2026-12-03T23:00:51.318Z",
     "last_updated": "2026-12-03T23:00:51.318Z",
     "published": "2026-12-03T21:44Z"
+  },
+  {
+    "url": "https://bez-lightyear.bearblog.dev/i-destroyed-the-planet/",
+    "title": "I destroyed the planet",
+    "author": "https://bez-lightyear.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-04T00:00:51.197Z",
+    "last_updated": "2026-12-04T00:00:51.197Z",
+    "published": "2026-12-03T23:15Z"
+  },
+  {
+    "url": "https://giuls.bearblog.dev/i-almost-got-locked-out-of-my-house-today/",
+    "title": "i almost got locked out of my house today",
+    "author": "https://giuls.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T00:00:51.197Z",
+    "last_updated": "2026-12-04T00:00:51.197Z",
+    "published": "2026-12-03T22:59Z"
   }
 ]
