@@ -75,18 +75,18 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 27,
+    "toasts": 28,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T18:00:51.353Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
     "published": "2026-12-04T02:52Z"
   },
   {
     "url": "https://dead-internet.bearblog.dev/deeply-rooted-desire-for-attention/",
     "title": "Deeply rooted desire for attention",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T07:00:51.348Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
     "published": "2026-12-04T03:27Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://itsme.bearblog.dev/extinction-event-programmers/",
     "title": "Extinction event: programmers",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-04T13:00:51.370Z",
-    "last_updated": "2026-12-04T16:00:51.531Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
     "published": "2026-12-04T11:39Z"
   },
   {
@@ -462,9 +462,72 @@
     "url": "https://tbr.bearblog.dev/staring-into-the-abyss-a-mosaic-strict-progression-concept/",
     "title": "Staring Into the Abyss, a MOSAIC Strict Progression Concept",
     "author": "https://tbr.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-04T18:00:51.353Z",
-    "last_updated": "2026-12-04T18:00:51.353Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
     "published": "2026-12-04T17:09Z"
+  },
+  {
+    "url": "https://coreyblogs.com/the-weekly-ellie-5/",
+    "title": "...the weekly Ellie!",
+    "author": "https://coreyblogs.com",
+    "toasts": 3,
+    "first_seen": "2026-12-04T19:00:51.498Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
+    "published": "2026-12-04T17:40Z"
+  },
+  {
+    "url": "https://joshgriffiths.site/re-examining-10-years-of-game-of-the-year-picks/",
+    "title": "Re-examining 10 Years of Game of the Year Picks",
+    "author": "https://joshgriffiths.site",
+    "toasts": 2,
+    "first_seen": "2026-12-04T19:00:51.498Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
+    "published": "2026-12-04T18:33Z"
+  },
+  {
+    "url": "https://lnebres.bearblog.dev/a-bookstore-kind-of-day/",
+    "title": "a bookstore kind of day",
+    "author": "https://lnebres.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T19:00:51.498Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
+    "published": "2026-12-04T18:29Z"
+  },
+  {
+    "url": "https://marcg.net/nothing-is-better-than-cleaning/",
+    "title": "Nothing is better than cleaning",
+    "author": "https://marcg.net",
+    "toasts": 2,
+    "first_seen": "2026-12-04T19:00:51.498Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
+    "published": "2026-12-04T18:11Z"
+  },
+  {
+    "url": "https://explicatingelle.bearblog.dev/bad-day-or-i-just-want-to-complain/",
+    "title": "Bad Day, or I Just Want to Complain",
+    "author": "https://explicatingelle.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T19:00:51.498Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
+    "published": "2026-12-04T18:06Z"
+  },
+  {
+    "url": "https://danielducharme.net/surinformation-et-reseaux-sociaux/",
+    "title": "Surinformation et réseaux sociaux",
+    "author": "https://danielducharme.net",
+    "toasts": 3,
+    "first_seen": "2026-12-04T19:00:51.498Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
+    "published": "2026-12-04T05:00Z"
+  },
+  {
+    "url": "https://rynxarchives.bearblog.dev/curse-and-grace/",
+    "title": "Curse and Grace",
+    "author": "https://rynxarchives.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T19:00:51.498Z",
+    "last_updated": "2026-12-04T19:00:51.498Z",
+    "published": "2026-12-04T17:36Z"
   }
 ]
