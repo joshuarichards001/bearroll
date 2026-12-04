@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 21,
+    "toasts": 22,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T14:00:51.227Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://readingrecluse.bearblog.dev/we-were-forbidden-by-jacqueline-harpman/",
     "title": "\"We Were Forbidden\" by Jacqueline Harpman",
     "author": "https://readingrecluse.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T09:00:51.429Z",
-    "last_updated": "2026-12-04T13:00:51.370Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
     "published": "2026-12-04T08:54Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://tism.help/im-sort-of-ok-with-stuff-now/",
     "title": "I'm sort of ok with stuff now",
     "author": "https://tism.help",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-04T10:00:51.255Z",
-    "last_updated": "2026-12-04T13:00:51.370Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
     "published": "2026-12-04T08:21Z"
   },
   {
@@ -291,9 +291,9 @@
     "url": "https://blog.avas.space/proper-interior-design-for-fantasy-species/",
     "title": "proper interior design for fantasy species",
     "author": "https://blog.avas.space",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-04T14:00:51.227Z",
-    "last_updated": "2026-12-04T14:00:51.227Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
     "published": "2026-12-04T13:43Z"
   },
   {
@@ -313,5 +313,50 @@
     "first_seen": "2026-12-04T14:00:51.227Z",
     "last_updated": "2026-12-04T14:00:51.227Z",
     "published": "2026-12-04T13:24Z"
+  },
+  {
+    "url": "https://ljb.fyi/great-mistakes/",
+    "title": "great mistakes",
+    "author": "https://ljb.fyi",
+    "toasts": 2,
+    "first_seen": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
+    "published": "2026-12-04T14:59Z"
+  },
+  {
+    "url": "https://galacticman.bearblog.dev/quit-posing-for-video-titles-you-lunatics/",
+    "title": "Quit Posing for Video Titles, You Lunatics",
+    "author": "https://galacticman.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
+    "published": "2026-12-04T14:37Z"
+  },
+  {
+    "url": "https://lordtoots.bearblog.dev/climate-activism-damned-if-you-do-and-damned-if-you-dont/",
+    "title": "Climate activism: Damned if you do and damned if you don't",
+    "author": "https://lordtoots.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
+    "published": "2026-12-04T14:26Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/minha-vida-em-novembro/",
+    "title": "Minha vida em Novembro",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
+    "published": "2026-12-04T14:11Z"
+  },
+  {
+    "url": "https://kelsey.bearblog.dev/good-things-are-happening/",
+    "title": "good things are happening",
+    "author": "https://kelsey.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T15:00:51.628Z",
+    "published": "2026-12-04T13:35Z"
   }
 ]
