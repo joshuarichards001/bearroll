@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 13,
+    "toasts": 15,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T09:00:51.429Z",
+    "last_updated": "2026-12-04T10:00:51.255Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://deerhoof.website/spotify-26/",
     "title": "spotify 26",
     "author": "https://deerhoof.website",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T06:00:51.308Z",
-    "last_updated": "2026-12-04T07:00:51.348Z",
+    "last_updated": "2026-12-04T10:00:51.255Z",
     "published": "2026-12-04T04:37Z"
   },
   {
@@ -187,5 +187,23 @@
     "first_seen": "2026-12-04T09:00:51.429Z",
     "last_updated": "2026-12-04T09:00:51.429Z",
     "published": "2026-12-04T08:43Z"
+  },
+  {
+    "url": "https://tism.help/im-sort-of-ok-with-stuff-now/",
+    "title": "I'm sort of ok with stuff now",
+    "author": "https://tism.help",
+    "toasts": 4,
+    "first_seen": "2026-12-04T10:00:51.255Z",
+    "last_updated": "2026-12-04T10:00:51.255Z",
+    "published": "2026-12-04T08:21Z"
+  },
+  {
+    "url": "https://karik.bearblog.dev/10-30-growth-mode/",
+    "title": "从 1.0 到 3.0：增长模式的演化与正在发生的坍塌",
+    "author": "https://karik.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T10:00:51.255Z",
+    "last_updated": "2026-12-04T10:00:51.255Z",
+    "published": "2026-12-04T09:29Z"
   }
 ]
