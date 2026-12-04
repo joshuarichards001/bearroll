@@ -192,9 +192,9 @@
     "url": "https://tism.help/im-sort-of-ok-with-stuff-now/",
     "title": "I'm sort of ok with stuff now",
     "author": "https://tism.help",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-04T10:00:51.255Z",
-    "last_updated": "2026-12-04T10:00:51.255Z",
+    "last_updated": "2026-12-04T11:00:51.326Z",
     "published": "2026-12-04T08:21Z"
   },
   {
@@ -205,5 +205,32 @@
     "first_seen": "2026-12-04T10:00:51.255Z",
     "last_updated": "2026-12-04T10:00:51.255Z",
     "published": "2026-12-04T09:29Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/another-christmas-thing-you-can-do/",
+    "title": "Another Christmas thing you can do",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 3,
+    "first_seen": "2026-12-04T11:00:51.326Z",
+    "last_updated": "2026-12-04T11:00:51.326Z",
+    "published": "2026-12-04T07:54Z"
+  },
+  {
+    "url": "https://ulquiorra.bearblog.dev/a-bird-in-the-hand-is-worth-two-in-the-bush/",
+    "title": "A bird in the hand is worth two in the bush",
+    "author": "https://ulquiorra.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T11:00:51.326Z",
+    "last_updated": "2026-12-04T11:00:51.326Z",
+    "published": "2026-12-04T09:49Z"
+  },
+  {
+    "url": "https://heyimbriel.bearblog.dev/blogmas-dia-3-2026/",
+    "title": "Blogmas dia 3: Vai ficar tudo bem, não vai?",
+    "author": "https://heyimbriel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T11:00:51.326Z",
+    "last_updated": "2026-12-04T11:00:51.326Z",
+    "published": "2026-12-04T02:29Z"
   }
 ]
