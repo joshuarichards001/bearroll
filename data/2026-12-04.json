@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 22,
+    "toasts": 24,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://tism.help/im-sort-of-ok-with-stuff-now/",
     "title": "I'm sort of ok with stuff now",
     "author": "https://tism.help",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-04T10:00:51.255Z",
-    "last_updated": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
     "published": "2026-12-04T08:21Z"
   },
   {
@@ -282,18 +282,18 @@
     "url": "https://itsme.bearblog.dev/extinction-event-programmers/",
     "title": "Extinction event: programmers",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 6,
+    "toasts": 9,
     "first_seen": "2026-12-04T13:00:51.370Z",
-    "last_updated": "2026-12-04T14:00:51.227Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
     "published": "2026-12-04T11:39Z"
   },
   {
     "url": "https://blog.avas.space/proper-interior-design-for-fantasy-species/",
     "title": "proper interior design for fantasy species",
     "author": "https://blog.avas.space",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-04T14:00:51.227Z",
-    "last_updated": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
     "published": "2026-12-04T13:43Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://galacticman.bearblog.dev/quit-posing-for-video-titles-you-lunatics/",
     "title": "Quit Posing for Video Titles, You Lunatics",
     "author": "https://galacticman.bearblog.dev",
-    "toasts": 2,
+    "toasts": 7,
     "first_seen": "2026-12-04T15:00:51.628Z",
-    "last_updated": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
     "published": "2026-12-04T14:37Z"
   },
   {
@@ -354,9 +354,63 @@
     "url": "https://kelsey.bearblog.dev/good-things-are-happening/",
     "title": "good things are happening",
     "author": "https://kelsey.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-04T15:00:51.628Z",
-    "last_updated": "2026-12-04T15:00:51.628Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
     "published": "2026-12-04T13:35Z"
+  },
+  {
+    "url": "https://anarchaeopteryx.bearblog.dev/2026-12-04-week-49-digest/",
+    "title": "2026 Week 49 Digest",
+    "author": "https://anarchaeopteryx.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-04T16:00:51.531Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
+    "published": "2026-12-04T14:00Z"
+  },
+  {
+    "url": "https://mikahgosto.bearblog.dev/31-porque-eu-sou-lokaaaa/",
+    "title": "#31 🤏🏼 Porque eu sou lokaaaa",
+    "author": "https://mikahgosto.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T16:00:51.531Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
+    "published": "2026-12-04T14:59Z"
+  },
+  {
+    "url": "https://drglowcatsdebuglog.bearblog.dev/my-v-has-risen-to-the-top/",
+    "title": "My V Has Risen to the Top",
+    "author": "https://drglowcatsdebuglog.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T16:00:51.531Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
+    "published": "2026-12-04T14:31Z"
+  },
+  {
+    "url": "https://blogdoth.bearblog.dev/uma-possivel-noite-no-aeroporto/",
+    "title": "Uma possível noite no aeroporto",
+    "author": "https://blogdoth.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-04T16:00:51.531Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
+    "published": "2026-12-04T00:50Z"
+  },
+  {
+    "url": "https://lordtoots.bearblog.dev/dedicember-a-bloggy-mess-dark-humour/",
+    "title": "Dedicember: A Bloggy Mess' dark humour",
+    "author": "https://lordtoots.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T16:00:51.531Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
+    "published": "2026-12-04T12:56Z"
+  },
+  {
+    "url": "https://marblethoughts.bearblog.dev/love-builds-momentum/",
+    "title": "236. Love builds its own momentum",
+    "author": "https://marblethoughts.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T16:00:51.531Z",
+    "last_updated": "2026-12-04T16:00:51.531Z",
+    "published": "2026-12-04T11:39Z"
   }
 ]
