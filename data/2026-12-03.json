@@ -246,9 +246,9 @@
     "url": "https://blog.solazy.me/20261203/",
     "title": "没有洗手间的饭店",
     "author": "https://blog.solazy.me",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T14:00:51.232Z",
-    "last_updated": "2026-12-03T14:00:51.232Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T13:00Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://th.blog.br/vamos-de-blogmas/",
     "title": "vamos de blogmas",
     "author": "https://th.blog.br",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-03T14:00:51.232Z",
-    "last_updated": "2026-12-03T20:00:51.499Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T12:40Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://kelsey.bearblog.dev/too-woke-for-bad-santa/",
     "title": "too woke for bad santa",
     "author": "https://kelsey.bearblog.dev",
-    "toasts": 22,
+    "toasts": 23,
     "first_seen": "2026-12-03T15:00:51.265Z",
-    "last_updated": "2026-12-04T00:00:51.197Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T14:57Z"
   },
   {
@@ -399,9 +399,9 @@
     "url": "https://okayseurat.bearblog.dev/notes-on-the-rmxsfmoma-exhibit/",
     "title": "Notes on the RMxSFMOMA Exhibit",
     "author": "https://okayseurat.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T17:00:51.309Z",
-    "last_updated": "2026-12-03T17:00:51.309Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T15:40Z"
   },
   {
@@ -498,9 +498,9 @@
     "url": "https://onlinegoddess.net/2026/12/dedicember-james-zhan/",
     "title": "Dedicember - James Zhan",
     "author": "https://onlinegoddess.net",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-03T19:00:51.316Z",
-    "last_updated": "2026-12-03T22:00:51.465Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T18:10Z"
   },
   {
@@ -525,9 +525,9 @@
     "url": "https://blog.hyeonje.website/why-im-deleting-my-instagram/",
     "title": "why I'm deleting my Instagram",
     "author": "https://blog.hyeonje.website",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-03T21:00:51.287Z",
-    "last_updated": "2026-12-03T23:00:51.318Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T20:34Z"
   },
   {
@@ -570,9 +570,9 @@
     "url": "https://coreyblogs.com/one-little-known-fact-about-big-ben/",
     "title": "...one little-known fact about Big Ben.",
     "author": "https://coreyblogs.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-03T21:00:51.287Z",
-    "last_updated": "2026-12-03T22:00:51.465Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T18:11Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://robertbirming.com/missed-a-spot/",
     "title": "Missed a spot",
     "author": "https://robertbirming.com",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-03T22:00:51.465Z",
-    "last_updated": "2026-12-03T22:00:51.465Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T20:24Z"
   },
   {
@@ -678,9 +678,9 @@
     "url": "https://bez-lightyear.bearblog.dev/i-destroyed-the-planet/",
     "title": "I destroyed the planet",
     "author": "https://bez-lightyear.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-04T00:00:51.197Z",
-    "last_updated": "2026-12-04T00:00:51.197Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
     "published": "2026-12-03T23:15Z"
   },
   {
@@ -691,5 +691,41 @@
     "first_seen": "2026-12-04T00:00:51.197Z",
     "last_updated": "2026-12-04T00:00:51.197Z",
     "published": "2026-12-03T22:59Z"
+  },
+  {
+    "url": "https://gowestyoungman.bearblog.dev/ford-diaries-inventory/",
+    "title": "Ford Diaries - Inventory",
+    "author": "https://gowestyoungman.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T01:00:51.289Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
+    "published": "2026-12-03T23:57Z"
+  },
+  {
+    "url": "https://shreckoner.bearblog.dev/ai-infra-04-training-runtime/",
+    "title": "<AI Infra Atlas> 学习笔记04 / TRAINING RUNTIME",
+    "author": "https://shreckoner.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T01:00:51.289Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
+    "published": "2026-12-03T23:48Z"
+  },
+  {
+    "url": "https://maythecliche.bearblog.dev/novembers-little-joys/",
+    "title": "November’s Little Joys",
+    "author": "https://maythecliche.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T01:00:51.289Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
+    "published": "2026-12-03T21:35Z"
+  },
+  {
+    "url": "https://aporiae.bearblog.dev/is-rust-object-oriented/",
+    "title": "Is Rust Object Oriented?",
+    "author": "https://aporiae.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T01:00:51.289Z",
+    "last_updated": "2026-12-04T01:00:51.289Z",
+    "published": "2026-12-03T20:51Z"
   }
 ]
