@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T07:00:51.348Z",
+    "last_updated": "2026-12-04T08:00:51.252Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://www.jenn.site/method-acting/",
     "title": "Method Acting",
     "author": "https://www.jenn.site",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-04T06:00:51.308Z",
-    "last_updated": "2026-12-04T06:00:51.308Z",
+    "last_updated": "2026-12-04T08:00:51.252Z",
     "published": "2026-12-04T04:31Z"
   },
   {
@@ -151,5 +151,23 @@
     "first_seen": "2026-12-04T06:00:51.308Z",
     "last_updated": "2026-12-04T07:00:51.348Z",
     "published": "2026-12-04T04:37Z"
+  },
+  {
+    "url": "https://blog.dante.cool/post-thanksgiving-update/",
+    "title": "post-thanksgiving update",
+    "author": "https://blog.dante.cool",
+    "toasts": 2,
+    "first_seen": "2026-12-04T08:00:51.252Z",
+    "last_updated": "2026-12-04T08:00:51.252Z",
+    "published": "2026-12-04T05:30Z"
+  },
+  {
+    "url": "https://totallynotavampire.bearblog.dev/what-do-they-expect-us-to-do/",
+    "title": "What do they expect us to do?",
+    "author": "https://totallynotavampire.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T08:00:51.252Z",
+    "last_updated": "2026-12-04T08:00:51.252Z",
+    "published": "2026-12-04T05:19Z"
   }
 ]
