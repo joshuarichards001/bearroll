@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 15,
+    "toasts": 17,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T10:00:51.255Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -102,9 +102,9 @@
     "url": "https://smallsustainablenotes.bearblog.dev/the-resume-problem/",
     "title": "the résumé problem",
     "author": "https://smallsustainablenotes.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T05:00:51.200Z",
-    "last_updated": "2026-12-04T05:00:51.200Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
     "published": "2026-12-04T04:07Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://kurozu-cho.bearblog.dev/dostoievski-e-avidez/",
     "title": "Sobre Dostoiévski e avidez",
     "author": "https://kurozu-cho.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-04T06:00:51.308Z",
-    "last_updated": "2026-12-04T06:00:51.308Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
     "published": "2026-12-04T05:56Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://totallynotavampire.bearblog.dev/what-do-they-expect-us-to-do/",
     "title": "What do they expect us to do?",
     "author": "https://totallynotavampire.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-04T08:00:51.252Z",
-    "last_updated": "2026-12-04T08:00:51.252Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
     "published": "2026-12-04T05:19Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://tism.help/im-sort-of-ok-with-stuff-now/",
     "title": "I'm sort of ok with stuff now",
     "author": "https://tism.help",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-04T10:00:51.255Z",
-    "last_updated": "2026-12-04T11:00:51.326Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
     "published": "2026-12-04T08:21Z"
   },
   {
@@ -228,9 +228,54 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-3-2026/",
     "title": "Blogmas dia 3: Vai ficar tudo bem, não vai?",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-04T11:00:51.326Z",
-    "last_updated": "2026-12-04T11:00:51.326Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
     "published": "2026-12-04T02:29Z"
+  },
+  {
+    "url": "https://timhayes.net/sight-and-sound-films-of-2026/",
+    "title": "You guys speak wolf: Sight and Sound films of 2026",
+    "author": "https://timhayes.net",
+    "toasts": 2,
+    "first_seen": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
+    "published": "2026-12-04T11:51Z"
+  },
+  {
+    "url": "https://jpwrites.bearblog.dev/seize-the-initiative/",
+    "title": "Seize the Initiative",
+    "author": "https://jpwrites.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
+    "published": "2026-12-04T11:18Z"
+  },
+  {
+    "url": "https://pittengale.bearblog.dev/from-clip-art-to-ai-why-creative-tech-disruption-is-nothing-new/",
+    "title": "From Clip Art to AI: Why Creative Tech Disruption Is Nothing New",
+    "author": "https://pittengale.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
+    "published": "2026-12-04T11:15Z"
+  },
+  {
+    "url": "https://73pctgeek.com/1069/",
+    "title": "1069",
+    "author": "https://73pctgeek.com",
+    "toasts": 2,
+    "first_seen": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
+    "published": "2026-12-04T10:19Z"
+  },
+  {
+    "url": "https://foundintheberrypatch.blog/even-in-quotation-marks/",
+    "title": "Even in Quotation Marks",
+    "author": "https://foundintheberrypatch.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T12:00:51.264Z",
+    "published": "2026-12-04T05:31Z"
   }
 ]
