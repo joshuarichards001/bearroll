@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 30,
+    "toasts": 32,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T21:00:51.379Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://totallynotavampire.bearblog.dev/what-do-they-expect-us-to-do/",
     "title": "What do they expect us to do?",
     "author": "https://totallynotavampire.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-04T08:00:51.252Z",
-    "last_updated": "2026-12-04T21:00:51.379Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T05:19Z"
   },
   {
@@ -273,18 +273,18 @@
     "url": "https://foundintheberrypatch.blog/even-in-quotation-marks/",
     "title": "Even in Quotation Marks",
     "author": "https://foundintheberrypatch.blog",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T12:00:51.264Z",
-    "last_updated": "2026-12-04T17:00:51.246Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T05:31Z"
   },
   {
     "url": "https://itsme.bearblog.dev/extinction-event-programmers/",
     "title": "Extinction event: programmers",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-04T13:00:51.370Z",
-    "last_updated": "2026-12-04T22:00:51.196Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T11:39Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://galacticman.bearblog.dev/quit-posing-for-video-titles-you-lunatics/",
     "title": "Quit Posing for Video Titles, You Lunatics",
     "author": "https://galacticman.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-04T15:00:51.628Z",
-    "last_updated": "2026-12-04T21:00:51.379Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T14:37Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://kelsey.bearblog.dev/good-things-are-happening/",
     "title": "good things are happening",
     "author": "https://kelsey.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-04T15:00:51.628Z",
-    "last_updated": "2026-12-04T21:00:51.379Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T13:35Z"
   },
   {
@@ -543,9 +543,9 @@
     "url": "https://thecynicalnerd.bearblog.dev/superintelligence-is-cringe-and-i-say-this-with-love/",
     "title": "Superintelligence Is Cringe (and I Say This With Love)",
     "author": "https://thecynicalnerd.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-04T21:00:51.379Z",
-    "last_updated": "2026-12-04T21:00:51.379Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T20:07Z"
   },
   {
@@ -579,9 +579,9 @@
     "url": "https://radiolefty.bearblog.dev/ebooks-physical-paper-books-and-whatnot/",
     "title": "eBooks, Physical Paper Books, and Whatnot - a Librarian Considers",
     "author": "https://radiolefty.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T22:00:51.196Z",
-    "last_updated": "2026-12-04T22:00:51.196Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T21:26Z"
   },
   {
@@ -601,5 +601,23 @@
     "first_seen": "2026-12-04T22:00:51.196Z",
     "last_updated": "2026-12-04T22:00:51.196Z",
     "published": "2026-12-04T20:05Z"
+  },
+  {
+    "url": "https://livingkindfully.bearblog.dev/not-everyone-can-bloom-like-a-flower-but/",
+    "title": "Not Everyone Can Bloom like a Flower But...",
+    "author": "https://livingkindfully.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-04T23:00:51.276Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
+    "published": "2026-12-04T11:17Z"
+  },
+  {
+    "url": "https://tadaima.bearblog.dev/jurassic-park-and-ai-2/",
+    "title": "Jurassic Park and AI",
+    "author": "https://tadaima.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T23:00:51.276Z",
+    "last_updated": "2026-12-04T23:00:51.276Z",
+    "published": "2026-12-04T21:21Z"
   }
 ]
