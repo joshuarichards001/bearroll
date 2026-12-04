@@ -39,9 +39,9 @@
     "url": "https://otherother.bearblog.dev/the-pygmalion-deformity/",
     "title": "The Pygmalion Deformity",
     "author": "https://otherother.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-04T03:00:51.294Z",
-    "last_updated": "2026-12-04T03:00:51.294Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
     "published": "2026-12-04T02:21Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 19,
+    "toasts": 21,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T13:00:51.370Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://kurozu-cho.bearblog.dev/dostoievski-e-avidez/",
     "title": "Sobre Dostoiévski e avidez",
     "author": "https://kurozu-cho.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-04T06:00:51.308Z",
-    "last_updated": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
     "published": "2026-12-04T05:56Z"
   },
   {
@@ -228,9 +228,9 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-3-2026/",
     "title": "Blogmas dia 3: Vai ficar tudo bem, não vai?",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T11:00:51.326Z",
-    "last_updated": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
     "published": "2026-12-04T02:29Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://pittengale.bearblog.dev/from-clip-art-to-ai-why-creative-tech-disruption-is-nothing-new/",
     "title": "From Clip Art to AI: Why Creative Tech Disruption Is Nothing New",
     "author": "https://pittengale.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-04T12:00:51.264Z",
-    "last_updated": "2026-12-04T12:00:51.264Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
     "published": "2026-12-04T11:15Z"
   },
   {
@@ -282,9 +282,36 @@
     "url": "https://itsme.bearblog.dev/extinction-event-programmers/",
     "title": "Extinction event: programmers",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 3,
+    "toasts": 6,
     "first_seen": "2026-12-04T13:00:51.370Z",
-    "last_updated": "2026-12-04T13:00:51.370Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
     "published": "2026-12-04T11:39Z"
+  },
+  {
+    "url": "https://blog.avas.space/proper-interior-design-for-fantasy-species/",
+    "title": "proper interior design for fantasy species",
+    "author": "https://blog.avas.space",
+    "toasts": 6,
+    "first_seen": "2026-12-04T14:00:51.227Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
+    "published": "2026-12-04T13:43Z"
+  },
+  {
+    "url": "https://ordinarythings.org/working-mass/",
+    "title": "Working Mass",
+    "author": "https://ordinarythings.org",
+    "toasts": 5,
+    "first_seen": "2026-12-04T14:00:51.227Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
+    "published": "2026-12-04T13:04Z"
+  },
+  {
+    "url": "https://nexo.bearblog.dev/geek-virou-nicho-comercial/",
+    "title": "\"Geek\" virou nicho comercial",
+    "author": "https://nexo.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-04T14:00:51.227Z",
+    "last_updated": "2026-12-04T14:00:51.227Z",
+    "published": "2026-12-04T13:24Z"
   }
 ]
