@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 32,
+    "toasts": 33,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-04T23:00:51.276Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://kurozu-cho.bearblog.dev/dostoievski-e-avidez/",
     "title": "Sobre Dostoiévski e avidez",
     "author": "https://kurozu-cho.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-04T06:00:51.308Z",
-    "last_updated": "2026-12-04T14:00:51.227Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
     "published": "2026-12-04T05:56Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://itsme.bearblog.dev/extinction-event-programmers/",
     "title": "Extinction event: programmers",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-04T13:00:51.370Z",
-    "last_updated": "2026-12-04T23:00:51.276Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
     "published": "2026-12-04T11:39Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://galacticman.bearblog.dev/quit-posing-for-video-titles-you-lunatics/",
     "title": "Quit Posing for Video Titles, You Lunatics",
     "author": "https://galacticman.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-04T15:00:51.628Z",
-    "last_updated": "2026-12-04T23:00:51.276Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
     "published": "2026-12-04T14:37Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://kelsey.bearblog.dev/good-things-are-happening/",
     "title": "good things are happening",
     "author": "https://kelsey.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-04T15:00:51.628Z",
-    "last_updated": "2026-12-04T23:00:51.276Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
     "published": "2026-12-04T13:35Z"
   },
   {
@@ -462,9 +462,9 @@
     "url": "https://tbr.bearblog.dev/staring-into-the-abyss-a-mosaic-strict-progression-concept/",
     "title": "Staring Into the Abyss, a MOSAIC Strict Progression Concept",
     "author": "https://tbr.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-04T18:00:51.353Z",
-    "last_updated": "2026-12-04T21:00:51.379Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
     "published": "2026-12-04T17:09Z"
   },
   {
@@ -579,9 +579,9 @@
     "url": "https://radiolefty.bearblog.dev/ebooks-physical-paper-books-and-whatnot/",
     "title": "eBooks, Physical Paper Books, and Whatnot - a Librarian Considers",
     "author": "https://radiolefty.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-04T22:00:51.196Z",
-    "last_updated": "2026-12-04T23:00:51.276Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
     "published": "2026-12-04T21:26Z"
   },
   {
@@ -619,5 +619,32 @@
     "first_seen": "2026-12-04T23:00:51.276Z",
     "last_updated": "2026-12-04T23:00:51.276Z",
     "published": "2026-12-04T21:21Z"
+  },
+  {
+    "url": "https://selggiw.bearblog.dev/a-small-victory-in-the-quest-for-solitude/",
+    "title": "A Small Victory In The Quest For Solitude",
+    "author": "https://selggiw.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-05T00:00:51.357Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
+    "published": "2026-12-04T23:26Z"
+  },
+  {
+    "url": "https://love-returns.bearblog.dev/i-didnt-follow-him-and-thats-how-i-knew-i-still-loved-him/",
+    "title": "\"I Didn’t Follow Him. And That’s How I Knew I Still Loved Him.\"",
+    "author": "https://love-returns.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T00:00:51.357Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
+    "published": "2026-12-04T23:51Z"
+  },
+  {
+    "url": "https://www.kylevallans.com/why-im-long-ant-not-nvda/",
+    "title": "Why I'm Long $ANT and Not $NVDA",
+    "author": "https://www.kylevallans.com",
+    "toasts": 2,
+    "first_seen": "2026-12-05T00:00:51.357Z",
+    "last_updated": "2026-12-05T00:00:51.357Z",
+    "published": "2026-12-04T20:39Z"
   }
 ]
