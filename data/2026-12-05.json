@@ -3,9 +3,9 @@
     "url": "https://deepwells.bearblog.dev/my-body-betrayed/",
     "title": "My Body, Betrayed.",
     "author": "https://deepwells.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-05T01:00:51.293Z",
-    "last_updated": "2026-12-05T17:00:51.228Z",
+    "last_updated": "2026-12-05T18:00:51.297Z",
     "published": "2026-12-05T00:53Z"
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/",
     "title": "Paradox seems to be an AI slop house now",
     "author": "https://blog.lauramichet.com",
-    "toasts": 27,
+    "toasts": 29,
     "first_seen": "2026-12-05T03:00:51.411Z",
-    "last_updated": "2026-12-05T17:00:51.228Z",
+    "last_updated": "2026-12-05T18:00:51.297Z",
     "published": "2026-12-05T02:49Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://tala.bearblog.dev/the-only-way-forward-is-to-destroy-my-ego/",
     "title": "the only way forward is to destroy my ego",
     "author": "https://tala.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-05T17:00:51.228Z",
-    "last_updated": "2026-12-05T17:00:51.228Z",
+    "last_updated": "2026-12-05T18:00:51.297Z",
     "published": "2026-12-05T16:03Z"
   },
   {
@@ -349,5 +349,14 @@
     "first_seen": "2026-12-05T17:00:51.228Z",
     "last_updated": "2026-12-05T17:00:51.228Z",
     "published": "2026-12-05T13:45Z"
+  },
+  {
+    "url": "https://blog.platinumtulip.net/what-do-i-want-to-draw/",
+    "title": "what do i want to draw?",
+    "author": "https://blog.platinumtulip.net",
+    "toasts": 2,
+    "first_seen": "2026-12-05T18:00:51.297Z",
+    "last_updated": "2026-12-05T18:00:51.297Z",
+    "published": "2026-12-05T17:57Z"
   }
 ]
