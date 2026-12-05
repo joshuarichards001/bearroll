@@ -102,9 +102,9 @@
     "url": "https://www.jenn.site/the-esoteric-purpose-of-slutcon/",
     "title": "The Esoteric Purpose of Slutcon",
     "author": "https://www.jenn.site",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2026-12-05T07:00:51.191Z",
-    "last_updated": "2026-12-05T14:00:51.296Z",
+    "last_updated": "2026-12-05T16:00:51.232Z",
     "published": "2026-12-05T06:03Z"
   },
   {
@@ -183,18 +183,18 @@
     "url": "https://lelelife.bearblog.dev/6573/",
     "title": "我家附近",
     "author": "https://lelelife.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-05T10:00:51.247Z",
-    "last_updated": "2026-12-05T10:00:51.247Z",
+    "last_updated": "2026-12-05T16:00:51.232Z",
     "published": "2026-12-05T09:11Z"
   },
   {
     "url": "https://dead-internet.bearblog.dev/i-want-to-stop-using-reddit-and-youtube/",
     "title": "I want to stop using Reddit and YouTube",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-05T10:00:51.247Z",
-    "last_updated": "2026-12-05T15:00:51.266Z",
+    "last_updated": "2026-12-05T16:00:51.232Z",
     "published": "2026-12-05T08:46Z"
   },
   {
@@ -228,9 +228,9 @@
     "url": "https://magnusps.dev/hard-to-find/",
     "title": "Hard to Find",
     "author": "https://magnusps.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-05T12:00:51.246Z",
-    "last_updated": "2026-12-05T12:00:51.246Z",
+    "last_updated": "2026-12-05T16:00:51.232Z",
     "published": "2026-12-05T11:43Z"
   },
   {
@@ -277,5 +277,41 @@
     "first_seen": "2026-12-05T15:00:51.266Z",
     "last_updated": "2026-12-05T15:00:51.266Z",
     "published": "2026-12-05T12:08Z"
+  },
+  {
+    "url": "https://sesame.bearblog.dev/fusion/",
+    "title": "fusion",
+    "author": "https://sesame.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T16:00:51.232Z",
+    "last_updated": "2026-12-05T16:00:51.232Z",
+    "published": "2026-12-05T15:38Z"
+  },
+  {
+    "url": "https://eagleraviorange.bearblog.dev/touhouyorigami-analysis-on-living-apart-in-gensokyo-vs-fanon-codependency/",
+    "title": "【東方・Touhou】Yorigami analysis on living apart in Gensokyo (vs. fanon codependency)",
+    "author": "https://eagleraviorange.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T16:00:51.232Z",
+    "last_updated": "2026-12-05T16:00:51.232Z",
+    "published": "2026-12-05T15:30Z"
+  },
+  {
+    "url": "https://pinewind.bearblog.dev/resolutions-and-habit-building/",
+    "title": "resolutions and habit building",
+    "author": "https://pinewind.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T16:00:51.232Z",
+    "last_updated": "2026-12-05T16:00:51.232Z",
+    "published": "2026-12-05T14:52Z"
+  },
+  {
+    "url": "https://etan.bearblog.dev/how-wonderful-it-is-to-live-in-a-world-where-other-people-have-thoughts-and-feelings-and-say-things-that-we-couldnt-have-thought-of-ourselves-adam-phillips/",
+    "title": "\"How wonderful it is to live in a world where other people have thoughts and feelings and say things that we couldn’t have thought of ourselves.\" Adam Phillips",
+    "author": "https://etan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T16:00:51.232Z",
+    "last_updated": "2026-12-05T16:00:51.232Z",
+    "published": "2026-12-05T12:30Z"
   }
 ]
