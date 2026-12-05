@@ -75,9 +75,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/",
     "title": "We're Surviving, Not Living",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 38,
+    "toasts": 43,
     "first_seen": "2026-12-04T04:00:51.417Z",
-    "last_updated": "2026-12-05T04:00:51.435Z",
+    "last_updated": "2026-12-05T06:00:51.289Z",
     "published": "2026-12-04T02:52Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://urflow.bearblog.dev/roguelites-9999/",
     "title": "Roguelites: 9999",
     "author": "https://urflow.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-04T09:00:51.429Z",
-    "last_updated": "2026-12-04T09:00:51.429Z",
+    "last_updated": "2026-12-05T06:00:51.289Z",
     "published": "2026-12-04T08:43Z"
   },
   {
@@ -291,9 +291,9 @@
     "url": "https://blog.avas.space/proper-interior-design-for-fantasy-species/",
     "title": "proper interior design for fantasy species",
     "author": "https://blog.avas.space",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-04T14:00:51.227Z",
-    "last_updated": "2026-12-05T03:00:51.411Z",
+    "last_updated": "2026-12-05T06:00:51.289Z",
     "published": "2026-12-04T13:43Z"
   },
   {
@@ -664,5 +664,14 @@
     "first_seen": "2026-12-05T05:00:51.431Z",
     "last_updated": "2026-12-05T05:00:51.431Z",
     "published": "2026-12-04T22:29Z"
+  },
+  {
+    "url": "https://jeffmarder.com/an-experiment-in-reproducible-linux/",
+    "title": "An Experiment in Reproducible Linux",
+    "author": "https://jeffmarder.com",
+    "toasts": 6,
+    "first_seen": "2026-12-05T06:00:51.289Z",
+    "last_updated": "2026-12-05T06:00:51.289Z",
+    "published": "2026-12-04T20:17Z"
   }
 ]

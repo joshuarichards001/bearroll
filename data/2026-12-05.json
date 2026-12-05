@@ -30,9 +30,9 @@
     "url": "https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/",
     "title": "Paradox seems to be an AI slop house now",
     "author": "https://blog.lauramichet.com",
-    "toasts": 9,
+    "toasts": 11,
     "first_seen": "2026-12-05T03:00:51.411Z",
-    "last_updated": "2026-12-05T05:00:51.431Z",
+    "last_updated": "2026-12-05T06:00:51.289Z",
     "published": "2026-12-05T02:49Z"
   },
   {
@@ -88,5 +88,14 @@
     "first_seen": "2026-12-05T05:00:51.431Z",
     "last_updated": "2026-12-05T05:00:51.431Z",
     "published": "2026-12-05T03:00Z"
+  },
+  {
+    "url": "https://jeffmarder.com/an-experiment-in-agent-native-software/",
+    "title": "An Experiment in Agent-Native Software",
+    "author": "https://jeffmarder.com",
+    "toasts": 5,
+    "first_seen": "2026-12-05T06:00:51.289Z",
+    "last_updated": "2026-12-05T06:00:51.289Z",
+    "published": "2026-12-05T05:11Z"
   }
 ]
