@@ -102,9 +102,9 @@
     "url": "https://www.jenn.site/the-esoteric-purpose-of-slutcon/",
     "title": "The Esoteric Purpose of Slutcon",
     "author": "https://www.jenn.site",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-05T07:00:51.191Z",
-    "last_updated": "2026-12-05T13:00:51.229Z",
+    "last_updated": "2026-12-05T14:00:51.296Z",
     "published": "2026-12-05T06:03Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://tiramisu.bearblog.dev/kulawsiherno-enta-ahpiekw/",
     "title": "kulawsihërno enta ahpièkw",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-05T09:00:51.447Z",
-    "last_updated": "2026-12-05T09:00:51.447Z",
+    "last_updated": "2026-12-05T14:00:51.296Z",
     "published": "2026-12-05T03:31Z"
   },
   {
@@ -241,5 +241,23 @@
     "first_seen": "2026-12-05T13:00:51.229Z",
     "last_updated": "2026-12-05T13:00:51.229Z",
     "published": "2026-12-05T00:52Z"
+  },
+  {
+    "url": "https://ttalkings.bearblog.dev/8257/",
+    "title": "Различия Физики и Фикции",
+    "author": "https://ttalkings.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T14:00:51.296Z",
+    "last_updated": "2026-12-05T14:00:51.296Z",
+    "published": "2026-12-05T13:47Z"
+  },
+  {
+    "url": "https://nat7.bearblog.dev/designing-sundae-quest/",
+    "title": "Designing Sundae Quest",
+    "author": "https://nat7.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T14:00:51.296Z",
+    "last_updated": "2026-12-05T14:00:51.296Z",
+    "published": "2026-12-05T13:08Z"
   }
 ]
