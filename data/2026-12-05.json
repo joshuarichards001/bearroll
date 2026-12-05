@@ -30,9 +30,9 @@
     "url": "https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/",
     "title": "Paradox seems to be an AI slop house now",
     "author": "https://blog.lauramichet.com",
-    "toasts": 30,
+    "toasts": 33,
     "first_seen": "2026-12-05T03:00:51.411Z",
-    "last_updated": "2026-12-05T19:00:51.197Z",
+    "last_updated": "2026-12-05T20:00:51.250Z",
     "published": "2026-12-05T02:49Z"
   },
   {
@@ -228,9 +228,9 @@
     "url": "https://magnusps.dev/hard-to-find/",
     "title": "Hard to Find",
     "author": "https://magnusps.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-05T12:00:51.246Z",
-    "last_updated": "2026-12-05T16:00:51.232Z",
+    "last_updated": "2026-12-05T20:00:51.250Z",
     "published": "2026-12-05T11:43Z"
   },
   {
@@ -439,5 +439,59 @@
     "first_seen": "2026-12-05T19:00:51.197Z",
     "last_updated": "2026-12-05T19:00:51.197Z",
     "published": "2026-12-05T14:37Z"
+  },
+  {
+    "url": "https://sridharbhagavathula.com/the-chaplains-flute/",
+    "title": "The Chaplain’s Flute",
+    "author": "https://sridharbhagavathula.com",
+    "toasts": 5,
+    "first_seen": "2026-12-05T20:00:51.250Z",
+    "last_updated": "2026-12-05T20:00:51.250Z",
+    "published": "2026-12-05T19:23Z"
+  },
+  {
+    "url": "https://clippingsilver.com/listen-to-highway-to-hell-by-star-moles/",
+    "title": "Listen to \"Highway to Hell\" by Star Moles",
+    "author": "https://clippingsilver.com",
+    "toasts": 5,
+    "first_seen": "2026-12-05T20:00:51.250Z",
+    "last_updated": "2026-12-05T20:00:51.250Z",
+    "published": "2026-12-05T18:39Z"
+  },
+  {
+    "url": "https://zsuzsyb.bearblog.dev/orom-es-fajdalom/",
+    "title": "Öröm és fájdalom lipinkája",
+    "author": "https://zsuzsyb.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T20:00:51.250Z",
+    "last_updated": "2026-12-05T20:00:51.250Z",
+    "published": "2026-12-05T19:25Z"
+  },
+  {
+    "url": "https://bulbasaur.bearblog.dev/blog/2026/12/05/",
+    "title": "Bulba-san and the Holiday Dodecahedron",
+    "author": "https://bulbasaur.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T20:00:51.250Z",
+    "last_updated": "2026-12-05T20:00:51.250Z",
+    "published": "2026-12-05T18:00Z"
+  },
+  {
+    "url": "https://ocultas.bearblog.dev/blogmas-2-a-vida-que-segue/",
+    "title": "blogmas 2: a vida que segue",
+    "author": "https://ocultas.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T20:00:51.250Z",
+    "last_updated": "2026-12-05T20:00:51.250Z",
+    "published": "2026-12-05T17:31Z"
+  },
+  {
+    "url": "https://blogdoth.bearblog.dev/semaninha-complicada/",
+    "title": "Semaninha complicada",
+    "author": "https://blogdoth.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T20:00:51.250Z",
+    "last_updated": "2026-12-05T20:00:51.250Z",
+    "published": "2026-12-05T17:26Z"
   }
 ]
