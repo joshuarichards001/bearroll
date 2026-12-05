@@ -30,9 +30,9 @@
     "url": "https://smallquiet.bearblog.dev/notes-on-a-migraine-day/",
     "title": "Notes on a migraine day",
     "author": "https://smallquiet.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-04T03:00:51.294Z",
-    "last_updated": "2026-12-04T03:00:51.294Z",
+    "last_updated": "2026-12-05T05:00:51.431Z",
     "published": "2026-12-04T00:59Z"
   },
   {
@@ -579,9 +579,9 @@
     "url": "https://radiolefty.bearblog.dev/ebooks-physical-paper-books-and-whatnot/",
     "title": "eBooks, Physical Paper Books, and Whatnot - a Librarian Considers",
     "author": "https://radiolefty.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-04T22:00:51.196Z",
-    "last_updated": "2026-12-05T04:00:51.435Z",
+    "last_updated": "2026-12-05T05:00:51.431Z",
     "published": "2026-12-04T21:26Z"
   },
   {
@@ -655,5 +655,14 @@
     "first_seen": "2026-12-05T04:00:51.435Z",
     "last_updated": "2026-12-05T04:00:51.435Z",
     "published": "2026-12-04T20:51Z"
+  },
+  {
+    "url": "https://elliesunsettledmind.bearblog.dev/videogame-horizon-zero-dawn/",
+    "title": "[VideoGame] Horizon: Zero Dawn",
+    "author": "https://elliesunsettledmind.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T05:00:51.431Z",
+    "last_updated": "2026-12-05T05:00:51.431Z",
+    "published": "2026-12-04T22:29Z"
   }
 ]

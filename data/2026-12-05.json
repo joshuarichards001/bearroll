@@ -30,9 +30,9 @@
     "url": "https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/",
     "title": "Paradox seems to be an AI slop house now",
     "author": "https://blog.lauramichet.com",
-    "toasts": 5,
+    "toasts": 9,
     "first_seen": "2026-12-05T03:00:51.411Z",
-    "last_updated": "2026-12-05T04:00:51.435Z",
+    "last_updated": "2026-12-05T05:00:51.431Z",
     "published": "2026-12-05T02:49Z"
   },
   {
@@ -48,9 +48,9 @@
     "url": "https://blog.dessy.me/rigorously-tested-barely-trained/",
     "title": "Rigorously Tested, Barely Trained",
     "author": "https://blog.dessy.me",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-05T04:00:51.435Z",
-    "last_updated": "2026-12-05T04:00:51.435Z",
+    "last_updated": "2026-12-05T05:00:51.431Z",
     "published": "2026-12-05T03:11Z"
   },
   {
@@ -61,5 +61,32 @@
     "first_seen": "2026-12-05T04:00:51.435Z",
     "last_updated": "2026-12-05T04:00:51.435Z",
     "published": "2026-12-05T03:09Z"
+  },
+  {
+    "url": "https://whateverthewindbrings.com/talking-a-bit-more-about-translator-credits-in-video-games/",
+    "title": "Talking a bit more about translator credits in video games",
+    "author": "https://whateverthewindbrings.com",
+    "toasts": 7,
+    "first_seen": "2026-12-05T05:00:51.431Z",
+    "last_updated": "2026-12-05T05:00:51.431Z",
+    "published": "2026-12-05T04:08Z"
+  },
+  {
+    "url": "https://markvit.bearblog.dev/8427/",
+    "title": "蚁 蚁群",
+    "author": "https://markvit.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T05:00:51.431Z",
+    "last_updated": "2026-12-05T05:00:51.431Z",
+    "published": "2026-12-05T04:04Z"
+  },
+  {
+    "url": "https://souravs.blog/what-did-11-years-of-sports-teach-me-about-writing/",
+    "title": "what did 11 years of sports teach me about writing?",
+    "author": "https://souravs.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-05T05:00:51.431Z",
+    "last_updated": "2026-12-05T05:00:51.431Z",
+    "published": "2026-12-05T03:00Z"
   }
 ]
