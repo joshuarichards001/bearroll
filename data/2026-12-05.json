@@ -354,9 +354,9 @@
     "url": "https://blog.platinumtulip.net/what-do-i-want-to-draw/",
     "title": "what do i want to draw?",
     "author": "https://blog.platinumtulip.net",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-05T18:00:51.297Z",
-    "last_updated": "2026-12-05T19:00:51.197Z",
+    "last_updated": "2026-12-05T23:00:51.749Z",
     "published": "2026-12-05T17:57Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://onlinegoddess.net/2026/12/the-feral-kitten-who-came-to-stay/",
     "title": "The Feral Kitten Who Came To Stay",
     "author": "https://onlinegoddess.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-05T21:00:51.197Z",
-    "last_updated": "2026-12-05T22:00:51.276Z",
+    "last_updated": "2026-12-05T23:00:51.749Z",
     "published": "2026-12-05T20:29Z"
   },
   {
@@ -574,5 +574,50 @@
     "first_seen": "2026-12-05T22:00:51.276Z",
     "last_updated": "2026-12-05T22:00:51.276Z",
     "published": "2026-12-05T09:56Z"
+  },
+  {
+    "url": "https://superlemon.bearblog.dev/update-thinking-about-leaving-it/",
+    "title": "Update: Thinking about leaving IT",
+    "author": "https://superlemon.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-05T23:00:51.749Z",
+    "last_updated": "2026-12-05T23:00:51.749Z",
+    "published": "2026-12-05T22:05Z"
+  },
+  {
+    "url": "https://blog.clairebot.world/kitten-post/",
+    "title": "kitten post",
+    "author": "https://blog.clairebot.world",
+    "toasts": 2,
+    "first_seen": "2026-12-05T23:00:51.749Z",
+    "last_updated": "2026-12-05T23:00:51.749Z",
+    "published": "2026-12-05T22:49Z"
+  },
+  {
+    "url": "https://caffeinatedgorillas.com/rift-wizard-3-build-arcane-holy-fire/",
+    "title": "Rift Wizard 3 Build - Arcane Holy Fire",
+    "author": "https://caffeinatedgorillas.com",
+    "toasts": 2,
+    "first_seen": "2026-12-05T23:00:51.749Z",
+    "last_updated": "2026-12-05T23:00:51.749Z",
+    "published": "2026-12-05T22:26Z"
+  },
+  {
+    "url": "https://life-after-ssri.bearblog.dev/i-need-to-work-on-my-social-skill/",
+    "title": "I need to work on my social skill",
+    "author": "https://life-after-ssri.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T23:00:51.749Z",
+    "last_updated": "2026-12-05T23:00:51.749Z",
+    "published": "2026-12-05T20:15Z"
+  },
+  {
+    "url": "https://smallquiet.bearblog.dev/glimpses-of-today-20261205/",
+    "title": "Glimpses of today (20261205)",
+    "author": "https://smallquiet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T23:00:51.749Z",
+    "last_updated": "2026-12-05T23:00:51.749Z",
+    "published": "2026-12-05T19:59Z"
   }
 ]
