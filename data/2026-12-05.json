@@ -30,9 +30,9 @@
     "url": "https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/",
     "title": "Paradox seems to be an AI slop house now",
     "author": "https://blog.lauramichet.com",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-05T03:00:51.411Z",
-    "last_updated": "2026-12-05T06:00:51.289Z",
+    "last_updated": "2026-12-05T07:00:51.191Z",
     "published": "2026-12-05T02:49Z"
   },
   {
@@ -66,9 +66,9 @@
     "url": "https://whateverthewindbrings.com/talking-a-bit-more-about-translator-credits-in-video-games/",
     "title": "Talking a bit more about translator credits in video games",
     "author": "https://whateverthewindbrings.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-05T05:00:51.431Z",
-    "last_updated": "2026-12-05T05:00:51.431Z",
+    "last_updated": "2026-12-05T07:00:51.191Z",
     "published": "2026-12-05T04:08Z"
   },
   {
@@ -97,5 +97,23 @@
     "first_seen": "2026-12-05T06:00:51.289Z",
     "last_updated": "2026-12-05T06:00:51.289Z",
     "published": "2026-12-05T05:11Z"
+  },
+  {
+    "url": "https://www.jenn.site/the-esoteric-purpose-of-slutcon/",
+    "title": "The Esoteric Purpose of Slutcon",
+    "author": "https://www.jenn.site",
+    "toasts": 7,
+    "first_seen": "2026-12-05T07:00:51.191Z",
+    "last_updated": "2026-12-05T07:00:51.191Z",
+    "published": "2026-12-05T06:03Z"
+  },
+  {
+    "url": "https://runarcn.no/the-night-train/",
+    "title": "The night train",
+    "author": "https://runarcn.no",
+    "toasts": 2,
+    "first_seen": "2026-12-05T07:00:51.191Z",
+    "last_updated": "2026-12-05T07:00:51.191Z",
+    "published": "2026-12-05T06:40Z"
   }
 ]
