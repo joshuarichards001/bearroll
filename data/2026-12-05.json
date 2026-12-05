@@ -3,9 +3,9 @@
     "url": "https://deepwells.bearblog.dev/my-body-betrayed/",
     "title": "My Body, Betrayed.",
     "author": "https://deepwells.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-05T01:00:51.293Z",
-    "last_updated": "2026-12-05T02:00:51.174Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
     "published": "2026-12-05T00:53Z"
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/",
     "title": "Paradox seems to be an AI slop house now",
     "author": "https://blog.lauramichet.com",
-    "toasts": 13,
+    "toasts": 17,
     "first_seen": "2026-12-05T03:00:51.411Z",
-    "last_updated": "2026-12-05T08:00:51.181Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
     "published": "2026-12-05T02:49Z"
   },
   {
@@ -48,18 +48,18 @@
     "url": "https://blog.dessy.me/rigorously-tested-barely-trained/",
     "title": "Rigorously Tested, Barely Trained",
     "author": "https://blog.dessy.me",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-05T04:00:51.435Z",
-    "last_updated": "2026-12-05T05:00:51.431Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
     "published": "2026-12-05T03:11Z"
   },
   {
     "url": "https://tiramisu.bearblog.dev/flying-solo/",
     "title": "flying solo",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-05T04:00:51.435Z",
-    "last_updated": "2026-12-05T04:00:51.435Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
     "published": "2026-12-05T03:09Z"
   },
   {
@@ -133,5 +133,50 @@
     "first_seen": "2026-12-05T08:00:51.181Z",
     "last_updated": "2026-12-05T08:00:51.181Z",
     "published": "2026-12-05T07:09Z"
+  },
+  {
+    "url": "https://vinceblog.net/state-of-the-defaults-2026/",
+    "title": "State of the Defaults 2026",
+    "author": "https://vinceblog.net",
+    "toasts": 3,
+    "first_seen": "2026-12-05T09:00:51.447Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
+    "published": "2026-12-05T06:01Z"
+  },
+  {
+    "url": "https://tiramisu.bearblog.dev/kulawsiherno-enta-ahpiekw/",
+    "title": "kulawsihërno enta ahpièkw",
+    "author": "https://tiramisu.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-05T09:00:51.447Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
+    "published": "2026-12-05T03:31Z"
+  },
+  {
+    "url": "https://jpwrites.bearblog.dev/holding-on/",
+    "title": "Holding On",
+    "author": "https://jpwrites.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T09:00:51.447Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
+    "published": "2026-12-05T08:36Z"
+  },
+  {
+    "url": "https://noise2signal.bearblog.dev/operation-wormhole/",
+    "title": "Operation Wormhole",
+    "author": "https://noise2signal.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-05T09:00:51.447Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
+    "published": "2026-12-05T08:31Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/adventday5/",
+    "title": "advent day 5 ⚹ let is snow",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T09:00:51.447Z",
+    "last_updated": "2026-12-05T09:00:51.447Z",
+    "published": "2026-12-05T05:00Z"
   }
 ]
