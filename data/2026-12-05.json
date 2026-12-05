@@ -30,9 +30,9 @@
     "url": "https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/",
     "title": "Paradox seems to be an AI slop house now",
     "author": "https://blog.lauramichet.com",
-    "toasts": 2,
+    "toasts": 5,
     "first_seen": "2026-12-05T03:00:51.411Z",
-    "last_updated": "2026-12-05T03:00:51.411Z",
+    "last_updated": "2026-12-05T04:00:51.435Z",
     "published": "2026-12-05T02:49Z"
   },
   {
@@ -43,5 +43,23 @@
     "first_seen": "2026-12-05T03:00:51.411Z",
     "last_updated": "2026-12-05T03:00:51.411Z",
     "published": "2026-12-05T01:34Z"
+  },
+  {
+    "url": "https://blog.dessy.me/rigorously-tested-barely-trained/",
+    "title": "Rigorously Tested, Barely Trained",
+    "author": "https://blog.dessy.me",
+    "toasts": 3,
+    "first_seen": "2026-12-05T04:00:51.435Z",
+    "last_updated": "2026-12-05T04:00:51.435Z",
+    "published": "2026-12-05T03:11Z"
+  },
+  {
+    "url": "https://tiramisu.bearblog.dev/flying-solo/",
+    "title": "flying solo",
+    "author": "https://tiramisu.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-05T04:00:51.435Z",
+    "last_updated": "2026-12-05T04:00:51.435Z",
+    "published": "2026-12-05T03:09Z"
   }
 ]
