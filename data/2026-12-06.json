@@ -3,9 +3,9 @@
     "url": "https://goodgollyzines.ca/mid-city-reading-list-2027/",
     "title": "A Mid City-inspired reading list for 2027",
     "author": "https://goodgollyzines.ca",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-06T01:00:51.184Z",
-    "last_updated": "2026-12-06T01:00:51.184Z",
+    "last_updated": "2026-12-06T06:00:51.226Z",
     "published": "2026-12-06T00:42Z"
   },
   {
@@ -48,9 +48,9 @@
     "url": "https://dead-internet.bearblog.dev/what-if-i-made-500k-annually/",
     "title": "What if I made $500k annually?",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-06T04:00:51.400Z",
-    "last_updated": "2026-12-06T04:00:51.400Z",
+    "last_updated": "2026-12-06T06:00:51.226Z",
     "published": "2026-12-06T02:43Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://nostalgia.bearblog.dev/5613/",
     "title": "人缘何养成以服从为美德的特性？",
     "author": "https://nostalgia.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T05:00:51.499Z",
-    "last_updated": "2026-12-06T05:00:51.499Z",
+    "last_updated": "2026-12-06T06:00:51.226Z",
     "published": "2026-12-06T04:33Z"
   },
   {
@@ -102,9 +102,36 @@
     "url": "https://stranger.bearblog.dev/3854/",
     "title": "Talking nonsense.",
     "author": "https://stranger.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T05:00:51.499Z",
-    "last_updated": "2026-12-06T05:00:51.499Z",
+    "last_updated": "2026-12-06T06:00:51.226Z",
     "published": "2026-12-06T02:47Z"
+  },
+  {
+    "url": "https://cultnorthwest.com/ice-wa-dmv/",
+    "title": "Your License, Their Lead: How ICE Still Uses Washington's DMV Data",
+    "author": "https://cultnorthwest.com",
+    "toasts": 5,
+    "first_seen": "2026-12-06T06:00:51.226Z",
+    "last_updated": "2026-12-06T06:00:51.226Z",
+    "published": "2026-12-06T05:38Z"
+  },
+  {
+    "url": "https://saeng.bearblog.dev/the-complex/",
+    "title": "\"The Complex\" (Japanese movie) [review]",
+    "author": "https://saeng.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T06:00:51.226Z",
+    "last_updated": "2026-12-06T06:00:51.226Z",
+    "published": "2026-12-06T04:30Z"
+  },
+  {
+    "url": "https://torn.bearblog.dev/on-running-massive-tables/",
+    "title": "On Running Massive Tables",
+    "author": "https://torn.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T06:00:51.226Z",
+    "last_updated": "2026-12-06T06:00:51.226Z",
+    "published": "2026-12-06T01:21Z"
   }
 ]
