@@ -12,9 +12,9 @@
     "url": "https://notes.partlark.com/pencils-past-and-future/",
     "title": "pencils past and future",
     "author": "https://notes.partlark.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T01:00:51.184Z",
-    "last_updated": "2026-12-06T01:00:51.184Z",
+    "last_updated": "2026-12-06T04:00:51.400Z",
     "published": "2026-12-06T00:18Z"
   },
   {
@@ -43,5 +43,14 @@
     "first_seen": "2026-12-06T03:00:51.252Z",
     "last_updated": "2026-12-06T03:00:51.252Z",
     "published": "2026-12-06T02:08Z"
+  },
+  {
+    "url": "https://dead-internet.bearblog.dev/what-if-i-made-500k-annually/",
+    "title": "What if I made $500k annually?",
+    "author": "https://dead-internet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T04:00:51.400Z",
+    "last_updated": "2026-12-06T04:00:51.400Z",
+    "published": "2026-12-06T02:43Z"
   }
 ]
