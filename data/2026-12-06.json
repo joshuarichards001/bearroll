@@ -138,18 +138,18 @@
     "url": "https://mattervsspirit.bearblog.dev/losing-a-tooth/",
     "title": "Losing a tooth",
     "author": "https://mattervsspirit.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-06T07:00:51.286Z",
-    "last_updated": "2026-12-06T12:00:51.264Z",
+    "last_updated": "2026-12-06T14:00:51.256Z",
     "published": "2026-12-06T06:13Z"
   },
   {
     "url": "https://widdershins.verja.net/re-private-social-networks/",
     "title": "RE: Private Social Networks",
     "author": "https://widdershins.verja.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-06T07:00:51.286Z",
-    "last_updated": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T14:00:51.256Z",
     "published": "2026-12-06T05:43Z"
   },
   {
@@ -228,9 +228,9 @@
     "url": "https://marblethoughts.bearblog.dev/on-women-men-and-the-making-of-public-spectacle/",
     "title": "238. On women, men, and the making of public spectacle",
     "author": "https://marblethoughts.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T14:00:51.256Z",
     "published": "2026-12-06T09:09Z"
   },
   {
@@ -313,5 +313,41 @@
     "first_seen": "2026-12-06T13:00:51.274Z",
     "last_updated": "2026-12-06T13:00:51.274Z",
     "published": "2026-12-06T08:01Z"
+  },
+  {
+    "url": "https://kangminsuk.com/fake-things-i-saw-today/",
+    "title": "Fake things I saw today",
+    "author": "https://kangminsuk.com",
+    "toasts": 4,
+    "first_seen": "2026-12-06T14:00:51.256Z",
+    "last_updated": "2026-12-06T14:00:51.256Z",
+    "published": "2026-12-06T13:06Z"
+  },
+  {
+    "url": "https://unturnedhovel.bearblog.dev/getting-out-of-the-shed/",
+    "title": "Getting Out of the Shed",
+    "author": "https://unturnedhovel.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-06T14:00:51.256Z",
+    "last_updated": "2026-12-06T14:00:51.256Z",
+    "published": "2026-12-06T13:05Z"
+  },
+  {
+    "url": "https://ya.bearblog.dev/the-english-reformation/",
+    "title": "The English Reformation",
+    "author": "https://ya.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T14:00:51.256Z",
+    "last_updated": "2026-12-06T14:00:51.256Z",
+    "published": "2026-12-06T13:41Z"
+  },
+  {
+    "url": "https://ambers.blog/i-think-i-was-possessed-by-a-ghost-in-japan/",
+    "title": "I think I was possessed by a ghost in Japan?",
+    "author": "https://ambers.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-06T14:00:51.256Z",
+    "last_updated": "2026-12-06T14:00:51.256Z",
+    "published": "2026-12-06T13:02Z"
   }
 ]
