@@ -192,9 +192,9 @@
     "url": "https://dead-internet.bearblog.dev/i-want-to-stop-using-reddit-and-youtube/",
     "title": "I want to stop using Reddit and YouTube",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-05T10:00:51.247Z",
-    "last_updated": "2026-12-06T00:00:51.324Z",
+    "last_updated": "2026-12-06T01:00:51.184Z",
     "published": "2026-12-05T08:46Z"
   },
   {
@@ -354,18 +354,18 @@
     "url": "https://blog.platinumtulip.net/what-do-i-want-to-draw/",
     "title": "what do i want to draw?",
     "author": "https://blog.platinumtulip.net",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-05T18:00:51.297Z",
-    "last_updated": "2026-12-06T00:00:51.324Z",
+    "last_updated": "2026-12-06T01:00:51.184Z",
     "published": "2026-12-05T17:57Z"
   },
   {
     "url": "https://writeitdown.bearblog.dev/for-the-love-of-men/",
     "title": "For the love of men",
     "author": "https://writeitdown.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-05T19:00:51.197Z",
-    "last_updated": "2026-12-05T21:00:51.197Z",
+    "last_updated": "2026-12-06T01:00:51.184Z",
     "published": "2026-12-05T18:22Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://alieniloquy.bearblog.dev/what-if-its-accepted/",
     "title": "what if its accepted?",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-05T19:00:51.197Z",
-    "last_updated": "2026-12-05T21:00:51.197Z",
+    "last_updated": "2026-12-06T01:00:51.184Z",
     "published": "2026-12-05T14:37Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://onlinegoddess.net/2026/12/the-feral-kitten-who-came-to-stay/",
     "title": "The Feral Kitten Who Came To Stay",
     "author": "https://onlinegoddess.net",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-05T21:00:51.197Z",
-    "last_updated": "2026-12-06T00:00:51.324Z",
+    "last_updated": "2026-12-06T01:00:51.184Z",
     "published": "2026-12-05T20:29Z"
   },
   {
@@ -633,9 +633,9 @@
     "url": "https://westonellerbrake.com/driving-is-so-scary/",
     "title": "DRIVING IS SO SCARY",
     "author": "https://westonellerbrake.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T00:00:51.324Z",
-    "last_updated": "2026-12-06T00:00:51.324Z",
+    "last_updated": "2026-12-06T01:00:51.184Z",
     "published": "2026-12-05T23:37Z"
   },
   {
@@ -646,5 +646,14 @@
     "first_seen": "2026-12-06T00:00:51.324Z",
     "last_updated": "2026-12-06T00:00:51.324Z",
     "published": "2026-12-05T21:44Z"
+  },
+  {
+    "url": "https://reverie.bearblog.dev/blogging-advent-iii-hopes-for-2027-hobbies/",
+    "title": "blogging advent (iii) | hopes for 2027 hobbies",
+    "author": "https://reverie.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T01:00:51.184Z",
+    "last_updated": "2026-12-06T01:00:51.184Z",
+    "published": "2026-12-05T12:52Z"
   }
 ]
