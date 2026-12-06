@@ -48,9 +48,9 @@
     "url": "https://dead-internet.bearblog.dev/what-if-i-made-500k-annually/",
     "title": "What if I made $500k annually?",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-06T04:00:51.400Z",
-    "last_updated": "2026-12-06T20:00:51.273Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
     "published": "2026-12-06T02:43Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://skuka.online/open-internet-is-dying/",
     "title": "open internet is dying",
     "author": "https://skuka.online",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-06T21:00:51.294Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
     "published": "2026-12-06T07:23Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://pinewind.bearblog.dev/sometimes-just-sometimes-enshittification-can-be-positive/",
     "title": "sometimes, just sometimes, enshittification can be positive",
     "author": "https://pinewind.bearblog.dev",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-06T15:00:51.310Z",
-    "last_updated": "2026-12-06T20:00:51.273Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
     "published": "2026-12-06T14:50Z"
   },
   {
@@ -399,9 +399,9 @@
     "url": "https://tiramisu.bearblog.dev/celebrate/",
     "title": "⭐ won't you celebrate with me",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 16,
+    "toasts": 18,
     "first_seen": "2026-12-06T16:00:51.272Z",
-    "last_updated": "2026-12-06T21:00:51.294Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
     "published": "2026-12-06T15:44Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://robertbirming.com/missing-out-win/",
     "title": "Missing out is a win",
     "author": "https://robertbirming.com",
-    "toasts": 9,
+    "toasts": 11,
     "first_seen": "2026-12-06T17:00:51.289Z",
-    "last_updated": "2026-12-06T21:00:51.294Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
     "published": "2026-12-06T16:06Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://alieniloquy.bearblog.dev/dedicember/",
     "title": "Dedicember: Véronique",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 4,
+    "toasts": 7,
     "first_seen": "2026-12-06T20:00:51.273Z",
-    "last_updated": "2026-12-06T21:00:51.294Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
     "published": "2026-12-06T19:03Z"
   },
   {
@@ -619,5 +619,41 @@
     "first_seen": "2026-12-06T21:00:51.294Z",
     "last_updated": "2026-12-06T21:00:51.294Z",
     "published": "2026-12-06T19:06Z"
+  },
+  {
+    "url": "https://didierpironi.bearblog.dev/the-fall-season-is-gone/",
+    "title": "The Fall Season Is Gone",
+    "author": "https://didierpironi.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-06T22:00:51.235Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
+    "published": "2026-12-06T21:14Z"
+  },
+  {
+    "url": "https://imperfect.bearblog.dev/archive-preserve-curate/",
+    "title": "archive, preserve, curate",
+    "author": "https://imperfect.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-06T22:00:51.235Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
+    "published": "2026-12-06T20:30Z"
+  },
+  {
+    "url": "https://michaelharvey.bearblog.dev/the-great-discontent/",
+    "title": "the great discontent",
+    "author": "https://michaelharvey.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T22:00:51.235Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
+    "published": "2026-12-06T21:22Z"
+  },
+  {
+    "url": "https://beepertown.bearblog.dev/apple-pie-tea-blend-recipe-lil-life-update/",
+    "title": "apple pie tea blend recipe + lil life update",
+    "author": "https://beepertown.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T22:00:51.235Z",
+    "last_updated": "2026-12-06T22:00:51.235Z",
+    "published": "2026-12-06T16:43Z"
   }
 ]
