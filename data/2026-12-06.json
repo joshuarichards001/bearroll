@@ -138,9 +138,9 @@
     "url": "https://mattervsspirit.bearblog.dev/losing-a-tooth/",
     "title": "Losing a tooth",
     "author": "https://mattervsspirit.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-06T07:00:51.286Z",
-    "last_updated": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T12:00:51.264Z",
     "published": "2026-12-06T06:13Z"
   },
   {
@@ -237,9 +237,27 @@
     "url": "https://skuka.online/open-internet-is-dying/",
     "title": "open internet is dying",
     "author": "https://skuka.online",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T12:00:51.264Z",
     "published": "2026-12-06T07:23Z"
+  },
+  {
+    "url": "https://never.bearblog.dev/shore/",
+    "title": "a month on shore leave",
+    "author": "https://never.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T12:00:51.264Z",
+    "last_updated": "2026-12-06T12:00:51.264Z",
+    "published": "2026-12-06T12:00Z"
+  },
+  {
+    "url": "https://heyimbriel.bearblog.dev/blogmas-dia-5-2026/",
+    "title": "Blogmas dia 5: Merry Christmas, Please Don't Call.",
+    "author": "https://heyimbriel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T12:00:51.264Z",
+    "last_updated": "2026-12-06T12:00:51.264Z",
+    "published": "2026-12-06T02:52Z"
   }
 ]
