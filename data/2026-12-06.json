@@ -16,5 +16,32 @@
     "first_seen": "2026-12-06T01:00:51.184Z",
     "last_updated": "2026-12-06T01:00:51.184Z",
     "published": "2026-12-06T00:18Z"
+  },
+  {
+    "url": "https://shreckoner.bearblog.dev/ai-infra-05-distributed-training/",
+    "title": "<AI Infra Atlas> 学习笔记05 / DISTRIBUTED TRAINING",
+    "author": "https://shreckoner.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-06T03:00:51.252Z",
+    "last_updated": "2026-12-06T03:00:51.252Z",
+    "published": "2026-12-06T02:47Z"
+  },
+  {
+    "url": "https://openpluto.com/lego-roll/",
+    "title": "A Roll Button for the Obsidan LEGO Base",
+    "author": "https://openpluto.com",
+    "toasts": 2,
+    "first_seen": "2026-12-06T03:00:51.252Z",
+    "last_updated": "2026-12-06T03:00:51.252Z",
+    "published": "2026-12-06T02:55Z"
+  },
+  {
+    "url": "https://writorwron.bearblog.dev/interview-of-gilbert-potts/",
+    "title": "Interview of Gilbert Potts",
+    "author": "https://writorwron.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T03:00:51.252Z",
+    "last_updated": "2026-12-06T03:00:51.252Z",
+    "published": "2026-12-06T02:08Z"
   }
 ]
