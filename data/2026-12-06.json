@@ -48,9 +48,9 @@
     "url": "https://dead-internet.bearblog.dev/what-if-i-made-500k-annually/",
     "title": "What if I made $500k annually?",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-06T04:00:51.400Z",
-    "last_updated": "2026-12-06T09:00:51.430Z",
+    "last_updated": "2026-12-06T11:00:51.227Z",
     "published": "2026-12-06T02:43Z"
   },
   {
@@ -138,18 +138,18 @@
     "url": "https://mattervsspirit.bearblog.dev/losing-a-tooth/",
     "title": "Losing a tooth",
     "author": "https://mattervsspirit.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-06T07:00:51.286Z",
-    "last_updated": "2026-12-06T07:00:51.286Z",
+    "last_updated": "2026-12-06T11:00:51.227Z",
     "published": "2026-12-06T06:13Z"
   },
   {
     "url": "https://widdershins.verja.net/re-private-social-networks/",
     "title": "RE: Private Social Networks",
     "author": "https://widdershins.verja.net",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-06T07:00:51.286Z",
-    "last_updated": "2026-12-06T07:00:51.286Z",
+    "last_updated": "2026-12-06T11:00:51.227Z",
     "published": "2026-12-06T05:43Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://pipefelipe.bearblog.dev/start-the-morning-with-regret/",
     "title": "Start the morning with regret",
     "author": "https://pipefelipe.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T09:00:51.430Z",
-    "last_updated": "2026-12-06T09:00:51.430Z",
+    "last_updated": "2026-12-06T11:00:51.227Z",
     "published": "2026-12-06T08:36Z"
   },
   {
@@ -205,5 +205,41 @@
     "first_seen": "2026-12-06T09:00:51.430Z",
     "last_updated": "2026-12-06T09:00:51.430Z",
     "published": "2026-12-06T05:00Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/i-just-completed-an-all-day-larp/",
+    "title": "I just completed an all-day LARP!",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 3,
+    "first_seen": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T11:00:51.227Z",
+    "published": "2026-12-06T07:30Z"
+  },
+  {
+    "url": "https://www.eremosuk.com/letting-go-of-the-need-to-understand-8th-day-of-advent/",
+    "title": "letting go of the need to understand - 8th day of advent",
+    "author": "https://www.eremosuk.com",
+    "toasts": 2,
+    "first_seen": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T11:00:51.227Z",
+    "published": "2026-12-06T09:43Z"
+  },
+  {
+    "url": "https://marblethoughts.bearblog.dev/on-women-men-and-the-making-of-public-spectacle/",
+    "title": "238. On women, men, and the making of public spectacle",
+    "author": "https://marblethoughts.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T11:00:51.227Z",
+    "published": "2026-12-06T09:09Z"
+  },
+  {
+    "url": "https://skuka.online/open-internet-is-dying/",
+    "title": "open internet is dying",
+    "author": "https://skuka.online",
+    "toasts": 2,
+    "first_seen": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T11:00:51.227Z",
+    "published": "2026-12-06T07:23Z"
   }
 ]
