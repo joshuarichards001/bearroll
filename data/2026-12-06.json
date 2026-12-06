@@ -210,18 +210,18 @@
     "url": "https://blog.lauramichet.com/i-just-completed-an-all-day-larp/",
     "title": "I just completed an all-day LARP!",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T13:00:51.274Z",
     "published": "2026-12-06T07:30Z"
   },
   {
     "url": "https://www.eremosuk.com/letting-go-of-the-need-to-understand-8th-day-of-advent/",
     "title": "letting go of the need to understand - 8th day of advent",
     "author": "https://www.eremosuk.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-06T11:00:51.227Z",
+    "last_updated": "2026-12-06T13:00:51.274Z",
     "published": "2026-12-06T09:43Z"
   },
   {
@@ -259,5 +259,59 @@
     "first_seen": "2026-12-06T12:00:51.264Z",
     "last_updated": "2026-12-06T12:00:51.264Z",
     "published": "2026-12-06T02:52Z"
+  },
+  {
+    "url": "https://th.blog.br/corridas-e-chas/",
+    "title": "corridas e chás",
+    "author": "https://th.blog.br",
+    "toasts": 3,
+    "first_seen": "2026-12-06T13:00:51.274Z",
+    "last_updated": "2026-12-06T13:00:51.274Z",
+    "published": "2026-12-06T12:44Z"
+  },
+  {
+    "url": "https://smallquiet.bearblog.dev/a-note-on-last-nights-storms/",
+    "title": "A note on last night's storms",
+    "author": "https://smallquiet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T13:00:51.274Z",
+    "last_updated": "2026-12-06T13:00:51.274Z",
+    "published": "2026-12-06T12:30Z"
+  },
+  {
+    "url": "https://anonymous-wanderers.life/once-upon-a-time-internet-searches-made-sense/",
+    "title": "Once upon a time, Internet searches made sense.",
+    "author": "https://anonymous-wanderers.life",
+    "toasts": 2,
+    "first_seen": "2026-12-06T13:00:51.274Z",
+    "last_updated": "2026-12-06T13:00:51.274Z",
+    "published": "2026-12-06T11:50Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/amazing-coding-breakthrough/",
+    "title": "Amazing coding breakthrough.",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T13:00:51.274Z",
+    "last_updated": "2026-12-06T13:00:51.274Z",
+    "published": "2026-12-06T11:40Z"
+  },
+  {
+    "url": "https://jeanlucdurand.fr/chansonniers/",
+    "title": "Les chansonniers",
+    "author": "https://jeanlucdurand.fr",
+    "toasts": 2,
+    "first_seen": "2026-12-06T13:00:51.274Z",
+    "last_updated": "2026-12-06T13:00:51.274Z",
+    "published": "2026-12-06T11:25Z"
+  },
+  {
+    "url": "https://chat-message-poems.bearblog.dev/uberall-sind-bildschirme/",
+    "title": "Überall sind Bildschirme",
+    "author": "https://chat-message-poems.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T13:00:51.274Z",
+    "last_updated": "2026-12-06T13:00:51.274Z",
+    "published": "2026-12-06T08:01Z"
   }
 ]
