@@ -48,9 +48,9 @@
     "url": "https://dead-internet.bearblog.dev/what-if-i-made-500k-annually/",
     "title": "What if I made $500k annually?",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-06T04:00:51.400Z",
-    "last_updated": "2026-12-06T06:00:51.226Z",
+    "last_updated": "2026-12-06T09:00:51.430Z",
     "published": "2026-12-06T02:43Z"
   },
   {
@@ -187,5 +187,23 @@
     "first_seen": "2026-12-06T08:00:51.245Z",
     "last_updated": "2026-12-06T08:00:51.245Z",
     "published": "2026-12-06T07:12Z"
+  },
+  {
+    "url": "https://pipefelipe.bearblog.dev/start-the-morning-with-regret/",
+    "title": "Start the morning with regret",
+    "author": "https://pipefelipe.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T09:00:51.430Z",
+    "last_updated": "2026-12-06T09:00:51.430Z",
+    "published": "2026-12-06T08:36Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/adventday6/",
+    "title": "advent day 6 ⚹ get to know me christmas edition",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T09:00:51.430Z",
+    "last_updated": "2026-12-06T09:00:51.430Z",
+    "published": "2026-12-06T05:00Z"
   }
 ]
