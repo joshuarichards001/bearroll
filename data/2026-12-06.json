@@ -30,9 +30,9 @@
     "url": "https://openpluto.com/lego-roll/",
     "title": "A Roll Button for the Obsidan LEGO Base",
     "author": "https://openpluto.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T03:00:51.252Z",
-    "last_updated": "2026-12-06T03:00:51.252Z",
+    "last_updated": "2026-12-06T15:00:51.310Z",
     "published": "2026-12-06T02:55Z"
   },
   {
@@ -66,9 +66,9 @@
     "url": "https://writeodd.bearblog.dev/progress-fulfillment/",
     "title": "Rewarding Secrets, Cunning and the Progress to Fulfillment",
     "author": "https://writeodd.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T05:00:51.499Z",
-    "last_updated": "2026-12-06T05:00:51.499Z",
+    "last_updated": "2026-12-06T15:00:51.310Z",
     "published": "2026-12-06T04:47Z"
   },
   {
@@ -309,9 +309,9 @@
     "url": "https://chat-message-poems.bearblog.dev/uberall-sind-bildschirme/",
     "title": "Überall sind Bildschirme",
     "author": "https://chat-message-poems.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T13:00:51.274Z",
-    "last_updated": "2026-12-06T13:00:51.274Z",
+    "last_updated": "2026-12-06T15:00:51.310Z",
     "published": "2026-12-06T08:01Z"
   },
   {
@@ -349,5 +349,50 @@
     "first_seen": "2026-12-06T14:00:51.256Z",
     "last_updated": "2026-12-06T14:00:51.256Z",
     "published": "2026-12-06T13:02Z"
+  },
+  {
+    "url": "https://hjk.ikueb.com/advent-of-code-2026/",
+    "title": "Advent of Code 2026",
+    "author": "https://hjk.ikueb.com",
+    "toasts": 2,
+    "first_seen": "2026-12-06T15:00:51.310Z",
+    "last_updated": "2026-12-06T15:00:51.310Z",
+    "published": "2026-12-06T15:00Z"
+  },
+  {
+    "url": "https://idleheart.bearblog.dev/this-could-be-the-beginning-of-something/",
+    "title": "this could be the beginning of something",
+    "author": "https://idleheart.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T15:00:51.310Z",
+    "last_updated": "2026-12-06T15:00:51.310Z",
+    "published": "2026-12-06T14:52Z"
+  },
+  {
+    "url": "https://pinewind.bearblog.dev/sometimes-just-sometimes-enshittification-can-be-positive/",
+    "title": "sometimes, just sometimes, enshittification can be positive",
+    "author": "https://pinewind.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T15:00:51.310Z",
+    "last_updated": "2026-12-06T15:00:51.310Z",
+    "published": "2026-12-06T14:50Z"
+  },
+  {
+    "url": "https://tiramisu.bearblog.dev/pheromones/",
+    "title": "pheromones",
+    "author": "https://tiramisu.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T15:00:51.310Z",
+    "last_updated": "2026-12-06T15:00:51.310Z",
+    "published": "2026-12-06T14:47Z"
+  },
+  {
+    "url": "https://readingrecluse.bearblog.dev/sickness-health-stories-by-avigayl-sharp/",
+    "title": "\"Sickness, Health: Stories\" by Avigayl Sharp",
+    "author": "https://readingrecluse.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T15:00:51.310Z",
+    "last_updated": "2026-12-06T15:00:51.310Z",
+    "published": "2026-12-06T13:54Z"
   }
 ]
