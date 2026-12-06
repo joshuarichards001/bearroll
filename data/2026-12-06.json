@@ -138,9 +138,9 @@
     "url": "https://mattervsspirit.bearblog.dev/losing-a-tooth/",
     "title": "Losing a tooth",
     "author": "https://mattervsspirit.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-06T07:00:51.286Z",
-    "last_updated": "2026-12-06T16:00:51.272Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
     "published": "2026-12-06T06:13Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://skuka.online/open-internet-is-dying/",
     "title": "open internet is dying",
     "author": "https://skuka.online",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-06T12:00:51.264Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
     "published": "2026-12-06T07:23Z"
   },
   {
@@ -291,9 +291,9 @@
     "url": "https://itsme.bearblog.dev/amazing-coding-breakthrough/",
     "title": "Amazing coding breakthrough.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-06T13:00:51.274Z",
-    "last_updated": "2026-12-06T16:00:51.272Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
     "published": "2026-12-06T11:40Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://kangminsuk.com/fake-things-i-saw-today/",
     "title": "Fake things I saw today",
     "author": "https://kangminsuk.com",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-06T14:00:51.256Z",
-    "last_updated": "2026-12-06T16:00:51.272Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
     "published": "2026-12-06T13:06Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://pinewind.bearblog.dev/sometimes-just-sometimes-enshittification-can-be-positive/",
     "title": "sometimes, just sometimes, enshittification can be positive",
     "author": "https://pinewind.bearblog.dev",
-    "toasts": 5,
+    "toasts": 8,
     "first_seen": "2026-12-06T15:00:51.310Z",
-    "last_updated": "2026-12-06T16:00:51.272Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
     "published": "2026-12-06T14:50Z"
   },
   {
@@ -399,9 +399,9 @@
     "url": "https://tiramisu.bearblog.dev/celebrate/",
     "title": "⭐ won't you celebrate with me",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 5,
+    "toasts": 9,
     "first_seen": "2026-12-06T16:00:51.272Z",
-    "last_updated": "2026-12-06T16:00:51.272Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
     "published": "2026-12-06T15:44Z"
   },
   {
@@ -421,5 +421,50 @@
     "first_seen": "2026-12-06T16:00:51.272Z",
     "last_updated": "2026-12-06T16:00:51.272Z",
     "published": "2026-12-06T00:00Z"
+  },
+  {
+    "url": "https://earthclank.games/blog/evolution-of-a-dice-mechanic/",
+    "title": "evolution of a dice mechanic",
+    "author": "https://earthclank.games",
+    "toasts": 5,
+    "first_seen": "2026-12-06T17:00:51.289Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
+    "published": "2026-12-06T16:49Z"
+  },
+  {
+    "url": "https://tommoscrive.bearblog.dev/la-rivoluzione-dellavant-garde-giapponese/",
+    "title": "La rivoluzione dell'Avant-Garde giapponese",
+    "author": "https://tommoscrive.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T17:00:51.289Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
+    "published": "2026-12-06T16:54Z"
+  },
+  {
+    "url": "https://zuma9pt5.com/the-role-i-turned-down/",
+    "title": "The role I turned down",
+    "author": "https://zuma9pt5.com",
+    "toasts": 2,
+    "first_seen": "2026-12-06T17:00:51.289Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
+    "published": "2026-12-06T16:42Z"
+  },
+  {
+    "url": "https://robertbirming.com/missing-out-win/",
+    "title": "Missing out is a win",
+    "author": "https://robertbirming.com",
+    "toasts": 2,
+    "first_seen": "2026-12-06T17:00:51.289Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
+    "published": "2026-12-06T16:06Z"
+  },
+  {
+    "url": "https://500words.bearblog.dev/community/",
+    "title": "Community Building Should Be Better",
+    "author": "https://500words.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-06T17:00:51.289Z",
+    "last_updated": "2026-12-06T17:00:51.289Z",
+    "published": "2026-12-06T16:06Z"
   }
 ]
