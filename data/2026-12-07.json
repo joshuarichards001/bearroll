@@ -84,9 +84,9 @@
     "url": "https://rpec.net/advent-i/",
     "title": "Advent I",
     "author": "https://rpec.net",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-07T05:00:51.296Z",
-    "last_updated": "2026-12-07T05:00:51.296Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
     "published": "2026-12-07T04:53Z"
   },
   {
@@ -120,18 +120,18 @@
     "url": "https://notes.seantaylor.work/slopulism/",
     "title": "Slopulism",
     "author": "https://notes.seantaylor.work",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-07T06:00:51.168Z",
-    "last_updated": "2026-12-07T07:00:51.272Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
     "published": "2026-12-07T06:00Z"
   },
   {
     "url": "https://www.jenn.site/some-thoughts-about-good-art/",
     "title": "Some Thoughts About Good Art",
     "author": "https://www.jenn.site",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-07T06:00:51.168Z",
-    "last_updated": "2026-12-07T07:00:51.272Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
     "published": "2026-12-07T05:27Z"
   },
   {
@@ -145,11 +145,11 @@
   },
   {
     "url": "https://prastyphylia.bearblog.dev/the-yearning-of-ephemerality/",
-    "title": "The Yearning of Ephemerality.",
+    "title": "The Yearning of Ephemerality",
     "author": "https://prastyphylia.bearblog.dev",
     "toasts": 2,
     "first_seen": "2026-12-07T07:00:51.272Z",
-    "last_updated": "2026-12-07T07:00:51.272Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
     "published": "2026-12-07T05:44Z"
   },
   {
@@ -169,5 +169,50 @@
     "first_seen": "2026-12-07T07:00:51.272Z",
     "last_updated": "2026-12-07T07:00:51.272Z",
     "published": "2026-12-07T00:24Z"
+  },
+  {
+    "url": "https://venado.bearblog.dev/keeping-time/",
+    "title": "keeping time",
+    "author": "https://venado.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-07T08:00:51.447Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
+    "published": "2026-12-07T07:18Z"
+  },
+  {
+    "url": "https://ordinarykuma.bearblog.dev/2026-07-12-translation/",
+    "title": "2026, 07, Dec & 粗製濫造的翻譯",
+    "author": "https://ordinarykuma.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-07T08:00:51.447Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
+    "published": "2026-12-07T07:17Z"
+  },
+  {
+    "url": "https://unturnedhovel.bearblog.dev/freeform-troika-aff/",
+    "title": "Freeform Magic for Troika/AFF!",
+    "author": "https://unturnedhovel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-07T08:00:51.447Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
+    "published": "2026-12-07T07:03Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/adventday7/",
+    "title": "advent day 7 ⚹ you can't have enough glitter",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-07T08:00:51.447Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
+    "published": "2026-12-07T05:00Z"
+  },
+  {
+    "url": "https://enochdeng.bearblog.dev/about_me/",
+    "title": "About Me",
+    "author": "https://enochdeng.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-07T08:00:51.447Z",
+    "last_updated": "2026-12-07T08:00:51.447Z",
+    "published": "2026-12-07T03:09Z"
   }
 ]
