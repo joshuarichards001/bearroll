@@ -48,9 +48,9 @@
     "url": "https://blog.dessy.me/early-december-thoughts/",
     "title": "Early December Thoughts",
     "author": "https://blog.dessy.me",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-07T04:00:51.317Z",
-    "last_updated": "2026-12-07T17:00:51.578Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
     "published": "2026-12-07T03:11Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://staircasewit.bearblog.dev/how-many-creams-with-coffee-how-many-children-to-have/",
     "title": "how many creams with coffee, how many children to have",
     "author": "https://staircasewit.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-07T16:00:51.431Z",
-    "last_updated": "2026-12-07T21:00:51.353Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
     "published": "2026-12-07T15:25Z"
   },
   {
@@ -543,9 +543,9 @@
     "url": "https://cultnorthwest.com/justice-for-jacky/",
     "title": "Jacky Liang Deserved Better Than This Racist Agitprop",
     "author": "https://cultnorthwest.com",
-    "toasts": 10,
+    "toasts": 14,
     "first_seen": "2026-12-07T19:00:51.322Z",
-    "last_updated": "2026-12-07T20:00:51.195Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
     "published": "2026-12-07T18:28Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://savvynormie.com/whats-the-point-of-a-blog-nobody-reads/",
     "title": "What’s the Point of a Blog Nobody Reads?",
     "author": "https://savvynormie.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-07T19:00:51.322Z",
-    "last_updated": "2026-12-07T21:00:51.353Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
     "published": "2026-12-07T18:02Z"
   },
   {
@@ -579,9 +579,9 @@
     "url": "https://alang-alang.bearblog.dev/saya-hanya-ingin-bekerja/",
     "title": "Saya Hanya Ingin Bekerja",
     "author": "https://alang-alang.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-07T19:00:51.322Z",
-    "last_updated": "2026-12-07T19:00:51.322Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
     "published": "2026-12-07T18:04Z"
   },
   {
@@ -669,9 +669,9 @@
     "url": "https://wundeblume.bearblog.dev/erstarrte-abguesse-von-dingen/",
     "title": "erstarrte Abgüsse von Dingen",
     "author": "https://wundeblume.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-07T21:00:51.353Z",
-    "last_updated": "2026-12-07T21:00:51.353Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
     "published": "2026-12-07T20:58Z"
   },
   {
@@ -687,9 +687,9 @@
     "url": "https://selggiw.bearblog.dev/things-i-wonder-about-you/",
     "title": "Things I Wonder About You",
     "author": "https://selggiw.bearblog.dev",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-07T21:00:51.353Z",
-    "last_updated": "2026-12-07T21:00:51.353Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
     "published": "2026-12-07T16:35Z"
   },
   {
@@ -750,9 +750,9 @@
     "url": "https://msquixotic.bearblog.dev/wanting-to-play-while-being-crushed-by-illness-and-grief/",
     "title": "wanting to play while being crushed by illness and grief",
     "author": "https://msquixotic.bearblog.dev",
-    "toasts": 4,
+    "toasts": 7,
     "first_seen": "2026-12-07T22:00:51.281Z",
-    "last_updated": "2026-12-07T22:00:51.281Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
     "published": "2026-12-07T21:20Z"
   },
   {
@@ -763,5 +763,23 @@
     "first_seen": "2026-12-07T22:00:51.281Z",
     "last_updated": "2026-12-07T22:00:51.281Z",
     "published": "2026-12-07T21:23Z"
+  },
+  {
+    "url": "https://virtualsanctum.bearblog.dev/gesu-e-il-cristo-tra-evoluzione-animica-e-investitura-divina/",
+    "title": "Gesù e il Cristo: tra evoluzione animica e investitura divina",
+    "author": "https://virtualsanctum.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-07T23:00:51.334Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
+    "published": "2026-12-07T22:28Z"
+  },
+  {
+    "url": "https://sultansmusings.bearblog.dev/shadowdark-thracia-24/",
+    "title": "Shadowdark Thracia 24",
+    "author": "https://sultansmusings.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-07T23:00:51.334Z",
+    "last_updated": "2026-12-07T23:00:51.334Z",
+    "published": "2026-12-07T22:07Z"
   }
 ]
