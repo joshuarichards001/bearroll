@@ -237,9 +237,9 @@
     "url": "https://skuka.online/open-internet-is-dying/",
     "title": "open internet is dying",
     "author": "https://skuka.online",
-    "toasts": 17,
+    "toasts": 18,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-07T08:00:51.447Z",
+    "last_updated": "2026-12-07T09:00:51.357Z",
     "published": "2026-12-06T07:23Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://kangminsuk.com/fake-things-i-saw-today/",
     "title": "Fake things I saw today",
     "author": "https://kangminsuk.com",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-06T14:00:51.256Z",
-    "last_updated": "2026-12-07T03:00:51.171Z",
+    "last_updated": "2026-12-07T09:00:51.357Z",
     "published": "2026-12-06T13:06Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://pinewind.bearblog.dev/sometimes-just-sometimes-enshittification-can-be-positive/",
     "title": "sometimes, just sometimes, enshittification can be positive",
     "author": "https://pinewind.bearblog.dev",
-    "toasts": 25,
+    "toasts": 26,
     "first_seen": "2026-12-06T15:00:51.310Z",
-    "last_updated": "2026-12-07T08:00:51.447Z",
+    "last_updated": "2026-12-07T09:00:51.357Z",
     "published": "2026-12-06T14:50Z"
   },
   {
@@ -750,9 +750,9 @@
     "url": "https://againstthecultofthecommodity.bearblog.dev/the-moon-knights-session-1/",
     "title": "The Moon Knights - Session 1",
     "author": "https://againstthecultofthecommodity.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-07T01:00:51.230Z",
-    "last_updated": "2026-12-07T01:00:51.230Z",
+    "last_updated": "2026-12-07T09:00:51.357Z",
     "published": "2026-12-06T23:52Z"
   },
   {
@@ -790,5 +790,14 @@
     "first_seen": "2026-12-07T03:00:51.171Z",
     "last_updated": "2026-12-07T03:00:51.171Z",
     "published": "2026-12-06T13:02Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261206/",
+    "title": "本周 staycation 有感",
+    "author": "https://blog.solazy.me",
+    "toasts": 3,
+    "first_seen": "2026-12-07T09:00:51.357Z",
+    "last_updated": "2026-12-07T09:00:51.357Z",
+    "published": "2026-12-06T12:00Z"
   }
 ]
