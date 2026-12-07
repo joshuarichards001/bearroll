@@ -210,9 +210,9 @@
     "url": "https://blog.lauramichet.com/i-just-completed-an-all-day-larp/",
     "title": "I just completed an all-day LARP!",
     "author": "https://blog.lauramichet.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-06T13:00:51.274Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T07:30Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://skuka.online/open-internet-is-dying/",
     "title": "open internet is dying",
     "author": "https://skuka.online",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-06T11:00:51.227Z",
-    "last_updated": "2026-12-07T00:00:51.416Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T07:23Z"
   },
   {
@@ -291,9 +291,9 @@
     "url": "https://itsme.bearblog.dev/amazing-coding-breakthrough/",
     "title": "Amazing coding breakthrough.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-06T13:00:51.274Z",
-    "last_updated": "2026-12-07T00:00:51.416Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T11:40Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://pinewind.bearblog.dev/sometimes-just-sometimes-enshittification-can-be-positive/",
     "title": "sometimes, just sometimes, enshittification can be positive",
     "author": "https://pinewind.bearblog.dev",
-    "toasts": 18,
+    "toasts": 20,
     "first_seen": "2026-12-06T15:00:51.310Z",
-    "last_updated": "2026-12-07T00:00:51.416Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T14:50Z"
   },
   {
@@ -399,9 +399,9 @@
     "url": "https://tiramisu.bearblog.dev/celebrate/",
     "title": "⭐ won't you celebrate with me",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 24,
+    "toasts": 26,
     "first_seen": "2026-12-06T16:00:51.272Z",
-    "last_updated": "2026-12-07T00:00:51.416Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T15:44Z"
   },
   {
@@ -471,18 +471,18 @@
     "url": "https://blog.platinumtulip.net/looking-ahead-to-2027/",
     "title": "looking ahead to 2027",
     "author": "https://blog.platinumtulip.net",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-06T18:00:51.514Z",
-    "last_updated": "2026-12-06T23:00:51.258Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T17:12Z"
   },
   {
     "url": "https://tuesdaynight.blog/bearblogs-1-hopeless-romantic/",
     "title": "Bearblog's #1 hopeless romantic",
     "author": "https://tuesdaynight.blog",
-    "toasts": 9,
+    "toasts": 11,
     "first_seen": "2026-12-06T18:00:51.514Z",
-    "last_updated": "2026-12-07T00:00:51.416Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T17:07Z"
   },
   {
@@ -597,9 +597,9 @@
     "url": "https://nina-imprecisely.bearblog.dev/cozy-sunday-update/",
     "title": "cozy sunday update",
     "author": "https://nina-imprecisely.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-06T21:00:51.294Z",
-    "last_updated": "2026-12-06T21:00:51.294Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T20:32Z"
   },
   {
@@ -714,9 +714,9 @@
     "url": "https://cultnorthwest.com/jurisdiction-maze/",
     "title": "Who Do You Call? Jurisdiction & Missing Indigenous People",
     "author": "https://cultnorthwest.com",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-07T00:00:51.416Z",
-    "last_updated": "2026-12-07T00:00:51.416Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
     "published": "2026-12-06T23:39Z"
   },
   {
@@ -745,5 +745,23 @@
     "first_seen": "2026-12-07T00:00:51.416Z",
     "last_updated": "2026-12-07T00:00:51.416Z",
     "published": "2026-12-06T22:53Z"
+  },
+  {
+    "url": "https://againstthecultofthecommodity.bearblog.dev/the-moon-knights-session-1/",
+    "title": "The Moon Knights - Session 1",
+    "author": "https://againstthecultofthecommodity.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-07T01:00:51.230Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
+    "published": "2026-12-06T23:52Z"
+  },
+  {
+    "url": "https://pilgrimpath.bearblog.dev/coldbrook/",
+    "title": "49. Coldbrook Cascades 🏙️",
+    "author": "https://pilgrimpath.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-07T01:00:51.230Z",
+    "last_updated": "2026-12-07T01:00:51.230Z",
+    "published": "2026-12-06T19:42Z"
   }
 ]
