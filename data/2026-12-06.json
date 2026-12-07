@@ -372,9 +372,9 @@
     "url": "https://pinewind.bearblog.dev/sometimes-just-sometimes-enshittification-can-be-positive/",
     "title": "sometimes, just sometimes, enshittification can be positive",
     "author": "https://pinewind.bearblog.dev",
-    "toasts": 37,
+    "toasts": 38,
     "first_seen": "2026-12-06T15:00:51.310Z",
-    "last_updated": "2026-12-07T16:00:51.431Z",
+    "last_updated": "2026-12-07T17:00:51.578Z",
     "published": "2026-12-06T14:50Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://robertbirming.com/missing-out-win/",
     "title": "Missing out is a win",
     "author": "https://robertbirming.com",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-06T17:00:51.289Z",
-    "last_updated": "2026-12-06T22:00:51.235Z",
+    "last_updated": "2026-12-07T17:00:51.578Z",
     "published": "2026-12-06T16:06Z"
   },
   {
@@ -642,9 +642,9 @@
     "url": "https://michaelharvey.bearblog.dev/the-great-discontent/",
     "title": "the great discontent",
     "author": "https://michaelharvey.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-06T22:00:51.235Z",
-    "last_updated": "2026-12-06T22:00:51.235Z",
+    "last_updated": "2026-12-07T17:00:51.578Z",
     "published": "2026-12-06T21:22Z"
   },
   {
@@ -768,9 +768,9 @@
     "url": "https://aishwaryagoel.com/how-to-collect-good-ideas/",
     "title": "How to collect good ideas",
     "author": "https://aishwaryagoel.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-07T02:00:51.176Z",
-    "last_updated": "2026-12-07T10:00:51.317Z",
+    "last_updated": "2026-12-07T17:00:51.578Z",
     "published": "2026-12-06T23:24Z"
   },
   {
@@ -799,5 +799,14 @@
     "first_seen": "2026-12-07T09:00:51.357Z",
     "last_updated": "2026-12-07T10:00:51.317Z",
     "published": "2026-12-06T12:00Z"
+  },
+  {
+    "url": "https://ambers.blog/my-true-story-encounter-with-a-ghost-in-japan/",
+    "title": "My true story encounter with a ghost in Japan...",
+    "author": "https://ambers.blog",
+    "toasts": 4,
+    "first_seen": "2026-12-07T17:00:51.578Z",
+    "last_updated": "2026-12-07T17:00:51.578Z",
+    "published": "2026-12-06T13:02Z"
   }
 ]
