@@ -93,9 +93,9 @@
     "url": "https://freezeanddesist.bearblog.dev/making-things-worse-while-ironically-hoping-to-make-the-future-better/",
     "title": "Making things worse while, ironically, hoping to make the future better",
     "author": "https://freezeanddesist.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-08T05:00:51.184Z",
-    "last_updated": "2026-12-08T05:00:51.184Z",
+    "last_updated": "2026-12-08T08:00:51.422Z",
     "published": "2026-12-08T03:57Z"
   },
   {
@@ -160,5 +160,32 @@
     "first_seen": "2026-12-08T07:00:51.380Z",
     "last_updated": "2026-12-08T07:00:51.380Z",
     "published": "2026-12-08T06:05Z"
+  },
+  {
+    "url": "https://frogwizard.bearblog.dev/monado-vr-linux/",
+    "title": "Lighthouse VR on Linux with Monado",
+    "author": "https://frogwizard.bearblog.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-08T08:00:51.422Z",
+    "last_updated": "2026-12-08T08:00:51.422Z",
+    "published": "2026-12-08T07:01Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/fucked-up-my-whole-deal-playing-funeral-for-the-sun/",
+    "title": "Fucked up my whole deal playing Funeral for the Sun",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 3,
+    "first_seen": "2026-12-08T08:00:51.422Z",
+    "last_updated": "2026-12-08T08:00:51.422Z",
+    "published": "2026-12-08T07:33Z"
+  },
+  {
+    "url": "https://qwyn.me/roll-12-mr-negative-cult-classic/",
+    "title": "Roll #12 - Mr. Negative Cult Classic",
+    "author": "https://qwyn.me",
+    "toasts": 2,
+    "first_seen": "2026-12-08T08:00:51.422Z",
+    "last_updated": "2026-12-08T08:00:51.422Z",
+    "published": "2026-12-08T07:10Z"
   }
 ]
