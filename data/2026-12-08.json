@@ -21,9 +21,9 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-7-2026/",
     "title": "Blogmas dia 7: Hoje eu não quis sair da cama.",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-08T04:00:51.418Z",
-    "last_updated": "2026-12-08T10:00:51.213Z",
+    "last_updated": "2026-12-08T12:00:51.343Z",
     "published": "2026-12-08T02:50Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://meowsoleum.bearblog.dev/the-good-the-bad-the-current/",
     "title": "the good, the bad, the current",
     "author": "https://meowsoleum.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-08T10:00:51.213Z",
-    "last_updated": "2026-12-08T10:00:51.213Z",
+    "last_updated": "2026-12-08T12:00:51.343Z",
     "published": "2026-12-08T06:32Z"
   },
   {
@@ -295,5 +295,14 @@
     "first_seen": "2026-12-08T11:00:51.421Z",
     "last_updated": "2026-12-08T11:00:51.421Z",
     "published": "2026-12-08T09:28Z"
+  },
+  {
+    "url": "https://antechei.bearblog.dev/01-motorcycles-and-memories/",
+    "title": "01 - motorcycles and memories",
+    "author": "https://antechei.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T12:00:51.343Z",
+    "last_updated": "2026-12-08T12:00:51.343Z",
+    "published": "2026-12-08T11:01Z"
   }
 ]
