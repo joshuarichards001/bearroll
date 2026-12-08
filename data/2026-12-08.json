@@ -48,9 +48,9 @@
     "url": "https://toska.bearblog.dev/my-double-life/",
     "title": "My double life",
     "author": "https://toska.bearblog.dev",
-    "toasts": 5,
+    "toasts": 8,
     "first_seen": "2026-12-08T05:00:51.184Z",
-    "last_updated": "2026-12-08T05:00:51.184Z",
+    "last_updated": "2026-12-08T09:00:51.298Z",
     "published": "2026-12-08T04:53Z"
   },
   {
@@ -187,5 +187,23 @@
     "first_seen": "2026-12-08T08:00:51.422Z",
     "last_updated": "2026-12-08T08:00:51.422Z",
     "published": "2026-12-08T07:10Z"
+  },
+  {
+    "url": "https://jennfrank.bearblog.dev/truth-telling/",
+    "title": "truth-telling",
+    "author": "https://jennfrank.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-08T09:00:51.298Z",
+    "last_updated": "2026-12-08T09:00:51.298Z",
+    "published": "2026-12-08T08:09Z"
+  },
+  {
+    "url": "https://cultnorthwest.com/holiday-guide-2026/",
+    "title": "Holiday Guide 2026 🎄",
+    "author": "https://cultnorthwest.com",
+    "toasts": 3,
+    "first_seen": "2026-12-08T09:00:51.298Z",
+    "last_updated": "2026-12-08T09:00:51.298Z",
+    "published": "2026-12-08T09:00Z"
   }
 ]
