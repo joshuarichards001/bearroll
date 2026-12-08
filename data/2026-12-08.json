@@ -21,9 +21,9 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-7-2026/",
     "title": "Blogmas dia 7: Hoje eu não quis sair da cama.",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-08T04:00:51.418Z",
-    "last_updated": "2026-12-08T12:00:51.343Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
     "published": "2026-12-08T02:50Z"
   },
   {
@@ -48,9 +48,9 @@
     "url": "https://toska.bearblog.dev/my-double-life/",
     "title": "My double life",
     "author": "https://toska.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-08T05:00:51.184Z",
-    "last_updated": "2026-12-08T11:00:51.421Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
     "published": "2026-12-08T04:53Z"
   },
   {
@@ -111,18 +111,18 @@
     "url": "https://pervixi.bearblog.dev/the-replacement/",
     "title": "the replacement",
     "author": "https://pervixi.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-08T06:00:51.516Z",
-    "last_updated": "2026-12-08T06:00:51.516Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
     "published": "2026-12-08T01:45Z"
   },
   {
     "url": "https://nostalgia.bearblog.dev/elders/",
     "title": "挑选喜欢的长辈过节",
     "author": "https://nostalgia.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-08T07:00:51.380Z",
-    "last_updated": "2026-12-08T10:00:51.213Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
     "published": "2026-12-08T06:22Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/fucked-up-my-whole-deal-playing-funeral-for-the-sun/",
     "title": "Fucked up my whole deal playing Funeral for the Sun",
     "author": "https://blog.lauramichet.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-08T08:00:51.422Z",
-    "last_updated": "2026-12-08T11:00:51.421Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
     "published": "2026-12-08T07:33Z"
   },
   {
@@ -304,5 +304,50 @@
     "first_seen": "2026-12-08T12:00:51.343Z",
     "last_updated": "2026-12-08T12:00:51.343Z",
     "published": "2026-12-08T11:01Z"
+  },
+  {
+    "url": "https://eagleraviorange.bearblog.dev/touhoufrom-decorative-aocf-aura-to-literal-oil-ignition-in-sunken-fossil-world/",
+    "title": "【東方・Touhou】From decorative AoCF aura to literal oil ignition in Sunken Fossil World",
+    "author": "https://eagleraviorange.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-08T13:00:51.313Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
+    "published": "2026-12-08T12:59Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/reddit-schmeddit/",
+    "title": "Reddit Schmeddit",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-08T13:00:51.313Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
+    "published": "2026-12-08T11:43Z"
+  },
+  {
+    "url": "https://widdershins.verja.net/re-the-web-rss-and-the-illusion-of-control/",
+    "title": "RE: The web, RSS, and the illusion of control",
+    "author": "https://widdershins.verja.net",
+    "toasts": 4,
+    "first_seen": "2026-12-08T13:00:51.313Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
+    "published": "2026-12-08T12:00Z"
+  },
+  {
+    "url": "https://bommyknocker.bearblog.dev/different-charms/",
+    "title": "Different Charms",
+    "author": "https://bommyknocker.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T13:00:51.313Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
+    "published": "2026-12-08T12:50Z"
+  },
+  {
+    "url": "https://kashibamikoshi.bearblog.dev/what-is-a-name/",
+    "title": "What is a name?",
+    "author": "https://kashibamikoshi.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T13:00:51.313Z",
+    "last_updated": "2026-12-08T13:00:51.313Z",
+    "published": "2026-12-08T12:15Z"
   }
 ]
