@@ -39,9 +39,9 @@
     "url": "https://s0ykaf.bearblog.dev/what-have-you-done-this-year/",
     "title": "'what have you done this year?'",
     "author": "https://s0ykaf.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-08T04:00:51.418Z",
-    "last_updated": "2026-12-08T11:00:51.421Z",
+    "last_updated": "2026-12-08T22:00:51.219Z",
     "published": "2026-12-08T00:35Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://itsme.bearblog.dev/reddit-schmeddit/",
     "title": "Reddit Schmeddit",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-08T13:00:51.313Z",
-    "last_updated": "2026-12-08T21:00:51.452Z",
+    "last_updated": "2026-12-08T22:00:51.219Z",
     "published": "2026-12-08T11:43Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://coreyblogs.com/18-questions-with-bear-blog-creator-herman-martinus/",
     "title": "...18 questions with Bear Blog creator Herman Martinus!",
     "author": "https://coreyblogs.com",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-08T15:00:51.300Z",
-    "last_updated": "2026-12-08T21:00:51.452Z",
+    "last_updated": "2026-12-08T22:00:51.219Z",
     "published": "2026-12-08T14:33Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://blog.absurdpirate.com/re-comments-and-emails/",
     "title": "Re: Comments and emails",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 7,
+    "toasts": 11,
     "first_seen": "2026-12-08T16:00:51.462Z",
-    "last_updated": "2026-12-08T21:00:51.452Z",
+    "last_updated": "2026-12-08T22:00:51.219Z",
     "published": "2026-12-08T15:07Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://yourloyaladvisor.com/36-memorable-character-names/",
     "title": "36 Memorable Character Names",
     "author": "https://yourloyaladvisor.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-08T20:00:51.217Z",
-    "last_updated": "2026-12-08T21:00:51.452Z",
+    "last_updated": "2026-12-08T22:00:51.219Z",
     "published": "2026-12-08T19:21Z"
   },
   {
@@ -552,9 +552,9 @@
     "url": "https://againstthecultofthecommodity.bearblog.dev/minimal-prep-or-another-post-telling-you-to-just-run-it/",
     "title": "Minimal Prep or another post telling you to \"Just run it!\"",
     "author": "https://againstthecultofthecommodity.bearblog.dev",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-08T20:00:51.217Z",
-    "last_updated": "2026-12-08T20:00:51.217Z",
+    "last_updated": "2026-12-08T22:00:51.219Z",
     "published": "2026-12-08T19:10Z"
   },
   {
@@ -592,5 +592,14 @@
     "first_seen": "2026-12-08T21:00:51.452Z",
     "last_updated": "2026-12-08T21:00:51.452Z",
     "published": "2026-12-08T18:25Z"
+  },
+  {
+    "url": "https://aporiae.bearblog.dev/rust-threading-and-pooling/",
+    "title": "Rust: Threading and Pooling",
+    "author": "https://aporiae.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T22:00:51.219Z",
+    "last_updated": "2026-12-08T22:00:51.219Z",
+    "published": "2026-12-08T21:44Z"
   }
 ]
