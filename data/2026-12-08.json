@@ -39,18 +39,18 @@
     "url": "https://s0ykaf.bearblog.dev/what-have-you-done-this-year/",
     "title": "'what have you done this year?'",
     "author": "https://s0ykaf.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-08T04:00:51.418Z",
-    "last_updated": "2026-12-08T04:00:51.418Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
     "published": "2026-12-08T00:35Z"
   },
   {
     "url": "https://toska.bearblog.dev/my-double-life/",
     "title": "My double life",
     "author": "https://toska.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-08T05:00:51.184Z",
-    "last_updated": "2026-12-08T09:00:51.298Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
     "published": "2026-12-08T04:53Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/fucked-up-my-whole-deal-playing-funeral-for-the-sun/",
     "title": "Fucked up my whole deal playing Funeral for the Sun",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-08T08:00:51.422Z",
-    "last_updated": "2026-12-08T08:00:51.422Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
     "published": "2026-12-08T07:33Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://cultnorthwest.com/holiday-guide-2026/",
     "title": "Holiday Guide 2026 🎄",
     "author": "https://cultnorthwest.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-08T09:00:51.298Z",
-    "last_updated": "2026-12-08T10:00:51.213Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
     "published": "2026-12-08T09:00Z"
   },
   {
@@ -246,9 +246,54 @@
     "url": "https://jamesbaker.uk/running-in-bangkok/",
     "title": "🏃‍♂️‍➡️ Running In Bangkok",
     "author": "https://jamesbaker.uk",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-08T10:00:51.213Z",
-    "last_updated": "2026-12-08T10:00:51.213Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
     "published": "2026-12-08T08:36Z"
+  },
+  {
+    "url": "https://vinceblog.net/the-perfect-gummies-dont-exist/",
+    "title": "The Perfect Gummies",
+    "author": "https://vinceblog.net",
+    "toasts": 2,
+    "first_seen": "2026-12-08T11:00:51.421Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
+    "published": "2026-12-08T10:38Z"
+  },
+  {
+    "url": "https://observanotamemento.bearblog.dev/its-5-am-on-tuesday/",
+    "title": "It's 5 AM on Tuesday",
+    "author": "https://observanotamemento.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T11:00:51.421Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
+    "published": "2026-12-08T10:18Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/the-food-of-cha-chaan-teng/",
+    "title": "The Food of Cha Chaan Teng",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T11:00:51.421Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
+    "published": "2026-12-08T10:01Z"
+  },
+  {
+    "url": "https://venado.bearblog.dev/prodigal-son-daughter-soundtrack-2026/",
+    "title": "prodigal son-daughter soundtrack (2026)",
+    "author": "https://venado.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T11:00:51.421Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
+    "published": "2026-12-08T09:48Z"
+  },
+  {
+    "url": "https://1995.bearblog.dev/the-algorithm-doesnt-care/",
+    "title": "the algorithm doesn't care that i care",
+    "author": "https://1995.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T11:00:51.421Z",
+    "last_updated": "2026-12-08T11:00:51.421Z",
+    "published": "2026-12-08T09:28Z"
   }
 ]
