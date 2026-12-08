@@ -21,9 +21,9 @@
     "url": "https://heyimbriel.bearblog.dev/blogmas-dia-7-2026/",
     "title": "Blogmas dia 7: Hoje eu não quis sair da cama.",
     "author": "https://heyimbriel.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-08T04:00:51.418Z",
-    "last_updated": "2026-12-08T17:00:51.197Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
     "published": "2026-12-08T02:50Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://www.jenn.site/survivorship-bias-for-community-drama/",
     "title": "Survivorship Bias for Community Drama",
     "author": "https://www.jenn.site",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-08T07:00:51.380Z",
-    "last_updated": "2026-12-08T16:00:51.462Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
     "published": "2026-12-08T05:56Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/fucked-up-my-whole-deal-playing-funeral-for-the-sun/",
     "title": "Fucked up my whole deal playing Funeral for the Sun",
     "author": "https://blog.lauramichet.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-08T08:00:51.422Z",
-    "last_updated": "2026-12-08T17:00:51.197Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
     "published": "2026-12-08T07:33Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://itsme.bearblog.dev/reddit-schmeddit/",
     "title": "Reddit Schmeddit",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 7,
+    "toasts": 12,
     "first_seen": "2026-12-08T13:00:51.313Z",
-    "last_updated": "2026-12-08T17:00:51.197Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
     "published": "2026-12-08T11:43Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://coreyblogs.com/18-questions-with-bear-blog-creator-herman-martinus/",
     "title": "...18 questions with Bear Blog creator Herman Martinus!",
     "author": "https://coreyblogs.com",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-08T15:00:51.300Z",
-    "last_updated": "2026-12-08T18:00:51.294Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
     "published": "2026-12-08T14:33Z"
   },
   {
@@ -381,9 +381,9 @@
     "url": "https://unturnedhovel.bearblog.dev/frydheld-sector-12826/",
     "title": "Frydheld Sector 12/8/26",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-08T15:00:51.300Z",
-    "last_updated": "2026-12-08T15:00:51.300Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
     "published": "2026-12-08T13:51Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://graybeard.ing/software-drove-me-insane/",
     "title": "Software drove me insane",
     "author": "https://graybeard.ing",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-08T18:00:51.294Z",
-    "last_updated": "2026-12-08T18:00:51.294Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
     "published": "2026-12-08T17:43Z"
   },
   {
@@ -475,5 +475,59 @@
     "first_seen": "2026-12-08T18:00:51.294Z",
     "last_updated": "2026-12-08T18:00:51.294Z",
     "published": "2026-12-08T16:30Z"
+  },
+  {
+    "url": "https://frogwizard.bearblog.dev/customer-accounts-that-deploy-from-the-inside/",
+    "title": "Customer accounts that deploy from the inside",
+    "author": "https://frogwizard.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-08T19:00:51.291Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
+    "published": "2026-12-08T18:00Z"
+  },
+  {
+    "url": "https://kami.bearblog.dev/on-naming-things-badly/",
+    "title": "On naming things badly",
+    "author": "https://kami.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-08T19:00:51.291Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
+    "published": "2026-12-08T18:32Z"
+  },
+  {
+    "url": "https://hescaide.me/emacs-pdf/",
+    "title": "Emacs and PDFs",
+    "author": "https://hescaide.me",
+    "toasts": 2,
+    "first_seen": "2026-12-08T19:00:51.291Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
+    "published": "2026-12-08T18:58Z"
+  },
+  {
+    "url": "https://ettinauer.com/photography-journal-1/",
+    "title": "Photography Journal #1",
+    "author": "https://ettinauer.com",
+    "toasts": 2,
+    "first_seen": "2026-12-08T19:00:51.291Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
+    "published": "2026-12-08T18:27Z"
+  },
+  {
+    "url": "https://jamesbaker.uk/pointless-things-i-care-about-when-writing/",
+    "title": "⌨️ Pointless Things I Care About When Writing",
+    "author": "https://jamesbaker.uk",
+    "toasts": 2,
+    "first_seen": "2026-12-08T19:00:51.291Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
+    "published": "2026-12-08T18:01Z"
+  },
+  {
+    "url": "https://knightly-escape.bearblog.dev/character-sheets-personality/",
+    "title": "Character Sheets: Personality",
+    "author": "https://knightly-escape.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-08T19:00:51.291Z",
+    "last_updated": "2026-12-08T19:00:51.291Z",
+    "published": "2026-12-08T16:16Z"
   }
 ]
