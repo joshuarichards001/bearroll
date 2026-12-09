@@ -129,18 +129,18 @@
     "url": "https://robertbirming.com/bamboo-cubicle/",
     "title": "The bamboo cubicle",
     "author": "https://robertbirming.com",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T16:00:51.417Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
     "published": "2026-12-09T07:51Z"
   },
   {
     "url": "https://combatdavey.net/december-8-2026/",
     "title": "december 8 orp",
     "author": "https://combatdavey.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
     "published": "2026-12-09T04:59Z"
   },
   {
@@ -300,18 +300,18 @@
     "url": "https://mural.th.blog.br/2026-12-09-1029/",
     "title": "2026-12-09 10:29 esqueci do blogmas",
     "author": "https://mural.th.blog.br",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-09T14:00:51.340Z",
-    "last_updated": "2026-12-09T15:00:51.348Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
     "published": "2026-12-09T13:37Z"
   },
   {
     "url": "https://lelelife.bearblog.dev/1378/",
     "title": "你養的是野狗嗎？",
     "author": "https://lelelife.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T15:00:51.348Z",
-    "last_updated": "2026-12-09T15:00:51.348Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
     "published": "2026-12-09T14:24Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://saigonsam.com/eastbound-down/",
     "title": "Eastbound & Down",
     "author": "https://saigonsam.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T15:00:51.348Z",
-    "last_updated": "2026-12-09T15:00:51.348Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
     "published": "2026-12-09T14:09Z"
   },
   {
@@ -390,9 +390,72 @@
     "url": "https://coreyblogs.com/how-to-unfck-a-day-in-10-easy-steps/",
     "title": "...how to unf*ck a day in 10 easy steps.",
     "author": "https://coreyblogs.com",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-09T16:00:51.417Z",
-    "last_updated": "2026-12-09T16:00:51.417Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
     "published": "2026-12-09T15:04Z"
+  },
+  {
+    "url": "https://fatherlasher.bearblog.dev/what-more-could-you-possibly-want/",
+    "title": "What More Could You Possibly Want?",
+    "author": "https://fatherlasher.bearblog.dev",
+    "toasts": 8,
+    "first_seen": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
+    "published": "2026-12-09T16:06Z"
+  },
+  {
+    "url": "https://meltingcomet.com/unbeatable-1-year-later/",
+    "title": "UNBEATABLE - 1 Year Later.",
+    "author": "https://meltingcomet.com",
+    "toasts": 5,
+    "first_seen": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
+    "published": "2026-12-09T16:01Z"
+  },
+  {
+    "url": "https://moonroad.bearblog.dev/5984/",
+    "title": "记录几部线下观看过的音乐剧",
+    "author": "https://moonroad.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
+    "published": "2026-12-09T16:22Z"
+  },
+  {
+    "url": "https://steamedcognition.bearblog.dev/my-book-club-is-the-best-book-club/",
+    "title": "My book club is the best book club",
+    "author": "https://steamedcognition.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
+    "published": "2026-12-09T16:30Z"
+  },
+  {
+    "url": "https://afterstan.bearblog.dev/my-favourite-shirt/",
+    "title": "My favourite shirt",
+    "author": "https://afterstan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
+    "published": "2026-12-09T16:27Z"
+  },
+  {
+    "url": "https://readflag.bearblog.dev/photos-taking-in-the-glow-of-nanjing-road/",
+    "title": "Photos: Taking in the glow of Nanjing Road",
+    "author": "https://readflag.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
+    "published": "2026-12-09T16:23Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/no-embalo/",
+    "title": "No embalo",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-09T17:00:51.389Z",
+    "published": "2026-12-09T13:56Z"
   }
 ]
