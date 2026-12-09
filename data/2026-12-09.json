@@ -111,27 +111,27 @@
     "url": "https://inleminati.com/writer-deck/",
     "title": "피지컬 워드프로세서에 대한 단상",
     "author": "https://inleminati.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-09T07:00:51.287Z",
-    "last_updated": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-09T06:21Z"
   },
   {
     "url": "https://digitalismos.bearblog.dev/la-evolucion-de-internet-de-la-web-participativa-a-la-colonizacion-digital/",
     "title": "La evolución de internet: de la web participativa a la colonización digital",
     "author": "https://digitalismos.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-09T06:00Z"
   },
   {
     "url": "https://robertbirming.com/bamboo-cubicle/",
     "title": "The bamboo cubicle",
     "author": "https://robertbirming.com",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T10:00:51.240Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-09T07:51Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://jennfrank.bearblog.dev/as-it-should-be/",
     "title": "as it should be",
     "author": "https://jennfrank.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-09T11:00:51.403Z",
-    "last_updated": "2026-12-09T11:00:51.403Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-09T10:29Z"
   },
   {
@@ -214,5 +214,41 @@
     "first_seen": "2026-12-09T11:00:51.403Z",
     "last_updated": "2026-12-09T11:00:51.403Z",
     "published": "2026-12-09T02:10Z"
+  },
+  {
+    "url": "https://gitzandglory.com/painting-some-gobbos-and-trolls/",
+    "title": "Painting some Gobbos and Trolls",
+    "author": "https://gitzandglory.com",
+    "toasts": 2,
+    "first_seen": "2026-12-09T12:00:51.223Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
+    "published": "2026-12-09T11:06Z"
+  },
+  {
+    "url": "https://asymmetrical-listening.bearblog.dev/carmen-villain-memoria-2026/",
+    "title": "CARMEN VILLAIN - Memoria (2026)",
+    "author": "https://asymmetrical-listening.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T12:00:51.223Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
+    "published": "2026-12-09T11:03Z"
+  },
+  {
+    "url": "https://robertbirming.com/charm-tree/",
+    "title": "Charm tree: grow your own",
+    "author": "https://robertbirming.com",
+    "toasts": 2,
+    "first_seen": "2026-12-09T12:00:51.223Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
+    "published": "2026-12-09T10:53Z"
+  },
+  {
+    "url": "https://cryingwound.bearblog.dev/shot-shot-shot-shot-shot-shot/",
+    "title": "Shot Shot Shot Shot Shot Shot",
+    "author": "https://cryingwound.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T12:00:51.223Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
+    "published": "2026-12-09T07:26Z"
   }
 ]

@@ -318,9 +318,9 @@
     "url": "https://itsme.bearblog.dev/reddit-schmeddit/",
     "title": "Reddit Schmeddit",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 24,
+    "toasts": 26,
     "first_seen": "2026-12-08T13:00:51.313Z",
-    "last_updated": "2026-12-09T09:00:51.352Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-08T11:43Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://coreyblogs.com/18-questions-with-bear-blog-creator-herman-martinus/",
     "title": "...18 questions with Bear Blog creator Herman Martinus!",
     "author": "https://coreyblogs.com",
-    "toasts": 28,
+    "toasts": 30,
     "first_seen": "2026-12-08T15:00:51.300Z",
-    "last_updated": "2026-12-09T09:00:51.352Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-08T14:33Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://blog.absurdpirate.com/re-comments-and-emails/",
     "title": "Re: Comments and emails",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 20,
+    "toasts": 22,
     "first_seen": "2026-12-08T16:00:51.462Z",
-    "last_updated": "2026-12-09T09:00:51.352Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-08T15:07Z"
   },
   {
@@ -642,9 +642,9 @@
     "url": "https://elmc.at/content/",
     "title": "CONTENT CONTENT CONTENT",
     "author": "https://elmc.at",
-    "toasts": 34,
+    "toasts": 37,
     "first_seen": "2026-12-09T00:00:51.317Z",
-    "last_updated": "2026-12-09T09:00:51.352Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-08T23:13Z"
   },
   {
@@ -745,5 +745,14 @@
     "first_seen": "2026-12-09T09:00:51.352Z",
     "last_updated": "2026-12-09T09:00:51.352Z",
     "published": "2026-12-08T20:40Z"
+  },
+  {
+    "url": "https://anotherdayu.com/tab-bear-blog-theme/",
+    "title": "Tab Theme for Bear Blog",
+    "author": "https://anotherdayu.com",
+    "toasts": 3,
+    "first_seen": "2026-12-09T12:00:51.223Z",
+    "last_updated": "2026-12-09T12:00:51.223Z",
+    "published": "2026-12-08T17:36Z"
   }
 ]
