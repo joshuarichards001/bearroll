@@ -165,9 +165,9 @@
     "url": "https://woolgathering.bearblog.dev/my-wishlist/",
     "title": "my wishlist",
     "author": "https://woolgathering.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T10:00:51.240Z",
-    "last_updated": "2026-12-09T10:00:51.240Z",
+    "last_updated": "2026-12-09T11:00:51.403Z",
     "published": "2026-12-09T10:00Z"
   },
   {
@@ -178,5 +178,41 @@
     "first_seen": "2026-12-09T10:00:51.240Z",
     "last_updated": "2026-12-09T10:00:51.240Z",
     "published": "2026-12-09T09:04Z"
+  },
+  {
+    "url": "https://jennfrank.bearblog.dev/as-it-should-be/",
+    "title": "as it should be",
+    "author": "https://jennfrank.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-09T11:00:51.403Z",
+    "last_updated": "2026-12-09T11:00:51.403Z",
+    "published": "2026-12-09T10:29Z"
+  },
+  {
+    "url": "https://magnusps.dev/held-small/",
+    "title": "Held Small",
+    "author": "https://magnusps.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T11:00:51.403Z",
+    "last_updated": "2026-12-09T11:00:51.403Z",
+    "published": "2026-12-09T10:09Z"
+  },
+  {
+    "url": "https://alterick.bearblog.dev/job/",
+    "title": "Trying no to escape from my job",
+    "author": "https://alterick.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T11:00:51.403Z",
+    "last_updated": "2026-12-09T11:00:51.403Z",
+    "published": "2026-12-09T04:39Z"
+  },
+  {
+    "url": "https://dead-internet.bearblog.dev/is-work-from-home-really-better-for-me/",
+    "title": "Is work-from-home really better for me?",
+    "author": "https://dead-internet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T11:00:51.403Z",
+    "last_updated": "2026-12-09T11:00:51.403Z",
+    "published": "2026-12-09T02:10Z"
   }
 ]
