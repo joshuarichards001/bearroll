@@ -66,9 +66,9 @@
     "url": "https://bvsveera.net/data-breaches/",
     "title": "Data breaches",
     "author": "https://bvsveera.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-09T05:00:51.282Z",
-    "last_updated": "2026-12-09T18:00:51.352Z",
+    "last_updated": "2026-12-09T20:00:51.326Z",
     "published": "2026-12-09T04:10Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://robertbirming.com/bamboo-cubicle/",
     "title": "The bamboo cubicle",
     "author": "https://robertbirming.com",
-    "toasts": 22,
+    "toasts": 23,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T19:00:51.319Z",
+    "last_updated": "2026-12-09T20:00:51.326Z",
     "published": "2026-12-09T07:51Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://blog.24601.net/what-are-ai-capabilities/",
     "title": "What are AI capabilities?",
     "author": "https://blog.24601.net",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-09T14:00:51.340Z",
-    "last_updated": "2026-12-09T14:00:51.340Z",
+    "last_updated": "2026-12-09T20:00:51.326Z",
     "published": "2026-12-09T13:29Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://meltingcomet.com/unbeatable-1-year-later/",
     "title": "UNBEATABLE - 1 Year Later.",
     "author": "https://meltingcomet.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-09T17:00:51.389Z",
-    "last_updated": "2026-12-09T18:00:51.352Z",
+    "last_updated": "2026-12-09T20:00:51.326Z",
     "published": "2026-12-09T16:01Z"
   },
   {
@@ -565,5 +565,23 @@
     "first_seen": "2026-12-09T19:00:51.319Z",
     "last_updated": "2026-12-09T19:00:51.319Z",
     "published": "2026-12-09T18:05Z"
+  },
+  {
+    "url": "https://www.jenn.site/further-notes-on-slutcon/",
+    "title": "Further Notes on Slutcon",
+    "author": "https://www.jenn.site",
+    "toasts": 2,
+    "first_seen": "2026-12-09T20:00:51.326Z",
+    "last_updated": "2026-12-09T20:00:51.326Z",
+    "published": "2026-12-09T19:48Z"
+  },
+  {
+    "url": "https://lnebres.bearblog.dev/text-context/",
+    "title": "text | con•text",
+    "author": "https://lnebres.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T20:00:51.326Z",
+    "last_updated": "2026-12-09T20:00:51.326Z",
+    "published": "2026-12-09T19:15Z"
   }
 ]
