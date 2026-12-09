@@ -57,9 +57,9 @@
     "url": "https://rnotte.art/cant-keep-a-good-artist-down/",
     "title": "can't keep a good artist down",
     "author": "https://rnotte.art",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-09T04:00:51.232Z",
-    "last_updated": "2026-12-09T09:00:51.352Z",
+    "last_updated": "2026-12-09T13:00:51.335Z",
     "published": "2026-12-09T03:46Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://cherrysroom.bearblog.dev/online-reviews-of-famous-british-novel-about-social-class-1887/",
     "title": "online reviews of famous british novel about social class (1887)",
     "author": "https://cherrysroom.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-09T05:00:51.282Z",
-    "last_updated": "2026-12-09T10:00:51.240Z",
+    "last_updated": "2026-12-09T13:00:51.335Z",
     "published": "2026-12-09T04:57Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://robertbirming.com/bamboo-cubicle/",
     "title": "The bamboo cubicle",
     "author": "https://robertbirming.com",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T12:00:51.223Z",
+    "last_updated": "2026-12-09T13:00:51.335Z",
     "published": "2026-12-09T07:51Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://magnusps.dev/held-small/",
     "title": "Held Small",
     "author": "https://magnusps.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T11:00:51.403Z",
-    "last_updated": "2026-12-09T11:00:51.403Z",
+    "last_updated": "2026-12-09T13:00:51.335Z",
     "published": "2026-12-09T10:09Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://robertbirming.com/charm-tree/",
     "title": "Charm tree: grow your own",
     "author": "https://robertbirming.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T12:00:51.223Z",
-    "last_updated": "2026-12-09T12:00:51.223Z",
+    "last_updated": "2026-12-09T13:00:51.335Z",
     "published": "2026-12-09T10:53Z"
   },
   {
@@ -250,5 +250,32 @@
     "first_seen": "2026-12-09T12:00:51.223Z",
     "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-09T07:26Z"
+  },
+  {
+    "url": "https://cosmotecnicas.bearblog.dev/digital-fairness-act-pl-1421-e-a-regulamentacao-da-exploracao-da-atencao/",
+    "title": "Digital Fairness Act, PL 1421 e a regulamentação da exploração da atenção",
+    "author": "https://cosmotecnicas.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T13:00:51.335Z",
+    "last_updated": "2026-12-09T13:00:51.335Z",
+    "published": "2026-12-09T12:46Z"
+  },
+  {
+    "url": "https://contezero.blog/open-source-il-software-open-source-ci-rendera-liberi/",
+    "title": "Il software open source ci renderà liberi?",
+    "author": "https://contezero.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-09T13:00:51.335Z",
+    "last_updated": "2026-12-09T13:00:51.335Z",
+    "published": "2026-12-09T10:59Z"
+  },
+  {
+    "url": "https://sparklewater.bearblog.dev/i-found-you-nessie/",
+    "title": "I found you, Nessie",
+    "author": "https://sparklewater.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T13:00:51.335Z",
+    "last_updated": "2026-12-09T13:00:51.335Z",
+    "published": "2026-12-09T05:52Z"
   }
 ]
