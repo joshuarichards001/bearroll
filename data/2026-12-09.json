@@ -21,9 +21,9 @@
     "url": "https://jollyanchorblog.bearblog.dev/feeling-good-3/",
     "title": "feeling good?",
     "author": "https://jollyanchorblog.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T01:00:51.259Z",
-    "last_updated": "2026-12-09T01:00:51.259Z",
+    "last_updated": "2026-12-09T08:00:51.397Z",
     "published": "2026-12-09T00:00Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://cherrysroom.bearblog.dev/online-reviews-of-famous-british-novel-about-social-class-1887/",
     "title": "online reviews of famous british novel about social class (1887)",
     "author": "https://cherrysroom.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-09T05:00:51.282Z",
-    "last_updated": "2026-12-09T06:00:51.286Z",
+    "last_updated": "2026-12-09T08:00:51.397Z",
     "published": "2026-12-09T04:57Z"
   },
   {
@@ -111,9 +111,36 @@
     "url": "https://inleminati.com/writer-deck/",
     "title": "피지컬 워드프로세서에 대한 단상",
     "author": "https://inleminati.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-09T07:00:51.287Z",
-    "last_updated": "2026-12-09T07:00:51.287Z",
+    "last_updated": "2026-12-09T08:00:51.397Z",
     "published": "2026-12-09T06:21Z"
+  },
+  {
+    "url": "https://digitalismos.bearblog.dev/la-evolucion-de-internet-de-la-web-participativa-a-la-colonizacion-digital/",
+    "title": "La evolución de internet: de la web participativa a la colonización digital",
+    "author": "https://digitalismos.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T08:00:51.397Z",
+    "published": "2026-12-09T06:00Z"
+  },
+  {
+    "url": "https://robertbirming.com/bamboo-cubicle/",
+    "title": "The bamboo cubicle",
+    "author": "https://robertbirming.com",
+    "toasts": 2,
+    "first_seen": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T08:00:51.397Z",
+    "published": "2026-12-09T07:51Z"
+  },
+  {
+    "url": "https://combatdavey.net/december-8-2026/",
+    "title": "december 8 orp",
+    "author": "https://combatdavey.net",
+    "toasts": 2,
+    "first_seen": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T08:00:51.397Z",
+    "published": "2026-12-09T04:59Z"
   }
 ]
