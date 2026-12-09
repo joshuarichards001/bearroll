@@ -129,9 +129,9 @@
     "url": "https://robertbirming.com/bamboo-cubicle/",
     "title": "The bamboo cubicle",
     "author": "https://robertbirming.com",
-    "toasts": 23,
+    "toasts": 24,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T20:00:51.326Z",
+    "last_updated": "2026-12-09T21:00:51.270Z",
     "published": "2026-12-09T07:51Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://coreyblogs.com/how-to-unfck-a-day-in-10-easy-steps/",
     "title": "...how to unf*ck a day in 10 easy steps.",
     "author": "https://coreyblogs.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-09T16:00:51.417Z",
-    "last_updated": "2026-12-09T19:00:51.319Z",
+    "last_updated": "2026-12-09T21:00:51.270Z",
     "published": "2026-12-09T15:04Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://meltingcomet.com/unbeatable-1-year-later/",
     "title": "UNBEATABLE - 1 Year Later.",
     "author": "https://meltingcomet.com",
-    "toasts": 7,
+    "toasts": 20,
     "first_seen": "2026-12-09T17:00:51.389Z",
-    "last_updated": "2026-12-09T20:00:51.326Z",
+    "last_updated": "2026-12-09T21:00:51.270Z",
     "published": "2026-12-09T16:01Z"
   },
   {
@@ -583,5 +583,32 @@
     "first_seen": "2026-12-09T20:00:51.326Z",
     "last_updated": "2026-12-09T20:00:51.326Z",
     "published": "2026-12-09T19:15Z"
+  },
+  {
+    "url": "https://imperfect.bearblog.dev/keep-artists-up/",
+    "title": "keep artists up",
+    "author": "https://imperfect.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-09T21:00:51.270Z",
+    "last_updated": "2026-12-09T21:00:51.270Z",
+    "published": "2026-12-09T20:30Z"
+  },
+  {
+    "url": "https://donthave2sting.bearblog.dev/this-semester-is-killing-me/",
+    "title": "this semester is KILLING ME",
+    "author": "https://donthave2sting.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T21:00:51.270Z",
+    "last_updated": "2026-12-09T21:00:51.270Z",
+    "published": "2026-12-09T20:10Z"
+  },
+  {
+    "url": "https://fungalforest.gay/life-update-ramble-december-2026/",
+    "title": "Life update ramble December 2026",
+    "author": "https://fungalforest.gay",
+    "toasts": 2,
+    "first_seen": "2026-12-09T21:00:51.270Z",
+    "last_updated": "2026-12-09T21:00:51.270Z",
+    "published": "2026-12-09T19:42Z"
   }
 ]
