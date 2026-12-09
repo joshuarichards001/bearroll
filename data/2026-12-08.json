@@ -48,9 +48,9 @@
     "url": "https://toska.bearblog.dev/my-double-life/",
     "title": "My double life",
     "author": "https://toska.bearblog.dev",
-    "toasts": 23,
+    "toasts": 24,
     "first_seen": "2026-12-08T05:00:51.184Z",
-    "last_updated": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T16:00:51.417Z",
     "published": "2026-12-08T04:53Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/fucked-up-my-whole-deal-playing-funeral-for-the-sun/",
     "title": "Fucked up my whole deal playing Funeral for the Sun",
     "author": "https://blog.lauramichet.com",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-08T08:00:51.422Z",
-    "last_updated": "2026-12-09T07:00:51.287Z",
+    "last_updated": "2026-12-09T16:00:51.417Z",
     "published": "2026-12-08T07:33Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://itsme.bearblog.dev/reddit-schmeddit/",
     "title": "Reddit Schmeddit",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 28,
+    "toasts": 29,
     "first_seen": "2026-12-08T13:00:51.313Z",
-    "last_updated": "2026-12-09T14:00:51.340Z",
+    "last_updated": "2026-12-09T16:00:51.417Z",
     "published": "2026-12-08T11:43Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://graybeard.ing/software-drove-me-insane/",
     "title": "Software drove me insane",
     "author": "https://graybeard.ing",
-    "toasts": 23,
+    "toasts": 25,
     "first_seen": "2026-12-08T18:00:51.294Z",
-    "last_updated": "2026-12-09T15:00:51.348Z",
+    "last_updated": "2026-12-09T16:00:51.417Z",
     "published": "2026-12-08T17:43Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://hilanderrpgs.bearblog.dev/slush-post-2/",
     "title": "Slush Post 2 - Cookies, Skills, Perdition",
     "author": "https://hilanderrpgs.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-08T23:00:51.694Z",
-    "last_updated": "2026-12-08T23:00:51.694Z",
+    "last_updated": "2026-12-09T16:00:51.417Z",
     "published": "2026-12-08T22:52Z"
   },
   {
@@ -754,5 +754,14 @@
     "first_seen": "2026-12-09T12:00:51.223Z",
     "last_updated": "2026-12-09T12:00:51.223Z",
     "published": "2026-12-08T17:36Z"
+  },
+  {
+    "url": "https://nonentity.bearblog.dev/7th-deployment-naked-treelines/",
+    "title": "7th deployment. Naked treelines",
+    "author": "https://nonentity.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-09T16:00:51.417Z",
+    "last_updated": "2026-12-09T16:00:51.417Z",
+    "published": "2026-12-08T18:27Z"
   }
 ]
