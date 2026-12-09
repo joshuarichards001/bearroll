@@ -39,9 +39,9 @@
     "url": "https://www.jenn.site/why-are-there-no-white-dudes-at-my-rat-meetups/",
     "title": "Why Are There No White Dudes At My Rat Meetups?",
     "author": "https://www.jenn.site",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-09T03:00:51.365Z",
-    "last_updated": "2026-12-09T09:00:51.352Z",
+    "last_updated": "2026-12-09T23:00:51.224Z",
     "published": "2026-12-09T02:30Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://inleminati.com/writer-deck/",
     "title": "피지컬 워드프로세서에 대한 단상",
     "author": "https://inleminati.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-09T07:00:51.287Z",
-    "last_updated": "2026-12-09T12:00:51.223Z",
+    "last_updated": "2026-12-09T23:00:51.224Z",
     "published": "2026-12-09T06:21Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://dead-internet.bearblog.dev/is-work-from-home-really-better-for-me/",
     "title": "Is work-from-home really better for me?",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-09T11:00:51.403Z",
-    "last_updated": "2026-12-09T22:00:51.329Z",
+    "last_updated": "2026-12-09T23:00:51.224Z",
     "published": "2026-12-09T02:10Z"
   },
   {
@@ -399,18 +399,18 @@
     "url": "https://fatherlasher.bearblog.dev/what-more-could-you-possibly-want/",
     "title": "What More Could You Possibly Want?",
     "author": "https://fatherlasher.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-09T17:00:51.389Z",
-    "last_updated": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-09T23:00:51.224Z",
     "published": "2026-12-09T16:06Z"
   },
   {
     "url": "https://meltingcomet.com/unbeatable-1-year-later/",
     "title": "UNBEATABLE - 1 Year Later.",
     "author": "https://meltingcomet.com",
-    "toasts": 28,
+    "toasts": 39,
     "first_seen": "2026-12-09T17:00:51.389Z",
-    "last_updated": "2026-12-09T22:00:51.329Z",
+    "last_updated": "2026-12-09T23:00:51.224Z",
     "published": "2026-12-09T16:01Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://idraluna-archives.bearblog.dev/in-praise-of-janky-games/",
     "title": "In Praise of Janky Games",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 10,
+    "toasts": 14,
     "first_seen": "2026-12-09T22:00:51.329Z",
-    "last_updated": "2026-12-09T22:00:51.329Z",
+    "last_updated": "2026-12-09T23:00:51.224Z",
     "published": "2026-12-09T21:27Z"
   },
   {
@@ -646,5 +646,23 @@
     "first_seen": "2026-12-09T22:00:51.329Z",
     "last_updated": "2026-12-09T22:00:51.329Z",
     "published": "2026-12-09T20:30Z"
+  },
+  {
+    "url": "https://bamawing.bearblog.dev/adhd-is-a-bear/",
+    "title": "ADHD is a bear",
+    "author": "https://bamawing.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T23:00:51.224Z",
+    "last_updated": "2026-12-09T23:00:51.224Z",
+    "published": "2026-12-09T22:09Z"
+  },
+  {
+    "url": "https://sultansmusings.bearblog.dev/ocean-dd-session-31/",
+    "title": "Ocean D&D Session 31",
+    "author": "https://sultansmusings.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T23:00:51.224Z",
+    "last_updated": "2026-12-09T23:00:51.224Z",
+    "published": "2026-12-09T22:06Z"
   }
 ]
