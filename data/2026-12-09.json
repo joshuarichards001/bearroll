@@ -39,9 +39,9 @@
     "url": "https://www.jenn.site/why-are-there-no-white-dudes-at-my-rat-meetups/",
     "title": "Why Are There No White Dudes At My Rat Meetups?",
     "author": "https://www.jenn.site",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-09T03:00:51.365Z",
-    "last_updated": "2026-12-09T03:00:51.365Z",
+    "last_updated": "2026-12-09T09:00:51.352Z",
     "published": "2026-12-09T02:30Z"
   },
   {
@@ -57,9 +57,9 @@
     "url": "https://rnotte.art/cant-keep-a-good-artist-down/",
     "title": "can't keep a good artist down",
     "author": "https://rnotte.art",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-09T04:00:51.232Z",
-    "last_updated": "2026-12-09T05:00:51.282Z",
+    "last_updated": "2026-12-09T09:00:51.352Z",
     "published": "2026-12-09T03:46Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://cherrysroom.bearblog.dev/online-reviews-of-famous-british-novel-about-social-class-1887/",
     "title": "online reviews of famous british novel about social class (1887)",
     "author": "https://cherrysroom.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-09T05:00:51.282Z",
-    "last_updated": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T09:00:51.352Z",
     "published": "2026-12-09T04:57Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://robertbirming.com/bamboo-cubicle/",
     "title": "The bamboo cubicle",
     "author": "https://robertbirming.com",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T08:00:51.397Z",
+    "last_updated": "2026-12-09T09:00:51.352Z",
     "published": "2026-12-09T07:51Z"
   },
   {
@@ -142,5 +142,23 @@
     "first_seen": "2026-12-09T08:00:51.397Z",
     "last_updated": "2026-12-09T08:00:51.397Z",
     "published": "2026-12-09T04:59Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/advent-best-photo-of-this-year/",
+    "title": "advent day 9 ⚹ photos of 2026",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T09:00:51.352Z",
+    "last_updated": "2026-12-09T09:00:51.352Z",
+    "published": "2026-12-09T05:30Z"
+  },
+  {
+    "url": "https://sugarforbrains.bearblog.dev/having-an-immigrant-mom/",
+    "title": "my immigrant mom",
+    "author": "https://sugarforbrains.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-09T09:00:51.352Z",
+    "last_updated": "2026-12-09T09:00:51.352Z",
+    "published": "2026-12-09T02:43Z"
   }
 ]
