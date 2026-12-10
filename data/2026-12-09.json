@@ -57,9 +57,9 @@
     "url": "https://rnotte.art/cant-keep-a-good-artist-down/",
     "title": "can't keep a good artist down",
     "author": "https://rnotte.art",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-09T04:00:51.232Z",
-    "last_updated": "2026-12-09T13:00:51.335Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
     "published": "2026-12-09T03:46Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://robertbirming.com/bamboo-cubicle/",
     "title": "The bamboo cubicle",
     "author": "https://robertbirming.com",
-    "toasts": 25,
+    "toasts": 26,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T22:00:51.329Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
     "published": "2026-12-09T07:51Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://robertbirming.com/charm-tree/",
     "title": "Charm tree: grow your own",
     "author": "https://robertbirming.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-09T12:00:51.223Z",
-    "last_updated": "2026-12-09T16:00:51.417Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
     "published": "2026-12-09T10:53Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://afterstan.bearblog.dev/my-favourite-shirt/",
     "title": "My favourite shirt",
     "author": "https://afterstan.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T17:00:51.389Z",
-    "last_updated": "2026-12-09T17:00:51.389Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
     "published": "2026-12-09T16:27Z"
   },
   {
@@ -660,9 +660,45 @@
     "url": "https://sultansmusings.bearblog.dev/ocean-dd-session-31/",
     "title": "Ocean D&D Session 31",
     "author": "https://sultansmusings.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-09T23:00:51.224Z",
-    "last_updated": "2026-12-09T23:00:51.224Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
     "published": "2026-12-09T22:06Z"
+  },
+  {
+    "url": "https://jaredsinclair.bearblog.dev/ethos-game-texts-as-texts-part-ii/",
+    "title": "Ethos: Game Texts as Texts, Part II",
+    "author": "https://jaredsinclair.bearblog.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-10T00:00:51.268Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
+    "published": "2026-12-09T23:28Z"
+  },
+  {
+    "url": "https://rickw.bearblog.dev/favorites-of-2025/",
+    "title": "Favorites of 2025",
+    "author": "https://rickw.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-10T00:00:51.268Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
+    "published": "2026-12-09T23:04Z"
+  },
+  {
+    "url": "https://deltinu-text.bearblog.dev/h-p-delticraft-the-call-of-acedia/",
+    "title": "h. p. delticraft - the call of acedia",
+    "author": "https://deltinu-text.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T00:00:51.268Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
+    "published": "2026-12-09T23:07Z"
+  },
+  {
+    "url": "https://pourthecoffee.bearblog.dev/the-great-mandela-ing-of-tarot/",
+    "title": "The Great Mandela-ing of Tarot",
+    "author": "https://pourthecoffee.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T00:00:51.268Z",
+    "last_updated": "2026-12-10T00:00:51.268Z",
+    "published": "2026-12-09T21:00Z"
   }
 ]
