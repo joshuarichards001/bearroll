@@ -129,9 +129,9 @@
     "url": "https://ambers.blog/i-turned-my-icelandic-friend-into-a-comic-book-character/",
     "title": "I turned my Icelandic friend into a comic book character!!",
     "author": "https://ambers.blog",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-10T06:00:51.273Z",
-    "last_updated": "2026-12-10T10:00:51.316Z",
+    "last_updated": "2026-12-10T14:00:51.257Z",
     "published": "2026-12-10T05:45Z"
   },
   {
@@ -246,9 +246,9 @@
     "url": "https://semdominio.bearblog.dev/uma-coisa-que-me-irrita/",
     "title": "Uma coisa que me irrita",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-10T13:00:51.270Z",
-    "last_updated": "2026-12-10T13:00:51.270Z",
+    "last_updated": "2026-12-10T14:00:51.257Z",
     "published": "2026-12-10T12:12Z"
   },
   {
@@ -277,5 +277,50 @@
     "first_seen": "2026-12-10T13:00:51.270Z",
     "last_updated": "2026-12-10T13:00:51.270Z",
     "published": "2026-12-10T11:47Z"
+  },
+  {
+    "url": "https://unprocreate.bearblog.dev/slopocalypse-1/",
+    "title": "Queen's Domain and wikis are the latest victim of the Slopocalypse",
+    "author": "https://unprocreate.bearblog.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-10T14:00:51.257Z",
+    "last_updated": "2026-12-10T14:00:51.257Z",
+    "published": "2026-12-10T12:50Z"
+  },
+  {
+    "url": "https://www.amolkher.com/prompts-forget/",
+    "title": "Prompts forget",
+    "author": "https://www.amolkher.com",
+    "toasts": 5,
+    "first_seen": "2026-12-10T14:00:51.257Z",
+    "last_updated": "2026-12-10T14:00:51.257Z",
+    "published": "2026-12-10T13:30Z"
+  },
+  {
+    "url": "https://chronosaur.us/a-new-look/",
+    "title": "a new look.",
+    "author": "https://chronosaur.us",
+    "toasts": 3,
+    "first_seen": "2026-12-10T14:00:51.257Z",
+    "last_updated": "2026-12-10T14:00:51.257Z",
+    "published": "2026-12-10T13:25Z"
+  },
+  {
+    "url": "https://idcrisisangel.ca/misery/",
+    "title": "misery",
+    "author": "https://idcrisisangel.ca",
+    "toasts": 2,
+    "first_seen": "2026-12-10T14:00:51.257Z",
+    "last_updated": "2026-12-10T14:00:51.257Z",
+    "published": "2026-12-10T13:48Z"
+  },
+  {
+    "url": "https://jensgentledays.bearblog.dev/why-i-write-when-words-come-easier-than-conversations/",
+    "title": "Why I Write: When Words Come Easier Than Conversations",
+    "author": "https://jensgentledays.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T14:00:51.257Z",
+    "last_updated": "2026-12-10T14:00:51.257Z",
+    "published": "2026-12-10T13:00Z"
   }
 ]
