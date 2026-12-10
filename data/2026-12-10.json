@@ -39,9 +39,9 @@
     "url": "https://blog.arimamary.net/throwing-myself-at-a-coding-project-to-cope-with-pillowforts-absence-arimamary-v27-layout/",
     "title": "Throwing Myself at a Coding Project to Cope with Pillowfort's Absence (ArimaMary V2.7 Layout)",
     "author": "https://blog.arimamary.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-10T03:00:51.368Z",
-    "last_updated": "2026-12-10T03:00:51.368Z",
+    "last_updated": "2026-12-10T06:00:51.273Z",
     "published": "2026-12-10T00:10Z"
   },
   {
@@ -124,5 +124,23 @@
     "first_seen": "2026-12-10T05:00:51.303Z",
     "last_updated": "2026-12-10T05:00:51.303Z",
     "published": "2026-12-10T04:10Z"
+  },
+  {
+    "url": "https://ambers.blog/i-turned-my-icelandic-friend-into-a-comic-book-character/",
+    "title": "I turned my Icelandic friend into a comic book character!!",
+    "author": "https://ambers.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-10T06:00:51.273Z",
+    "last_updated": "2026-12-10T06:00:51.273Z",
+    "published": "2026-12-10T05:45Z"
+  },
+  {
+    "url": "https://auggie.bearblog.dev/post-title-2/",
+    "title": "Post title",
+    "author": "https://auggie.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T06:00:51.273Z",
+    "last_updated": "2026-12-10T06:00:51.273Z",
+    "published": "2026-12-10T05:30Z"
   }
 ]
