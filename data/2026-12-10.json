@@ -48,9 +48,9 @@
     "url": "https://unturnedhovel.bearblog.dev/beasts-of-yore-for-troikaaff/",
     "title": "Beasts of Yore for Troika!/AFF",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T03:00:51.368Z",
-    "last_updated": "2026-12-10T03:00:51.368Z",
+    "last_updated": "2026-12-10T13:00:51.270Z",
     "published": "2026-12-10T01:48Z"
   },
   {
@@ -237,9 +237,45 @@
     "url": "https://childofartemis.bearblog.dev/does-a-website-really-need-a-complicated-design/",
     "title": "Does a website really need a complicated design?",
     "author": "https://childofartemis.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T12:00:51.253Z",
-    "last_updated": "2026-12-10T12:00:51.253Z",
+    "last_updated": "2026-12-10T13:00:51.270Z",
     "published": "2026-12-10T11:00Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/uma-coisa-que-me-irrita/",
+    "title": "Uma coisa que me irrita",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-10T13:00:51.270Z",
+    "last_updated": "2026-12-10T13:00:51.270Z",
+    "published": "2026-12-10T12:12Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/a-solution-to-the-problem/",
+    "title": "A solutIon to the problem?",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-10T13:00:51.270Z",
+    "last_updated": "2026-12-10T13:00:51.270Z",
+    "published": "2026-12-10T12:04Z"
+  },
+  {
+    "url": "https://blog.24601.net/whitelisting-censorship-autonomy/",
+    "title": "Whitelisting, Censorship, Autonomy",
+    "author": "https://blog.24601.net",
+    "toasts": 2,
+    "first_seen": "2026-12-10T13:00:51.270Z",
+    "last_updated": "2026-12-10T13:00:51.270Z",
+    "published": "2026-12-10T12:01Z"
+  },
+  {
+    "url": "https://ya.bearblog.dev/up-among-the-stars/",
+    "title": "Up Among the Stars",
+    "author": "https://ya.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T13:00:51.270Z",
+    "last_updated": "2026-12-10T13:00:51.270Z",
+    "published": "2026-12-10T11:47Z"
   }
 ]
