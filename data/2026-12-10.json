@@ -3,9 +3,9 @@
     "url": "https://sesame.bearblog.dev/i-am-tooooo-big/",
     "title": "i am tooooo big",
     "author": "https://sesame.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T01:00:51.299Z",
-    "last_updated": "2026-12-10T01:00:51.299Z",
+    "last_updated": "2026-12-10T04:00:51.472Z",
     "published": "2026-12-10T00:34Z"
   },
   {
@@ -61,5 +61,50 @@
     "first_seen": "2026-12-10T03:00:51.368Z",
     "last_updated": "2026-12-10T03:00:51.368Z",
     "published": "2026-12-10T01:12Z"
+  },
+  {
+    "url": "https://writeitdown.bearblog.dev/ethical-consumption-and-exploring-veganism/",
+    "title": "Ethical consumption (and exploring veganism)",
+    "author": "https://writeitdown.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-10T04:00:51.472Z",
+    "last_updated": "2026-12-10T04:00:51.472Z",
+    "published": "2026-12-10T03:18Z"
+  },
+  {
+    "url": "https://notes.seantaylor.work/creative-assembly-loops-episode-02/",
+    "title": "Fast Is Not the Point",
+    "author": "https://notes.seantaylor.work",
+    "toasts": 2,
+    "first_seen": "2026-12-10T04:00:51.472Z",
+    "last_updated": "2026-12-10T04:00:51.472Z",
+    "published": "2026-12-10T04:00Z"
+  },
+  {
+    "url": "https://jollyanchorblog.bearblog.dev/a-little-amateur-trolling/",
+    "title": "a little amateur trolling",
+    "author": "https://jollyanchorblog.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T04:00:51.472Z",
+    "last_updated": "2026-12-10T04:00:51.472Z",
+    "published": "2026-12-10T03:50Z"
+  },
+  {
+    "url": "https://tv.bearblog.dev/1824/",
+    "title": "A New Theme, Where I've Been, & the Future of This Blog",
+    "author": "https://tv.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T04:00:51.472Z",
+    "last_updated": "2026-12-10T04:00:51.472Z",
+    "published": "2026-12-10T02:36Z"
+  },
+  {
+    "url": "https://xol.ar/migrando-mis-apps-a-software-libre/",
+    "title": "Migrando mis apps a Software Libre",
+    "author": "https://xol.ar",
+    "toasts": 2,
+    "first_seen": "2026-12-10T04:00:51.472Z",
+    "last_updated": "2026-12-10T04:00:51.472Z",
+    "published": "2026-12-10T02:19Z"
   }
 ]
