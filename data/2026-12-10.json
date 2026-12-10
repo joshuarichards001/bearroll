@@ -111,9 +111,9 @@
     "url": "https://saeng.bearblog.dev/the-d-dorm/",
     "title": "\"The D Dorm\" (Thai sitcom) [review]",
     "author": "https://saeng.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T05:00:51.303Z",
-    "last_updated": "2026-12-10T05:00:51.303Z",
+    "last_updated": "2026-12-10T07:00:51.305Z",
     "published": "2026-12-10T04:30Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://ambers.blog/i-turned-my-icelandic-friend-into-a-comic-book-character/",
     "title": "I turned my Icelandic friend into a comic book character!!",
     "author": "https://ambers.blog",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T06:00:51.273Z",
-    "last_updated": "2026-12-10T06:00:51.273Z",
+    "last_updated": "2026-12-10T07:00:51.305Z",
     "published": "2026-12-10T05:45Z"
   },
   {
@@ -142,5 +142,23 @@
     "first_seen": "2026-12-10T06:00:51.273Z",
     "last_updated": "2026-12-10T06:00:51.273Z",
     "published": "2026-12-10T05:30Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/adventday10/",
+    "title": "advent day 10 ⚹ 12 best things of this year",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T07:00:51.305Z",
+    "last_updated": "2026-12-10T07:00:51.305Z",
+    "published": "2026-12-10T05:30Z"
+  },
+  {
+    "url": "https://combatdavey.net/december-9-2026/",
+    "title": "december 9 dot",
+    "author": "https://combatdavey.net",
+    "toasts": 2,
+    "first_seen": "2026-12-10T07:00:51.305Z",
+    "last_updated": "2026-12-10T07:00:51.305Z",
+    "published": "2026-12-10T04:59Z"
   }
 ]
