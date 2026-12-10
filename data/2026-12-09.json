@@ -120,9 +120,9 @@
     "url": "https://digitalismos.bearblog.dev/la-evolucion-de-internet-de-la-web-participativa-a-la-colonizacion-digital/",
     "title": "La evolución de internet: de la web participativa a la colonización digital",
     "author": "https://digitalismos.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-09T08:00:51.397Z",
-    "last_updated": "2026-12-09T15:00:51.348Z",
+    "last_updated": "2026-12-10T16:00:51.318Z",
     "published": "2026-12-09T06:00Z"
   },
   {
@@ -388,29 +388,29 @@
   },
   {
     "url": "https://coreyblogs.com/how-to-unfck-a-day-in-10-easy-steps/",
-    "title": "...how to unf*ck a day in 10 easy steps.",
+    "title": "...how to unf*ck a day in 10 easy steps. [Updated]",
     "author": "https://coreyblogs.com",
-    "toasts": 24,
+    "toasts": 25,
     "first_seen": "2026-12-09T16:00:51.417Z",
-    "last_updated": "2026-12-10T15:00:51.204Z",
+    "last_updated": "2026-12-10T16:00:51.318Z",
     "published": "2026-12-09T15:04Z"
   },
   {
     "url": "https://fatherlasher.bearblog.dev/what-more-could-you-possibly-want/",
     "title": "What More Could You Possibly Want?",
     "author": "https://fatherlasher.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-09T17:00:51.389Z",
-    "last_updated": "2026-12-10T15:00:51.204Z",
+    "last_updated": "2026-12-10T16:00:51.318Z",
     "published": "2026-12-09T16:06Z"
   },
   {
     "url": "https://meltingcomet.com/unbeatable-1-year-later/",
     "title": "UNBEATABLE - 1 Year Later.",
     "author": "https://meltingcomet.com",
-    "toasts": 60,
+    "toasts": 61,
     "first_seen": "2026-12-09T17:00:51.389Z",
-    "last_updated": "2026-12-10T15:00:51.204Z",
+    "last_updated": "2026-12-10T16:00:51.318Z",
     "published": "2026-12-09T16:01Z"
   },
   {
@@ -570,9 +570,9 @@
     "url": "https://www.jenn.site/further-notes-on-slutcon/",
     "title": "Further Notes on Slutcon",
     "author": "https://www.jenn.site",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-09T20:00:51.326Z",
-    "last_updated": "2026-12-10T12:00:51.253Z",
+    "last_updated": "2026-12-10T16:00:51.318Z",
     "published": "2026-12-09T19:48Z"
   },
   {
@@ -718,5 +718,14 @@
     "first_seen": "2026-12-10T01:00:51.299Z",
     "last_updated": "2026-12-10T04:00:51.472Z",
     "published": "2026-12-09T23:12Z"
+  },
+  {
+    "url": "https://blog.fiddery.com/making-my-friends-mahjong-pilled/",
+    "title": "making my friends mahjong pilled",
+    "author": "https://blog.fiddery.com",
+    "toasts": 3,
+    "first_seen": "2026-12-10T16:00:51.318Z",
+    "last_updated": "2026-12-10T16:00:51.318Z",
+    "published": "2026-12-09T19:12Z"
   }
 ]
