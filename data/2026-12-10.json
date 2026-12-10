@@ -66,9 +66,9 @@
     "url": "https://writeitdown.bearblog.dev/ethical-consumption-and-exploring-veganism/",
     "title": "Ethical consumption (and exploring veganism)",
     "author": "https://writeitdown.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-10T04:00:51.472Z",
-    "last_updated": "2026-12-10T04:00:51.472Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
     "published": "2026-12-10T03:18Z"
   },
   {
@@ -84,18 +84,18 @@
     "url": "https://jollyanchorblog.bearblog.dev/a-little-amateur-trolling/",
     "title": "a little amateur trolling",
     "author": "https://jollyanchorblog.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-10T04:00:51.472Z",
-    "last_updated": "2026-12-10T09:00:51.245Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
     "published": "2026-12-10T03:50Z"
   },
   {
     "url": "https://tv.bearblog.dev/1824/",
     "title": "A New Theme, Where I've Been, & the Future of This Blog",
     "author": "https://tv.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T04:00:51.472Z",
-    "last_updated": "2026-12-10T04:00:51.472Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
     "published": "2026-12-10T02:36Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://mrmr.bearblog.dev/adventday10/",
     "title": "advent day 10 ⚹ 12 best things of this year",
     "author": "https://mrmr.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T07:00:51.305Z",
-    "last_updated": "2026-12-10T07:00:51.305Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
     "published": "2026-12-10T05:30Z"
   },
   {
@@ -174,18 +174,18 @@
     "url": "https://patchnotes.town/fountainpens/",
     "title": "Fountain Pens Are Sick As Hell!",
     "author": "https://patchnotes.town",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T09:00:51.245Z",
-    "last_updated": "2026-12-10T09:00:51.245Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
     "published": "2026-12-10T06:00Z"
   },
   {
     "url": "https://agltd.bearblog.dev/a-glass-of-water/",
     "title": "A glass of water",
     "author": "https://agltd.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T09:00:51.245Z",
-    "last_updated": "2026-12-10T09:00:51.245Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
     "published": "2026-12-10T05:17Z"
   },
   {
@@ -210,9 +210,36 @@
     "url": "https://thisismylast.bearblog.dev/heres-how-i-too-unfck-a-day-in-10-easy-steps/",
     "title": "Here's How I, Too, Unf*ck a Day in 10 Easy Steps",
     "author": "https://thisismylast.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T10:00:51.316Z",
-    "last_updated": "2026-12-10T10:00:51.316Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
     "published": "2026-12-10T05:48Z"
+  },
+  {
+    "url": "https://bythyag.bearblog.dev/removing-the-balancers-part-2-fixed-routing-smart-groups-and-why-the-optimiser-decides/",
+    "title": "removing the balancers part 2 - fixed routing, smart groups and why the optimiser decides",
+    "author": "https://bythyag.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-10T12:00:51.253Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
+    "published": "2026-12-10T11:04Z"
+  },
+  {
+    "url": "https://theashesofphoenix.com/he-didnt-listen-nie-posucha/",
+    "title": "He didn't listen [Nie posłuchał]",
+    "author": "https://theashesofphoenix.com",
+    "toasts": 2,
+    "first_seen": "2026-12-10T12:00:51.253Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
+    "published": "2026-12-10T11:04Z"
+  },
+  {
+    "url": "https://childofartemis.bearblog.dev/does-a-website-really-need-a-complicated-design/",
+    "title": "Does a website really need a complicated design?",
+    "author": "https://childofartemis.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T12:00:51.253Z",
+    "last_updated": "2026-12-10T12:00:51.253Z",
+    "published": "2026-12-10T11:00Z"
   }
 ]
