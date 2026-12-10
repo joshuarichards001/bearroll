@@ -237,9 +237,9 @@
     "url": "https://childofartemis.bearblog.dev/does-a-website-really-need-a-complicated-design/",
     "title": "Does a website really need a complicated design?",
     "author": "https://childofartemis.bearblog.dev",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-10T12:00:51.253Z",
-    "last_updated": "2026-12-10T20:00:51.484Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T11:00Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://itsme.bearblog.dev/a-solution-to-the-problem/",
     "title": "A solutIon to the problem?",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-10T13:00:51.270Z",
-    "last_updated": "2026-12-10T20:00:51.484Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T12:04Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://coreyblogs.com/a-birthday-present-42-years-in-the-making/",
     "title": "...a birthday present 42 years in the making.",
     "author": "https://coreyblogs.com",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-10T15:00:51.204Z",
-    "last_updated": "2026-12-10T20:00:51.484Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T14:51Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://tsitsiflora.bearblog.dev/the-false-promises-of-social-media/",
     "title": "The false promises of social media",
     "author": "https://tsitsiflora.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-10T16:00:51.318Z",
-    "last_updated": "2026-12-10T20:00:51.484Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T15:36Z"
   },
   {
@@ -489,18 +489,18 @@
     "url": "https://parv.bearblog.dev/eu-ai-act-lean/",
     "title": "The EU AI Act Doesn't Compile",
     "author": "https://parv.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-10T18:00:51.292Z",
-    "last_updated": "2026-12-10T18:00:51.292Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T17:09Z"
   },
   {
     "url": "https://yoink.bearblog.dev/the-plight-of-an-artist/",
     "title": "The Plight of an Artist",
     "author": "https://yoink.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-10T18:00:51.292Z",
-    "last_updated": "2026-12-10T19:00:51.206Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T17:44Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://jetgirl.art/bring-back-netbooks-please/",
     "title": "Bring back netbooks please.",
     "author": "https://jetgirl.art",
-    "toasts": 11,
+    "toasts": 22,
     "first_seen": "2026-12-10T19:00:51.206Z",
-    "last_updated": "2026-12-10T20:00:51.484Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T18:05Z"
   },
   {
@@ -606,9 +606,9 @@
     "url": "https://whenyougetasecond.bearblog.dev/vol-12/",
     "title": "Vol. 12",
     "author": "https://whenyougetasecond.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-10T20:00:51.484Z",
-    "last_updated": "2026-12-10T20:00:51.484Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T19:48Z"
   },
   {
@@ -642,9 +642,45 @@
     "url": "https://whatwasithinking.bearblog.dev/1-year-of-bear-blog/",
     "title": "1 Year of Bear Blog",
     "author": "https://whatwasithinking.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T20:00:51.484Z",
-    "last_updated": "2026-12-10T20:00:51.484Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
     "published": "2026-12-10T17:41Z"
+  },
+  {
+    "url": "https://saigonsam.com/for-hes-a-jolly-good-fellow/",
+    "title": "For He's a Jolly Good Fellow",
+    "author": "https://saigonsam.com",
+    "toasts": 3,
+    "first_seen": "2026-12-10T21:00:51.272Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
+    "published": "2026-12-10T13:56Z"
+  },
+  {
+    "url": "https://wundeblume.bearblog.dev/durcheinander-in-den-taschen-des-todes/",
+    "title": "durcheinander in den Taschen des Todes",
+    "author": "https://wundeblume.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T21:00:51.272Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
+    "published": "2026-12-10T20:44Z"
+  },
+  {
+    "url": "https://blog.fiddery.com/im-in-a-comic-sans-era-of-my-life/",
+    "title": "i'm in a comic sans era of my life",
+    "author": "https://blog.fiddery.com",
+    "toasts": 2,
+    "first_seen": "2026-12-10T21:00:51.272Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
+    "published": "2026-12-10T20:18Z"
+  },
+  {
+    "url": "https://feresunajacaranda.bearblog.dev/dumpsillo-random/",
+    "title": "Dumpsillo random",
+    "author": "https://feresunajacaranda.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T21:00:51.272Z",
+    "last_updated": "2026-12-10T21:00:51.272Z",
+    "published": "2026-12-10T17:46Z"
   }
 ]
