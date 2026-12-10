@@ -84,9 +84,9 @@
     "url": "https://jollyanchorblog.bearblog.dev/a-little-amateur-trolling/",
     "title": "a little amateur trolling",
     "author": "https://jollyanchorblog.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T04:00:51.472Z",
-    "last_updated": "2026-12-10T04:00:51.472Z",
+    "last_updated": "2026-12-10T09:00:51.245Z",
     "published": "2026-12-10T03:50Z"
   },
   {
@@ -160,5 +160,32 @@
     "first_seen": "2026-12-10T07:00:51.305Z",
     "last_updated": "2026-12-10T07:00:51.305Z",
     "published": "2026-12-10T04:59Z"
+  },
+  {
+    "url": "https://lonelygirlphenomenology.bearblog.dev/the-sophisticated-self/",
+    "title": "The Sophist(icated) Self",
+    "author": "https://lonelygirlphenomenology.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T09:00:51.245Z",
+    "last_updated": "2026-12-10T09:00:51.245Z",
+    "published": "2026-12-10T08:09Z"
+  },
+  {
+    "url": "https://patchnotes.town/fountainpens/",
+    "title": "Fountain Pens Are Sick As Hell!",
+    "author": "https://patchnotes.town",
+    "toasts": 2,
+    "first_seen": "2026-12-10T09:00:51.245Z",
+    "last_updated": "2026-12-10T09:00:51.245Z",
+    "published": "2026-12-10T06:00Z"
+  },
+  {
+    "url": "https://agltd.bearblog.dev/a-glass-of-water/",
+    "title": "A glass of water",
+    "author": "https://agltd.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-10T09:00:51.245Z",
+    "last_updated": "2026-12-10T09:00:51.245Z",
+    "published": "2026-12-10T05:17Z"
   }
 ]
