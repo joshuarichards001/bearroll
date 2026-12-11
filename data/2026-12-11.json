@@ -174,18 +174,18 @@
     "url": "https://blog.lauramichet.com/spent-all-day-at-the-tgas/",
     "title": "Spent all day at the TGAs",
     "author": "https://blog.lauramichet.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T11:00:51.267Z",
-    "last_updated": "2026-12-11T11:00:51.267Z",
+    "last_updated": "2026-12-11T13:00:51.284Z",
     "published": "2026-12-11T07:02Z"
   },
   {
     "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
     "title": "A Really Kind Thing More People Should Do",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 9,
+    "toasts": 12,
     "first_seen": "2026-12-11T12:00:51.231Z",
-    "last_updated": "2026-12-11T12:00:51.231Z",
+    "last_updated": "2026-12-11T13:00:51.284Z",
     "published": "2026-12-11T11:28Z"
   },
   {
@@ -196,5 +196,23 @@
     "first_seen": "2026-12-11T12:00:51.231Z",
     "last_updated": "2026-12-11T12:00:51.231Z",
     "published": "2026-12-11T11:19Z"
+  },
+  {
+    "url": "https://sync.bearblog.dev/two-years/",
+    "title": "Two years",
+    "author": "https://sync.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T13:00:51.284Z",
+    "last_updated": "2026-12-11T13:00:51.284Z",
+    "published": "2026-12-11T12:25Z"
+  },
+  {
+    "url": "https://qmf.bearblog.dev/tva-prickiga-utomjordingar-jag-har-slutat-stalla-fragor/",
+    "title": "Två prickiga utomjordingar. Jag har slutat ställa frågor.",
+    "author": "https://qmf.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T13:00:51.284Z",
+    "last_updated": "2026-12-11T13:00:51.284Z",
+    "published": "2026-12-11T12:07Z"
   }
 ]
