@@ -21,9 +21,9 @@
     "url": "https://marcg.net/we-are-all-playing-the-lotto/",
     "title": "We are all playing the lotto",
     "author": "https://marcg.net",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-11T03:00:51.258Z",
-    "last_updated": "2026-12-11T08:00:51.205Z",
+    "last_updated": "2026-12-11T09:00:51.440Z",
     "published": "2026-12-11T02:49Z"
   },
   {
@@ -39,9 +39,9 @@
     "url": "https://jdtorian.com/why-daily/",
     "title": "Why Daily?",
     "author": "https://jdtorian.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-11T04:00:51.403Z",
-    "last_updated": "2026-12-11T08:00:51.205Z",
+    "last_updated": "2026-12-11T09:00:51.440Z",
     "published": "2026-12-11T03:39Z"
   },
   {
@@ -57,9 +57,9 @@
     "url": "https://meowsoleum.bearblog.dev/an-accurate-but-incomplete-description-of-insect-orders/",
     "title": "an accurate but incomplete description of insect orders",
     "author": "https://meowsoleum.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-11T06:00:51.265Z",
-    "last_updated": "2026-12-11T06:00:51.265Z",
+    "last_updated": "2026-12-11T09:00:51.440Z",
     "published": "2026-12-11T05:13Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://virtualyellow.bearblog.dev/selfish/",
     "title": "I get to be selfish with my stories now",
     "author": "https://virtualyellow.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-11T07:00:51.315Z",
-    "last_updated": "2026-12-11T08:00:51.205Z",
+    "last_updated": "2026-12-11T09:00:51.440Z",
     "published": "2026-12-11T06:01Z"
   },
   {
@@ -93,9 +93,9 @@
     "url": "https://blog.dessy.me/the-gift-of-giving/",
     "title": "The Gift of Giving",
     "author": "https://blog.dessy.me",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-11T08:00:51.205Z",
-    "last_updated": "2026-12-11T08:00:51.205Z",
+    "last_updated": "2026-12-11T09:00:51.440Z",
     "published": "2026-12-11T07:07Z"
   },
   {
@@ -115,5 +115,32 @@
     "first_seen": "2026-12-11T08:00:51.205Z",
     "last_updated": "2026-12-11T08:00:51.205Z",
     "published": "2026-12-11T05:30Z"
+  },
+  {
+    "url": "https://suhas.org/infinite-sink/",
+    "title": "Every phenomenon in our observable universe is an infinite sink",
+    "author": "https://suhas.org",
+    "toasts": 4,
+    "first_seen": "2026-12-11T09:00:51.440Z",
+    "last_updated": "2026-12-11T09:00:51.440Z",
+    "published": "2026-12-11T05:20Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261211/",
+    "title": "廉价的「对不起」",
+    "author": "https://blog.solazy.me",
+    "toasts": 2,
+    "first_seen": "2026-12-11T09:00:51.440Z",
+    "last_updated": "2026-12-11T09:00:51.440Z",
+    "published": "2026-12-11T08:00Z"
+  },
+  {
+    "url": "https://hjhmi89.bearblog.dev/flavors-of-memory/",
+    "title": "有些味道，留在記憶裡",
+    "author": "https://hjhmi89.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T09:00:51.440Z",
+    "last_updated": "2026-12-11T09:00:51.440Z",
+    "published": "2026-12-11T03:44Z"
   }
 ]
