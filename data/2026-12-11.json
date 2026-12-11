@@ -66,9 +66,9 @@
     "url": "https://www.jenn.site/10-takes-on-inkhaven/",
     "title": "10 Takes on Inkhaven",
     "author": "https://www.jenn.site",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-11T07:00:51.315Z",
-    "last_updated": "2026-12-11T08:00:51.205Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
     "published": "2026-12-11T05:57Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://blog.solazy.me/20261211/",
     "title": "廉价的「对不起」",
     "author": "https://blog.solazy.me",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-11T09:00:51.440Z",
-    "last_updated": "2026-12-11T15:00:51.240Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
     "published": "2026-12-11T08:00Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
     "title": "A Really Kind Thing More People Should Do",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 17,
+    "toasts": 20,
     "first_seen": "2026-12-11T12:00:51.231Z",
-    "last_updated": "2026-12-11T15:00:51.240Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
     "published": "2026-12-11T11:28Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://robertbirming.com/playfulness-contagious/",
     "title": "Playfulness is contagious",
     "author": "https://robertbirming.com",
-    "toasts": 2,
+    "toasts": 10,
     "first_seen": "2026-12-11T15:00:51.240Z",
-    "last_updated": "2026-12-11T15:00:51.240Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
     "published": "2026-12-11T14:51Z"
   },
   {
@@ -291,9 +291,9 @@
     "url": "https://pensamais.bearblog.dev/o-homem-entre-as-arvores/",
     "title": "O Homem Entre as Árvores",
     "author": "https://pensamais.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T15:00:51.240Z",
-    "last_updated": "2026-12-11T15:00:51.240Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
     "published": "2026-12-11T14:12Z"
   },
   {
@@ -304,5 +304,50 @@
     "first_seen": "2026-12-11T15:00:51.240Z",
     "last_updated": "2026-12-11T15:00:51.240Z",
     "published": "2026-12-11T14:03Z"
+  },
+  {
+    "url": "https://mattlangford.com/initial-thoughts-on-my-iphone-duo/",
+    "title": "Initial Thoughts on My iPhone Duo",
+    "author": "https://mattlangford.com",
+    "toasts": 4,
+    "first_seen": "2026-12-11T16:00:51.995Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
+    "published": "2026-12-11T03:07Z"
+  },
+  {
+    "url": "https://basic.bearblog.dev/cliamp-is-my-new-find-for-music/",
+    "title": "CLIAMP is my new find for music",
+    "author": "https://basic.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T16:00:51.995Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
+    "published": "2026-12-11T15:03Z"
+  },
+  {
+    "url": "https://pensamais.bearblog.dev/meu-primeiro-conto-no-bear/",
+    "title": "Meu primeiro conto no Bear!",
+    "author": "https://pensamais.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T16:00:51.995Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
+    "published": "2026-12-11T14:25Z"
+  },
+  {
+    "url": "https://antechei.bearblog.dev/02-grey-static-void/",
+    "title": "02 - grey static void",
+    "author": "https://antechei.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T16:00:51.995Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
+    "published": "2026-12-11T14:00Z"
+  },
+  {
+    "url": "https://ettinauer.com/our-annual-christmas-viewing/",
+    "title": "Our Annual Christmas Viewing",
+    "author": "https://ettinauer.com",
+    "toasts": 2,
+    "first_seen": "2026-12-11T16:00:51.995Z",
+    "last_updated": "2026-12-11T16:00:51.995Z",
+    "published": "2026-12-11T12:28Z"
   }
 ]
