@@ -21,27 +21,27 @@
     "url": "https://marcg.net/we-are-all-playing-the-lotto/",
     "title": "We are all playing the lotto",
     "author": "https://marcg.net",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-11T03:00:51.258Z",
-    "last_updated": "2026-12-11T07:00:51.315Z",
+    "last_updated": "2026-12-11T08:00:51.205Z",
     "published": "2026-12-11T02:49Z"
   },
   {
     "url": "https://nina-imprecisely.bearblog.dev/10000/",
     "title": "10,000",
     "author": "https://nina-imprecisely.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-11T03:00:51.258Z",
-    "last_updated": "2026-12-11T04:00:51.403Z",
+    "last_updated": "2026-12-11T08:00:51.205Z",
     "published": "2026-12-11T02:48Z"
   },
   {
     "url": "https://jdtorian.com/why-daily/",
     "title": "Why Daily?",
     "author": "https://jdtorian.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T04:00:51.403Z",
-    "last_updated": "2026-12-11T04:00:51.403Z",
+    "last_updated": "2026-12-11T08:00:51.205Z",
     "published": "2026-12-11T03:39Z"
   },
   {
@@ -66,18 +66,18 @@
     "url": "https://www.jenn.site/10-takes-on-inkhaven/",
     "title": "10 Takes on Inkhaven",
     "author": "https://www.jenn.site",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-11T07:00:51.315Z",
-    "last_updated": "2026-12-11T07:00:51.315Z",
+    "last_updated": "2026-12-11T08:00:51.205Z",
     "published": "2026-12-11T05:57Z"
   },
   {
     "url": "https://virtualyellow.bearblog.dev/selfish/",
     "title": "I get to be selfish with my stories now",
     "author": "https://virtualyellow.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-11T07:00:51.315Z",
-    "last_updated": "2026-12-11T07:00:51.315Z",
+    "last_updated": "2026-12-11T08:00:51.205Z",
     "published": "2026-12-11T06:01Z"
   },
   {
@@ -88,5 +88,32 @@
     "first_seen": "2026-12-11T07:00:51.315Z",
     "last_updated": "2026-12-11T07:00:51.315Z",
     "published": "2026-12-11T06:00Z"
+  },
+  {
+    "url": "https://blog.dessy.me/the-gift-of-giving/",
+    "title": "The Gift of Giving",
+    "author": "https://blog.dessy.me",
+    "toasts": 3,
+    "first_seen": "2026-12-11T08:00:51.205Z",
+    "last_updated": "2026-12-11T08:00:51.205Z",
+    "published": "2026-12-11T07:07Z"
+  },
+  {
+    "url": "https://suhas.org/every-phenomenon-in-our-observable-universe-is-an-infinite-sink/",
+    "title": "Every phenomenon in our observable universe is an infinite sink",
+    "author": "https://suhas.org",
+    "toasts": 3,
+    "first_seen": "2026-12-11T08:00:51.205Z",
+    "last_updated": "2026-12-11T08:00:51.205Z",
+    "published": "2026-12-11T05:20Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/adventday11/",
+    "title": "advent day 11 ⚹ something I wish for",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T08:00:51.205Z",
+    "last_updated": "2026-12-11T08:00:51.205Z",
+    "published": "2026-12-11T05:30Z"
   }
 ]
