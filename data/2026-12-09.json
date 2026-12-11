@@ -615,9 +615,9 @@
     "url": "https://idraluna-archives.bearblog.dev/in-praise-of-janky-games/",
     "title": "In Praise of Janky Games",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 24,
+    "toasts": 25,
     "first_seen": "2026-12-09T22:00:51.329Z",
-    "last_updated": "2026-12-11T00:00:51.387Z",
+    "last_updated": "2026-12-11T02:00:51.434Z",
     "published": "2026-12-09T21:27Z"
   },
   {
@@ -678,9 +678,9 @@
     "url": "https://rickw.bearblog.dev/favorites-of-2025/",
     "title": "Favorites of 2025",
     "author": "https://rickw.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-10T00:00:51.268Z",
-    "last_updated": "2026-12-10T21:00:51.272Z",
+    "last_updated": "2026-12-11T02:00:51.434Z",
     "published": "2026-12-09T23:04Z"
   },
   {
@@ -727,5 +727,14 @@
     "first_seen": "2026-12-10T16:00:51.318Z",
     "last_updated": "2026-12-10T16:00:51.318Z",
     "published": "2026-12-09T19:12Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261209/",
+    "title": "博客 About Me 页更新",
+    "author": "https://blog.solazy.me",
+    "toasts": 7,
+    "first_seen": "2026-12-11T02:00:51.434Z",
+    "last_updated": "2026-12-11T02:00:51.434Z",
+    "published": "2026-12-09T15:00Z"
   }
 ]
