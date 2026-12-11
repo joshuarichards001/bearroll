@@ -21,9 +21,9 @@
     "url": "https://marcg.net/we-are-all-playing-the-lotto/",
     "title": "We are all playing the lotto",
     "author": "https://marcg.net",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-11T03:00:51.258Z",
-    "last_updated": "2026-12-11T03:00:51.258Z",
+    "last_updated": "2026-12-11T07:00:51.315Z",
     "published": "2026-12-11T02:49Z"
   },
   {
@@ -61,5 +61,32 @@
     "first_seen": "2026-12-11T06:00:51.265Z",
     "last_updated": "2026-12-11T06:00:51.265Z",
     "published": "2026-12-11T05:13Z"
+  },
+  {
+    "url": "https://www.jenn.site/10-takes-on-inkhaven/",
+    "title": "10 Takes on Inkhaven",
+    "author": "https://www.jenn.site",
+    "toasts": 5,
+    "first_seen": "2026-12-11T07:00:51.315Z",
+    "last_updated": "2026-12-11T07:00:51.315Z",
+    "published": "2026-12-11T05:57Z"
+  },
+  {
+    "url": "https://virtualyellow.bearblog.dev/selfish/",
+    "title": "I get to be selfish with my stories now",
+    "author": "https://virtualyellow.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-11T07:00:51.315Z",
+    "last_updated": "2026-12-11T07:00:51.315Z",
+    "published": "2026-12-11T06:01Z"
+  },
+  {
+    "url": "https://notes.seantaylor.work/netflix-ambient-amusement-arcade/",
+    "title": "The Netflix Ambient Amusement Arcade",
+    "author": "https://notes.seantaylor.work",
+    "toasts": 2,
+    "first_seen": "2026-12-11T07:00:51.315Z",
+    "last_updated": "2026-12-11T07:00:51.315Z",
+    "published": "2026-12-11T06:00Z"
   }
 ]
