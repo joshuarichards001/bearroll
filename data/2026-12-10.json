@@ -354,9 +354,9 @@
     "url": "https://tsitsiflora.bearblog.dev/the-false-promises-of-social-media/",
     "title": "The false promises of social media",
     "author": "https://tsitsiflora.bearblog.dev",
-    "toasts": 16,
+    "toasts": 18,
     "first_seen": "2026-12-10T16:00:51.318Z",
-    "last_updated": "2026-12-11T02:00:51.434Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
     "published": "2026-12-10T15:36Z"
   },
   {
@@ -480,9 +480,9 @@
     "url": "https://jannouna.dev/against-essentialism/",
     "title": "Against essentialism",
     "author": "https://jannouna.dev",
-    "toasts": 16,
+    "toasts": 17,
     "first_seen": "2026-12-10T18:00:51.292Z",
-    "last_updated": "2026-12-11T01:00:51.236Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
     "published": "2026-12-10T17:28Z"
   },
   {
@@ -543,9 +543,9 @@
     "url": "https://joelratnasothy.com/square-roots/",
     "title": "Square roots",
     "author": "https://joelratnasothy.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-10T19:00:51.206Z",
-    "last_updated": "2026-12-10T20:00:51.484Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
     "published": "2026-12-10T17:34Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://jetgirl.art/bring-back-netbooks-please/",
     "title": "Bring back netbooks please.",
     "author": "https://jetgirl.art",
-    "toasts": 413,
+    "toasts": 467,
     "first_seen": "2026-12-10T19:00:51.206Z",
-    "last_updated": "2026-12-11T03:00:51.258Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
     "published": "2026-12-10T18:05Z"
   },
   {
@@ -714,9 +714,9 @@
     "url": "https://lwgrs.bearblog.dev/30-years-of-first-contact/",
     "title": "30 years of First Contact",
     "author": "https://lwgrs.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-10T22:00:51.215Z",
-    "last_updated": "2026-12-10T22:00:51.215Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
     "published": "2026-12-10T21:05Z"
   },
   {
@@ -804,9 +804,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/dear-past-workaholic-self/",
     "title": "Dear Past Workaholic self",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-11T01:00:51.236Z",
-    "last_updated": "2026-12-11T03:00:51.258Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
     "published": "2026-12-10T23:12Z"
   },
   {
@@ -826,5 +826,14 @@
     "first_seen": "2026-12-11T01:00:51.236Z",
     "last_updated": "2026-12-11T01:00:51.236Z",
     "published": "2026-12-10T23:04Z"
+  },
+  {
+    "url": "https://blog.howrandom.net/using-all-the-tools/",
+    "title": "Using all the tools",
+    "author": "https://blog.howrandom.net",
+    "toasts": 3,
+    "first_seen": "2026-12-11T04:00:51.403Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
+    "published": "2026-12-10T19:12Z"
   }
 ]

@@ -30,9 +30,27 @@
     "url": "https://nina-imprecisely.bearblog.dev/10000/",
     "title": "10,000",
     "author": "https://nina-imprecisely.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T03:00:51.258Z",
-    "last_updated": "2026-12-11T03:00:51.258Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
     "published": "2026-12-11T02:48Z"
+  },
+  {
+    "url": "https://jdtorian.com/why-daily/",
+    "title": "Why Daily?",
+    "author": "https://jdtorian.com",
+    "toasts": 2,
+    "first_seen": "2026-12-11T04:00:51.403Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
+    "published": "2026-12-11T03:39Z"
+  },
+  {
+    "url": "https://souravs.blog/an-odd-feeling/",
+    "title": "An odd feeling",
+    "author": "https://souravs.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-11T04:00:51.403Z",
+    "last_updated": "2026-12-11T04:00:51.403Z",
+    "published": "2026-12-11T03:00Z"
   }
 ]
