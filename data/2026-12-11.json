@@ -75,9 +75,9 @@
     "url": "https://virtualyellow.bearblog.dev/selfish/",
     "title": "I get to be selfish with my stories now",
     "author": "https://virtualyellow.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-11T07:00:51.315Z",
-    "last_updated": "2026-12-11T11:00:51.267Z",
+    "last_updated": "2026-12-11T12:00:51.231Z",
     "published": "2026-12-11T06:01Z"
   },
   {
@@ -120,18 +120,18 @@
     "url": "https://suhas.org/infinite-sink/",
     "title": "Every phenomenon in our observable universe is an infinite sink",
     "author": "https://suhas.org",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-11T09:00:51.440Z",
-    "last_updated": "2026-12-11T10:00:51.244Z",
+    "last_updated": "2026-12-11T12:00:51.231Z",
     "published": "2026-12-11T05:20Z"
   },
   {
     "url": "https://blog.solazy.me/20261211/",
     "title": "廉价的「对不起」",
     "author": "https://blog.solazy.me",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T09:00:51.440Z",
-    "last_updated": "2026-12-11T09:00:51.440Z",
+    "last_updated": "2026-12-11T12:00:51.231Z",
     "published": "2026-12-11T08:00Z"
   },
   {
@@ -178,5 +178,23 @@
     "first_seen": "2026-12-11T11:00:51.267Z",
     "last_updated": "2026-12-11T11:00:51.267Z",
     "published": "2026-12-11T07:02Z"
+  },
+  {
+    "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+    "title": "A Really Kind Thing More People Should Do",
+    "author": "https://unturnedhovel.bearblog.dev",
+    "toasts": 9,
+    "first_seen": "2026-12-11T12:00:51.231Z",
+    "last_updated": "2026-12-11T12:00:51.231Z",
+    "published": "2026-12-11T11:28Z"
+  },
+  {
+    "url": "https://blogdoth.bearblog.dev/de-volta-ao-jogo/",
+    "title": "De volta ao jogo",
+    "author": "https://blogdoth.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T12:00:51.231Z",
+    "last_updated": "2026-12-11T12:00:51.231Z",
+    "published": "2026-12-11T11:19Z"
   }
 ]
