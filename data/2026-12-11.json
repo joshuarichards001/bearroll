@@ -75,9 +75,9 @@
     "url": "https://virtualyellow.bearblog.dev/selfish/",
     "title": "I get to be selfish with my stories now",
     "author": "https://virtualyellow.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-11T07:00:51.315Z",
-    "last_updated": "2026-12-11T22:00:51.317Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
     "published": "2026-12-11T06:01Z"
   },
   {
@@ -174,18 +174,18 @@
     "url": "https://blog.lauramichet.com/spent-all-day-at-the-tgas/",
     "title": "Spent all day at the TGAs",
     "author": "https://blog.lauramichet.com",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-11T11:00:51.267Z",
-    "last_updated": "2026-12-11T17:00:51.318Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
     "published": "2026-12-11T07:02Z"
   },
   {
     "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
     "title": "A Really Kind Thing More People Should Do",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 42,
+    "toasts": 49,
     "first_seen": "2026-12-11T12:00:51.231Z",
-    "last_updated": "2026-12-11T22:00:51.317Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
     "published": "2026-12-11T11:28Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://ettinauer.com/our-annual-christmas-viewing/",
     "title": "Our Annual Christmas Viewing",
     "author": "https://ettinauer.com",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-11T16:00:51.995Z",
-    "last_updated": "2026-12-11T17:00:51.318Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
     "published": "2026-12-11T12:28Z"
   },
   {
@@ -561,18 +561,18 @@
     "url": "https://sesame.bearblog.dev/two-little-stars/",
     "title": "two little stars",
     "author": "https://sesame.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T20:00:51.294Z",
-    "last_updated": "2026-12-11T20:00:51.294Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
     "published": "2026-12-11T17:36Z"
   },
   {
     "url": "https://blog.enceledean.com/arrival-and-disclosure-day/",
     "title": "Arrival and Disclosure Day",
     "author": "https://blog.enceledean.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T20:00:51.294Z",
-    "last_updated": "2026-12-11T20:00:51.294Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
     "published": "2026-12-11T17:02Z"
   },
   {
@@ -673,5 +673,41 @@
     "first_seen": "2026-12-11T22:00:51.317Z",
     "last_updated": "2026-12-11T22:00:51.317Z",
     "published": "2026-12-11T20:37Z"
+  },
+  {
+    "url": "https://jeffmarder.com/the-ten-dimensions-of-ai-native-software/",
+    "title": "The Ten Dimensions of AI-native Software",
+    "author": "https://jeffmarder.com",
+    "toasts": 5,
+    "first_seen": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
+    "published": "2026-12-11T22:27Z"
+  },
+  {
+    "url": "https://tadaima.bearblog.dev/storms-are-beautiful-when-they-dont-kill-you/",
+    "title": "Storms are beautiful (when they don't kill you)",
+    "author": "https://tadaima.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
+    "published": "2026-12-11T22:35Z"
+  },
+  {
+    "url": "https://foolsgold.bearblog.dev/hello-again/",
+    "title": "Hello again!",
+    "author": "https://foolsgold.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
+    "published": "2026-12-11T22:25Z"
+  },
+  {
+    "url": "https://imperfect.bearblog.dev/agent-email-fatigue/",
+    "title": "agent email fatigue",
+    "author": "https://imperfect.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-11T23:00:51.193Z",
+    "published": "2026-12-11T20:30Z"
   }
 ]
