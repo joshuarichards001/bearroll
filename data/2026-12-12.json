@@ -210,9 +210,9 @@
     "url": "https://blog.mattiverse.online/an-overwhelming-need-for-freedom/",
     "title": "an overwhelming need for freedom",
     "author": "https://blog.mattiverse.online",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-12T14:00:51.234Z",
-    "last_updated": "2026-12-12T17:00:51.220Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
     "published": "2026-12-12T12:53Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://saigonsam.com/my-week-as-a-tesco-employee-in-scotland/",
     "title": "My Week as a Tesco Employee in Scotland",
     "author": "https://saigonsam.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-12T16:00:51.232Z",
-    "last_updated": "2026-12-12T17:00:51.220Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
     "published": "2026-12-12T14:51Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://coreyblogs.com/saturday-links-including-a-whole-lot-of-whistler/",
     "title": "...Saturday links, including a whole lotta Whistler!",
     "author": "https://coreyblogs.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-12T16:00:51.232Z",
-    "last_updated": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
     "published": "2026-12-12T15:38Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://jetgirl.art/fine-lets-try-to-make-a-netbook/",
     "title": "Fine, let's try to make a netbook...",
     "author": "https://jetgirl.art",
-    "toasts": 6,
+    "toasts": 9,
     "first_seen": "2026-12-12T17:00:51.220Z",
-    "last_updated": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
     "published": "2026-12-12T16:01Z"
   },
   {
@@ -336,9 +336,9 @@
     "url": "https://neutrinobathing.com/you-dont-look-like-a-buddhist/",
     "title": "You Don't Look Like A Buddhist",
     "author": "https://neutrinobathing.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-12T18:00:51.283Z",
-    "last_updated": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
     "published": "2026-12-12T17:36Z"
   },
   {
@@ -367,5 +367,59 @@
     "first_seen": "2026-12-12T18:00:51.283Z",
     "last_updated": "2026-12-12T18:00:51.283Z",
     "published": "2026-12-12T17:16Z"
+  },
+  {
+    "url": "https://kaka.bearblog.dev/gpu-debugging-in-mojo/",
+    "title": "Silent Failures: Debugging GPU Kernels (NVIDIA) in Mojo 🔥",
+    "author": "https://kaka.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
+    "published": "2026-12-12T18:00Z"
+  },
+  {
+    "url": "https://openpluto.com/obsidian-sync-has-no-master-device/",
+    "title": "Obsidian Sync Has No Master Device",
+    "author": "https://openpluto.com",
+    "toasts": 5,
+    "first_seen": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
+    "published": "2026-12-12T17:39Z"
+  },
+  {
+    "url": "https://letterstofrancis.bearblog.dev/read-to-read/",
+    "title": "On reading to read",
+    "author": "https://letterstofrancis.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
+    "published": "2026-12-12T18:05Z"
+  },
+  {
+    "url": "https://alieniloquy.bearblog.dev/i-cried-while-writing-this/",
+    "title": "I cried while writing this.",
+    "author": "https://alieniloquy.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
+    "published": "2026-12-12T17:34Z"
+  },
+  {
+    "url": "https://morningmusic.bearblog.dev/maak-breakthrough/",
+    "title": "maak - Breakthrough",
+    "author": "https://morningmusic.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
+    "published": "2026-12-12T17:11Z"
+  },
+  {
+    "url": "https://livingkindfully.bearblog.dev/find-joy-in-hard-work/",
+    "title": "Find Joy in Hard Work",
+    "author": "https://livingkindfully.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T19:00:51.201Z",
+    "published": "2026-12-12T11:35Z"
   }
 ]
