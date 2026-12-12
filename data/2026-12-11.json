@@ -183,9 +183,9 @@
     "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
     "title": "A Really Kind Thing More People Should Do",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 49,
+    "toasts": 57,
     "first_seen": "2026-12-11T12:00:51.231Z",
-    "last_updated": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-12T00:00:51.190Z",
     "published": "2026-12-11T11:28Z"
   },
   {
@@ -219,9 +219,9 @@
     "url": "https://saigonsam.com/punch-is-dead/",
     "title": "Punch Is Dead",
     "author": "https://saigonsam.com",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-11T14:00:51.276Z",
-    "last_updated": "2026-12-11T21:00:51.362Z",
+    "last_updated": "2026-12-12T00:00:51.190Z",
     "published": "2026-12-11T13:52Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://angrybunnyman.com/an-accessible-search-for-your-bear-blog-archive/",
     "title": "An accessible search for your Bear Blog archive",
     "author": "https://angrybunnyman.com",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-11T18:00:51.239Z",
-    "last_updated": "2026-12-11T21:00:51.362Z",
+    "last_updated": "2026-12-12T00:00:51.190Z",
     "published": "2026-12-11T17:00Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://reedybear.bearblog.dev/im-working-for-the-first-time-in-years/",
     "title": "I'm working for the first time in years",
     "author": "https://reedybear.bearblog.dev",
-    "toasts": 6,
+    "toasts": 9,
     "first_seen": "2026-12-11T21:00:51.362Z",
-    "last_updated": "2026-12-11T22:00:51.317Z",
+    "last_updated": "2026-12-12T00:00:51.190Z",
     "published": "2026-12-11T19:42Z"
   },
   {
@@ -687,9 +687,9 @@
     "url": "https://tadaima.bearblog.dev/storms-are-beautiful-when-they-dont-kill-you/",
     "title": "Storms are beautiful (when they don't kill you)",
     "author": "https://tadaima.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T23:00:51.193Z",
-    "last_updated": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-12T00:00:51.190Z",
     "published": "2026-12-11T22:35Z"
   },
   {
@@ -709,5 +709,32 @@
     "first_seen": "2026-12-11T23:00:51.193Z",
     "last_updated": "2026-12-11T23:00:51.193Z",
     "published": "2026-12-11T20:30Z"
+  },
+  {
+    "url": "https://blog.triplelog.com/how-college-football-recruiting-rankings-work/",
+    "title": "Ranking College Football Recruiting Classes by Offers Alone",
+    "author": "https://blog.triplelog.com",
+    "toasts": 5,
+    "first_seen": "2026-12-12T00:00:51.190Z",
+    "last_updated": "2026-12-12T00:00:51.190Z",
+    "published": "2026-12-11T23:16Z"
+  },
+  {
+    "url": "https://pixelzaddy.com/kiwi-pommie/",
+    "title": "📸 kiwi & pommie",
+    "author": "https://pixelzaddy.com",
+    "toasts": 2,
+    "first_seen": "2026-12-12T00:00:51.190Z",
+    "last_updated": "2026-12-12T00:00:51.190Z",
+    "published": "2026-12-11T23:40Z"
+  },
+  {
+    "url": "https://beachcomber.bearblog.dev/0143/",
+    "title": "0143",
+    "author": "https://beachcomber.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T00:00:51.190Z",
+    "last_updated": "2026-12-12T00:00:51.190Z",
+    "published": "2026-12-11T23:00Z"
   }
 ]
