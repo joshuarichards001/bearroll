@@ -174,18 +174,18 @@
     "url": "https://blog.lauramichet.com/spent-all-day-at-the-tgas/",
     "title": "Spent all day at the TGAs",
     "author": "https://blog.lauramichet.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-11T11:00:51.267Z",
-    "last_updated": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
     "published": "2026-12-11T07:02Z"
   },
   {
     "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
     "title": "A Really Kind Thing More People Should Do",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 57,
+    "toasts": 70,
     "first_seen": "2026-12-11T12:00:51.231Z",
-    "last_updated": "2026-12-12T00:00:51.190Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
     "published": "2026-12-11T11:28Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://robertbirming.com/playfulness-contagious/",
     "title": "Playfulness is contagious",
     "author": "https://robertbirming.com",
-    "toasts": 23,
+    "toasts": 25,
     "first_seen": "2026-12-11T15:00:51.240Z",
-    "last_updated": "2026-12-11T22:00:51.317Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
     "published": "2026-12-11T14:51Z"
   },
   {
@@ -309,9 +309,9 @@
     "url": "https://mattlangford.com/initial-thoughts-on-my-iphone-duo/",
     "title": "Initial Thoughts on My iPhone Duo",
     "author": "https://mattlangford.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-11T16:00:51.995Z",
-    "last_updated": "2026-12-11T16:00:51.995Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
     "published": "2026-12-11T03:07Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://reedybear.bearblog.dev/im-working-for-the-first-time-in-years/",
     "title": "I'm working for the first time in years",
     "author": "https://reedybear.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-11T21:00:51.362Z",
-    "last_updated": "2026-12-12T00:00:51.190Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
     "published": "2026-12-11T19:42Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://mirroredworld.bearblog.dev/class-in-session/",
     "title": "Class in Session",
     "author": "https://mirroredworld.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T21:00:51.362Z",
-    "last_updated": "2026-12-11T21:00:51.362Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
     "published": "2026-12-11T20:29Z"
   },
   {
@@ -696,9 +696,9 @@
     "url": "https://foolsgold.bearblog.dev/hello-again/",
     "title": "Hello again!",
     "author": "https://foolsgold.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-11T23:00:51.193Z",
-    "last_updated": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
     "published": "2026-12-11T22:25Z"
   },
   {
@@ -736,5 +736,32 @@
     "first_seen": "2026-12-12T00:00:51.190Z",
     "last_updated": "2026-12-12T00:00:51.190Z",
     "published": "2026-12-11T23:00Z"
+  },
+  {
+    "url": "https://shreckoner.bearblog.dev/602/",
+    "title": "折叠的日常：一间厨房的世界",
+    "author": "https://shreckoner.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-12T01:00:51.206Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
+    "published": "2026-12-11T23:51Z"
+  },
+  {
+    "url": "https://lookwhatmollymade.com/look-molly-made-some-drawings/",
+    "title": "Look Molly Made Some Drawings",
+    "author": "https://lookwhatmollymade.com",
+    "toasts": 5,
+    "first_seen": "2026-12-12T01:00:51.206Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
+    "published": "2026-12-11T23:16Z"
+  },
+  {
+    "url": "https://heyimbriel.bearblog.dev/blogmas-dia-11-2026/",
+    "title": "Blogmas dia 11: GTA VI é o Jogo do Ano!",
+    "author": "https://heyimbriel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T01:00:51.206Z",
+    "last_updated": "2026-12-12T01:00:51.206Z",
+    "published": "2026-12-11T23:44Z"
   }
 ]
