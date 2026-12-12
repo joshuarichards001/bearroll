@@ -3,9 +3,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/i-miss-writing-letters/",
     "title": "I Miss Writing Letters",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-12T01:00:51.206Z",
-    "last_updated": "2026-12-12T12:00:51.290Z",
+    "last_updated": "2026-12-12T13:00:51.319Z",
     "published": "2026-12-12T00:35Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://jackcuthbert.dev/blog/why-are-most-free-meditation-timers-bad/",
     "title": "Why are most free meditation timers bad?",
     "author": "https://jackcuthbert.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-12T07:00:51.195Z",
-    "last_updated": "2026-12-12T11:00:51.297Z",
+    "last_updated": "2026-12-12T13:00:51.319Z",
     "published": "2026-12-12T05:05Z"
   },
   {
@@ -147,18 +147,18 @@
     "url": "https://blog.lauramichet.com/recently-visited-everywhere/",
     "title": "Recently visited Everywhere",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-12T10:00:51.198Z",
-    "last_updated": "2026-12-12T11:00:51.297Z",
+    "last_updated": "2026-12-12T13:00:51.319Z",
     "published": "2026-12-12T07:41Z"
   },
   {
     "url": "https://thecultofbetter.com/marcus-aurelius-never-mentioned-5am-weve-fixed-this-oversight/",
     "title": "Marcus Aurelius Never Mentioned 5AM. We've Fixed This Oversight",
     "author": "https://thecultofbetter.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-12T11:00:51.297Z",
-    "last_updated": "2026-12-12T12:00:51.290Z",
+    "last_updated": "2026-12-12T13:00:51.319Z",
     "published": "2026-12-12T10:52Z"
   },
   {
@@ -178,5 +178,32 @@
     "first_seen": "2026-12-12T11:00:51.297Z",
     "last_updated": "2026-12-12T11:00:51.297Z",
     "published": "2026-12-12T09:49Z"
+  },
+  {
+    "url": "https://nat7.bearblog.dev/no-hope-no-roll/",
+    "title": "No Hope, No Roll",
+    "author": "https://nat7.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T13:00:51.319Z",
+    "last_updated": "2026-12-12T13:00:51.319Z",
+    "published": "2026-12-12T12:39Z"
+  },
+  {
+    "url": "https://derivas.bearblog.dev/la-sociedad-del-desconocimiento/",
+    "title": "La sociedad del desconocimiento",
+    "author": "https://derivas.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T13:00:51.319Z",
+    "last_updated": "2026-12-12T13:00:51.319Z",
+    "published": "2026-12-12T12:30Z"
+  },
+  {
+    "url": "https://skuka.online/lose-it-shuts-down-its-web-version/",
+    "title": "lose it! shuts down its web version",
+    "author": "https://skuka.online",
+    "toasts": 2,
+    "first_seen": "2026-12-12T13:00:51.319Z",
+    "last_updated": "2026-12-12T13:00:51.319Z",
+    "published": "2026-12-12T12:10Z"
   }
 ]
