@@ -57,9 +57,9 @@
     "url": "https://whateverthewindbrings.com/cannons-hurricane/",
     "title": "Cannons - Hurricane",
     "author": "https://whateverthewindbrings.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-12T03:00:51.325Z",
-    "last_updated": "2026-12-12T03:00:51.325Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
     "published": "2026-12-12T02:05Z"
   },
   {
@@ -79,5 +79,32 @@
     "first_seen": "2026-12-12T04:00:51.193Z",
     "last_updated": "2026-12-12T04:00:51.193Z",
     "published": "2026-12-12T03:04Z"
+  },
+  {
+    "url": "https://poupee988.bearblog.dev/obsession-2026-and-the-ordeal-of-being-loved-with-bpd/",
+    "title": "obsession (2026) and the ordeal of being loved with bpd",
+    "author": "https://poupee988.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T05:00:51.180Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
+    "published": "2026-12-12T05:00Z"
+  },
+  {
+    "url": "https://magmacranes.bearblog.dev/i-am-here-to-yell-complimentary-about-a-book-i-just-finished/",
+    "title": "I am here to yell (complimentary) about a book I just finished",
+    "author": "https://magmacranes.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-12T05:00:51.180Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
+    "published": "2026-12-12T04:20Z"
+  },
+  {
+    "url": "https://srhh.blog/things-of-no-particular-interest/",
+    "title": "things of no particular interest",
+    "author": "https://srhh.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-12T05:00:51.180Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
+    "published": "2026-12-12T04:01Z"
   }
 ]

@@ -75,9 +75,9 @@
     "url": "https://virtualyellow.bearblog.dev/selfish/",
     "title": "I get to be selfish with my stories now",
     "author": "https://virtualyellow.bearblog.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-11T07:00:51.315Z",
-    "last_updated": "2026-12-11T23:00:51.193Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
     "published": "2026-12-11T06:01Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
     "title": "A Really Kind Thing More People Should Do",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 97,
+    "toasts": 103,
     "first_seen": "2026-12-11T12:00:51.231Z",
-    "last_updated": "2026-12-12T04:00:51.193Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
     "published": "2026-12-11T11:28Z"
   },
   {
@@ -354,18 +354,18 @@
     "url": "https://mgx.bearblog.dev/notes-from-building-astrohonk-game/",
     "title": "Notes from building Astrohonk (game)",
     "author": "https://mgx.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-11T17:00:51.318Z",
-    "last_updated": "2026-12-11T17:00:51.318Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
     "published": "2026-12-11T16:03Z"
   },
   {
     "url": "https://autisticallyyours.net/the-dogs-never-divorced-me/",
     "title": "the dogs never divorced me.",
     "author": "https://autisticallyyours.net",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-11T17:00:51.318Z",
-    "last_updated": "2026-12-11T18:00:51.239Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
     "published": "2026-12-11T07:00Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://dsell.me/against-formalism/",
     "title": "Against Formalism",
     "author": "https://dsell.me",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T20:00:51.294Z",
-    "last_updated": "2026-12-11T20:00:51.294Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
     "published": "2026-12-11T19:38Z"
   },
   {
@@ -597,9 +597,9 @@
     "url": "https://skuka.online/you-dont-have-to-like-someone-to-find-them-entertaining/",
     "title": "you don't have to like someone to find them entertaining",
     "author": "https://skuka.online",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-11T21:00:51.362Z",
-    "last_updated": "2026-12-11T21:00:51.362Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
     "published": "2026-12-11T20:40Z"
   },
   {
@@ -763,5 +763,14 @@
     "first_seen": "2026-12-12T01:00:51.206Z",
     "last_updated": "2026-12-12T01:00:51.206Z",
     "published": "2026-12-11T23:44Z"
+  },
+  {
+    "url": "https://readdwarfreviews.bearblog.dev/blog-birthday/",
+    "title": "Blog Birthday",
+    "author": "https://readdwarfreviews.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-12T05:00:51.180Z",
+    "last_updated": "2026-12-12T05:00:51.180Z",
+    "published": "2026-12-11T22:54Z"
   }
 ]
