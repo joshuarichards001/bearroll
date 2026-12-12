@@ -3,9 +3,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/i-miss-writing-letters/",
     "title": "I Miss Writing Letters",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-12T01:00:51.206Z",
-    "last_updated": "2026-12-12T16:00:51.232Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
     "published": "2026-12-12T00:35Z"
   },
   {
@@ -147,18 +147,18 @@
     "url": "https://blog.lauramichet.com/recently-visited-everywhere/",
     "title": "Recently visited Everywhere",
     "author": "https://blog.lauramichet.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-12T10:00:51.198Z",
-    "last_updated": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
     "published": "2026-12-12T07:41Z"
   },
   {
     "url": "https://thecultofbetter.com/marcus-aurelius-never-mentioned-5am-weve-fixed-this-oversight/",
     "title": "Marcus Aurelius Never Mentioned 5AM. We've Fixed This Oversight",
     "author": "https://thecultofbetter.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-12T11:00:51.297Z",
-    "last_updated": "2026-12-12T15:00:51.284Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
     "published": "2026-12-12T10:52Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://saigonsam.com/my-week-as-a-tesco-employee-in-scotland/",
     "title": "My Week as a Tesco Employee in Scotland",
     "author": "https://saigonsam.com",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-12T16:00:51.232Z",
-    "last_updated": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
     "published": "2026-12-12T14:51Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://jetgirl.art/fine-lets-try-to-make-a-netbook/",
     "title": "Fine, let's try to make a netbook...",
     "author": "https://jetgirl.art",
-    "toasts": 9,
+    "toasts": 15,
     "first_seen": "2026-12-12T17:00:51.220Z",
-    "last_updated": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
     "published": "2026-12-12T16:01Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://joshgriffiths.site/the-best-movies-i-watched-in-2026/",
     "title": "The Best Movies I Watched in 2026",
     "author": "https://joshgriffiths.site",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-12T18:00:51.283Z",
-    "last_updated": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
     "published": "2026-12-12T17:16Z"
   },
   {
@@ -399,18 +399,18 @@
     "url": "https://alieniloquy.bearblog.dev/i-cried-while-writing-this/",
     "title": "I cried while writing this.",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-12T19:00:51.201Z",
-    "last_updated": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
     "published": "2026-12-12T17:34Z"
   },
   {
     "url": "https://morningmusic.bearblog.dev/maak-breakthrough/",
     "title": "maak - Breakthrough",
     "author": "https://morningmusic.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-12T19:00:51.201Z",
-    "last_updated": "2026-12-12T19:00:51.201Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
     "published": "2026-12-12T17:11Z"
   },
   {
@@ -421,5 +421,32 @@
     "first_seen": "2026-12-12T19:00:51.201Z",
     "last_updated": "2026-12-12T19:00:51.201Z",
     "published": "2026-12-12T11:35Z"
+  },
+  {
+    "url": "https://bruceblog.bearblog.dev/late-stage-capitalism-strikes-again-courtesy-of-keychron/",
+    "title": "late stage capitalism strikes again courtesy of Keychron",
+    "author": "https://bruceblog.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T20:00:51.257Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
+    "published": "2026-12-12T19:16Z"
+  },
+  {
+    "url": "https://otherother.bearblog.dev/phantom-informationnull-reference/",
+    "title": "Phantom information/null reference",
+    "author": "https://otherother.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T20:00:51.257Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
+    "published": "2026-12-12T19:14Z"
+  },
+  {
+    "url": "https://gorgonbones.bearblog.dev/tomb-of-the-barbarian-prince-a-lair/",
+    "title": "Tomb of the Barbarian Prince - A Lair",
+    "author": "https://gorgonbones.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T20:00:51.257Z",
+    "last_updated": "2026-12-12T20:00:51.257Z",
+    "published": "2026-12-12T12:32Z"
   }
 ]
