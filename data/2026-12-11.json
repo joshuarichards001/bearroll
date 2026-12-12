@@ -21,9 +21,9 @@
     "url": "https://marcg.net/we-are-all-playing-the-lotto/",
     "title": "We are all playing the lotto",
     "author": "https://marcg.net",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-11T03:00:51.258Z",
-    "last_updated": "2026-12-11T19:00:51.222Z",
+    "last_updated": "2026-12-12T12:00:51.290Z",
     "published": "2026-12-11T02:49Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
     "title": "A Really Kind Thing More People Should Do",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 142,
+    "toasts": 144,
     "first_seen": "2026-12-11T12:00:51.231Z",
-    "last_updated": "2026-12-12T11:00:51.297Z",
+    "last_updated": "2026-12-12T12:00:51.290Z",
     "published": "2026-12-11T11:28Z"
   },
   {
@@ -219,9 +219,9 @@
     "url": "https://saigonsam.com/punch-is-dead/",
     "title": "Punch Is Dead",
     "author": "https://saigonsam.com",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-11T14:00:51.276Z",
-    "last_updated": "2026-12-12T11:00:51.297Z",
+    "last_updated": "2026-12-12T12:00:51.290Z",
     "published": "2026-12-11T13:52Z"
   },
   {
@@ -471,9 +471,9 @@
     "url": "https://spacecrowperson.bearblog.dev/formei-porra/",
     "title": "FORMEI PORRA!",
     "author": "https://spacecrowperson.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-11T19:00:51.222Z",
-    "last_updated": "2026-12-11T21:00:51.362Z",
+    "last_updated": "2026-12-12T12:00:51.290Z",
     "published": "2026-12-11T18:45Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://reedybear.bearblog.dev/im-working-for-the-first-time-in-years/",
     "title": "I'm working for the first time in years",
     "author": "https://reedybear.bearblog.dev",
-    "toasts": 16,
+    "toasts": 19,
     "first_seen": "2026-12-11T21:00:51.362Z",
-    "last_updated": "2026-12-12T08:00:51.289Z",
+    "last_updated": "2026-12-12T12:00:51.290Z",
     "published": "2026-12-11T19:42Z"
   },
   {
@@ -750,9 +750,9 @@
     "url": "https://lookwhatmollymade.com/look-molly-made-some-drawings/",
     "title": "Look Molly Made Some Drawings",
     "author": "https://lookwhatmollymade.com",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2026-12-12T01:00:51.206Z",
-    "last_updated": "2026-12-12T11:00:51.297Z",
+    "last_updated": "2026-12-12T12:00:51.290Z",
     "published": "2026-12-11T23:16Z"
   },
   {
@@ -781,5 +781,14 @@
     "first_seen": "2026-12-12T11:00:51.297Z",
     "last_updated": "2026-12-12T11:00:51.297Z",
     "published": "2026-12-11T16:46Z"
+  },
+  {
+    "url": "https://thankyoufor.bearblog.dev/live-orchestra/",
+    "title": "Live Orchestra",
+    "author": "https://thankyoufor.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-12T12:00:51.290Z",
+    "last_updated": "2026-12-12T12:00:51.290Z",
+    "published": "2026-12-11T17:13Z"
   }
 ]
