@@ -124,5 +124,23 @@
     "first_seen": "2026-12-12T07:00:51.195Z",
     "last_updated": "2026-12-12T07:00:51.195Z",
     "published": "2026-12-12T05:05Z"
+  },
+  {
+    "url": "https://maxnowhere.bearblog.dev/free-hugs/",
+    "title": "Free hugs",
+    "author": "https://maxnowhere.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-12T08:00:51.289Z",
+    "last_updated": "2026-12-12T08:00:51.289Z",
+    "published": "2026-12-12T07:34Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/adventday12/",
+    "title": "advent day 12 ⚹ something I made",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T08:00:51.289Z",
+    "last_updated": "2026-12-12T08:00:51.289Z",
+    "published": "2026-12-12T05:30Z"
   }
 ]
