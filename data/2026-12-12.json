@@ -147,9 +147,9 @@
     "url": "https://blog.lauramichet.com/recently-visited-everywhere/",
     "title": "Recently visited Everywhere",
     "author": "https://blog.lauramichet.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-12T10:00:51.198Z",
-    "last_updated": "2026-12-12T13:00:51.319Z",
+    "last_updated": "2026-12-12T18:00:51.283Z",
     "published": "2026-12-12T07:41Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://coreyblogs.com/saturday-links-including-a-whole-lot-of-whistler/",
     "title": "...Saturday links, including a whole lotta Whistler!",
     "author": "https://coreyblogs.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-12T16:00:51.232Z",
-    "last_updated": "2026-12-12T16:00:51.232Z",
+    "last_updated": "2026-12-12T18:00:51.283Z",
     "published": "2026-12-12T15:38Z"
   },
   {
@@ -318,9 +318,54 @@
     "url": "https://jetgirl.art/fine-lets-try-to-make-a-netbook/",
     "title": "Fine, let's try to make a netbook...",
     "author": "https://jetgirl.art",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-12T17:00:51.220Z",
-    "last_updated": "2026-12-12T17:00:51.220Z",
+    "last_updated": "2026-12-12T18:00:51.283Z",
     "published": "2026-12-12T16:01Z"
+  },
+  {
+    "url": "https://cultnorthwest.com/dead-trees-loud-guitars/",
+    "title": "Dead Trees & Loud Guitars: How the Grunge Era Came Out of the Woods",
+    "author": "https://cultnorthwest.com",
+    "toasts": 6,
+    "first_seen": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T18:00:51.283Z",
+    "published": "2026-12-12T17:00Z"
+  },
+  {
+    "url": "https://neutrinobathing.com/you-dont-look-like-a-buddhist/",
+    "title": "You Don't Look Like A Buddhist",
+    "author": "https://neutrinobathing.com",
+    "toasts": 2,
+    "first_seen": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T18:00:51.283Z",
+    "published": "2026-12-12T17:36Z"
+  },
+  {
+    "url": "https://foundersfast.bearblog.dev/hume-of-the-original-contract/",
+    "title": "David Hume, Of the Original Contract",
+    "author": "https://foundersfast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T18:00:51.283Z",
+    "published": "2026-12-12T17:27Z"
+  },
+  {
+    "url": "https://joeb.bearblog.dev/advanced-fighting-fantasy-the-bowels-of-blacksand/",
+    "title": "Advanced Fighting Fantasy -- The Bowels of Blacksand",
+    "author": "https://joeb.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T18:00:51.283Z",
+    "published": "2026-12-12T17:26Z"
+  },
+  {
+    "url": "https://joshgriffiths.site/the-best-movies-i-watched-in-2026/",
+    "title": "The Best Movies I Watched in 2026",
+    "author": "https://joshgriffiths.site",
+    "toasts": 2,
+    "first_seen": "2026-12-12T18:00:51.283Z",
+    "last_updated": "2026-12-12T18:00:51.283Z",
+    "published": "2026-12-12T17:16Z"
   }
 ]
