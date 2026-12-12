@@ -3,9 +3,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/i-miss-writing-letters/",
     "title": "I Miss Writing Letters",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-12T01:00:51.206Z",
-    "last_updated": "2026-12-12T07:00:51.195Z",
+    "last_updated": "2026-12-12T11:00:51.297Z",
     "published": "2026-12-12T00:35Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://jackcuthbert.dev/blog/why-are-most-free-meditation-timers-bad/",
     "title": "Why are most free meditation timers bad?",
     "author": "https://jackcuthbert.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-12T07:00:51.195Z",
-    "last_updated": "2026-12-12T07:00:51.195Z",
+    "last_updated": "2026-12-12T11:00:51.297Z",
     "published": "2026-12-12T05:05Z"
   },
   {
@@ -147,9 +147,36 @@
     "url": "https://blog.lauramichet.com/recently-visited-everywhere/",
     "title": "Recently visited Everywhere",
     "author": "https://blog.lauramichet.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-12T10:00:51.198Z",
-    "last_updated": "2026-12-12T10:00:51.198Z",
+    "last_updated": "2026-12-12T11:00:51.297Z",
     "published": "2026-12-12T07:41Z"
+  },
+  {
+    "url": "https://thecultofbetter.com/marcus-aurelius-never-mentioned-5am-weve-fixed-this-oversight/",
+    "title": "Marcus Aurelius Never Mentioned 5AM. We've Fixed This Oversight",
+    "author": "https://thecultofbetter.com",
+    "toasts": 5,
+    "first_seen": "2026-12-12T11:00:51.297Z",
+    "last_updated": "2026-12-12T11:00:51.297Z",
+    "published": "2026-12-12T10:52Z"
+  },
+  {
+    "url": "https://moonwriting.blog/should-we-separate-work-from-its-makers/",
+    "title": "Should we separate work from its makers?",
+    "author": "https://moonwriting.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-12T11:00:51.297Z",
+    "last_updated": "2026-12-12T11:00:51.297Z",
+    "published": "2026-12-12T10:25Z"
+  },
+  {
+    "url": "https://ivikrant.net/i-see-a-lot-of-lego-now/",
+    "title": "I see a lot of Lego now",
+    "author": "https://ivikrant.net",
+    "toasts": 2,
+    "first_seen": "2026-12-12T11:00:51.297Z",
+    "last_updated": "2026-12-12T11:00:51.297Z",
+    "published": "2026-12-12T09:49Z"
   }
 ]
