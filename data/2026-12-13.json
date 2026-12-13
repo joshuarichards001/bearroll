@@ -84,9 +84,9 @@
     "url": "https://smallsustainablenotes.bearblog.dev/thefeedproblem/",
     "title": "the feed problem",
     "author": "https://smallsustainablenotes.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-13T06:00:51.201Z",
-    "last_updated": "2026-12-13T06:00:51.201Z",
+    "last_updated": "2026-12-13T07:00:51.168Z",
     "published": "2026-12-13T05:09Z"
   },
   {
@@ -97,5 +97,14 @@
     "first_seen": "2026-12-13T06:00:51.201Z",
     "last_updated": "2026-12-13T06:00:51.201Z",
     "published": "2026-12-13T02:22Z"
+  },
+  {
+    "url": "https://pebbleocean.bearblog.dev/integrity-moral-complexity/",
+    "title": "integrity, moral complexity...",
+    "author": "https://pebbleocean.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T07:00:51.168Z",
+    "last_updated": "2026-12-13T07:00:51.168Z",
+    "published": "2026-12-13T06:23Z"
   }
 ]
