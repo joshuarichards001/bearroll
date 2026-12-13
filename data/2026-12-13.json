@@ -3,9 +3,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/an-unintentional-observer-of-internet-trends/",
     "title": "An Unintentional Observer of Internet Trends",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 22,
+    "toasts": 23,
     "first_seen": "2026-12-13T02:00:51.233Z",
-    "last_updated": "2026-12-13T18:00:51.261Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
     "published": "2026-12-13T01:49Z"
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://nburchett.com/two-hander/",
     "title": "Two-Hander",
     "author": "https://nburchett.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-13T04:00:51.276Z",
-    "last_updated": "2026-12-13T06:00:51.201Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
     "published": "2026-12-13T03:21Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://robertbirming.com/a-quiet-farewell/",
     "title": "A quiet farewell",
     "author": "https://robertbirming.com",
-    "toasts": 28,
+    "toasts": 34,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-13T19:00:51.242Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
     "published": "2026-12-13T07:04Z"
   },
   {
@@ -264,18 +264,18 @@
     "url": "https://rnotte.art/we-all-love-themes-right/",
     "title": "we all love themes, right?",
     "author": "https://rnotte.art",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-13T11:00:51.406Z",
-    "last_updated": "2026-12-13T13:00:51.434Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
     "published": "2026-12-13T06:27Z"
   },
   {
     "url": "https://mgx.bearblog.dev/how-the-astrohonk-game-soundtrack-is-made/",
     "title": "How the Astrohonk game soundtrack is made",
     "author": "https://mgx.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-13T12:00:51.248Z",
-    "last_updated": "2026-12-13T17:00:51.329Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
     "published": "2026-12-13T11:26Z"
   },
   {
@@ -498,9 +498,9 @@
     "url": "https://vinceblog.net/first-beariversary/",
     "title": "First Beariversary!",
     "author": "https://vinceblog.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-13T18:00:51.261Z",
-    "last_updated": "2026-12-13T19:00:51.242Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
     "published": "2026-12-13T16:08Z"
   },
   {
@@ -525,9 +525,9 @@
     "url": "https://zwaluw.bearblog.dev/a-horse-shoe-crab/",
     "title": "A Horse Shoe Crab",
     "author": "https://zwaluw.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-13T19:00:51.242Z",
-    "last_updated": "2026-12-13T19:00:51.242Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
     "published": "2026-12-13T18:32Z"
   },
   {
@@ -547,5 +547,50 @@
     "first_seen": "2026-12-13T19:00:51.242Z",
     "last_updated": "2026-12-13T19:00:51.242Z",
     "published": "2026-12-13T17:50Z"
+  },
+  {
+    "url": "https://ghrelin.bearblog.dev/111-kg/",
+    "title": "111 kg",
+    "author": "https://ghrelin.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T20:00:51.359Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
+    "published": "2026-12-13T19:51Z"
+  },
+  {
+    "url": "https://joshgriffiths.site/the-best-games-i-played-in-2026/",
+    "title": "The Best Games I Played in 2026",
+    "author": "https://joshgriffiths.site",
+    "toasts": 2,
+    "first_seen": "2026-12-13T20:00:51.359Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
+    "published": "2026-12-13T19:35Z"
+  },
+  {
+    "url": "https://thankyoufor.bearblog.dev/family/",
+    "title": "Family",
+    "author": "https://thankyoufor.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T20:00:51.359Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
+    "published": "2026-12-13T18:59Z"
+  },
+  {
+    "url": "https://humanx.bearblog.dev/dirty-woman/",
+    "title": "bear",
+    "author": "https://humanx.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T20:00:51.359Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
+    "published": "2026-12-13T18:13Z"
+  },
+  {
+    "url": "https://maythecliche.bearblog.dev/a-year-of-reading-across-canada/",
+    "title": "A Year of Reading Across Canada",
+    "author": "https://maythecliche.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T20:00:51.359Z",
+    "last_updated": "2026-12-13T20:00:51.359Z",
+    "published": "2026-12-13T16:56Z"
   }
 ]
