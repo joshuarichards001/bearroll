@@ -66,9 +66,9 @@
     "url": "https://rhama.bearblog.dev/orgulho-e-muito-preconceito-do-publico-uma-analise-da-nova-serie-da-netflix/",
     "title": "orgulho e (muito) preconceito: uma análise da nova série da netflix",
     "author": "https://rhama.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-13T05:00:51.258Z",
-    "last_updated": "2026-12-13T05:00:51.258Z",
+    "last_updated": "2026-12-13T12:00:51.248Z",
     "published": "2026-12-13T03:38Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://robertbirming.com/a-quiet-farewell/",
     "title": "A quiet farewell",
     "author": "https://robertbirming.com",
-    "toasts": 15,
+    "toasts": 18,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-13T12:00:51.248Z",
     "published": "2026-12-13T07:04Z"
   },
   {
@@ -268,5 +268,41 @@
     "first_seen": "2026-12-13T11:00:51.406Z",
     "last_updated": "2026-12-13T11:00:51.406Z",
     "published": "2026-12-13T06:27Z"
+  },
+  {
+    "url": "https://mgx.bearblog.dev/how-the-astrohonk-game-soundtrack-is-made/",
+    "title": "How the Astrohonk game soundtrack is made",
+    "author": "https://mgx.bearblog.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-13T12:00:51.248Z",
+    "last_updated": "2026-12-13T12:00:51.248Z",
+    "published": "2026-12-13T11:26Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261213/",
+    "title": "大众点评新等级解读",
+    "author": "https://blog.solazy.me",
+    "toasts": 2,
+    "first_seen": "2026-12-13T12:00:51.248Z",
+    "last_updated": "2026-12-13T12:00:51.248Z",
+    "published": "2026-12-13T11:00Z"
+  },
+  {
+    "url": "https://readingrecluse.bearblog.dev/good-morning-good-night-and-see-you-tomorrow-volume-1-by-moka-onmae/",
+    "title": "\"Good Morning, Good Night, and See You Tomorrow.\" (volume 1) by Moka Onmae",
+    "author": "https://readingrecluse.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T12:00:51.248Z",
+    "last_updated": "2026-12-13T12:00:51.248Z",
+    "published": "2026-12-13T10:14Z"
+  },
+  {
+    "url": "https://heyimbriel.bearblog.dev/blogmas-dia-12-2026/",
+    "title": "Blogmas dia 12: Minha cama ficou rosa.",
+    "author": "https://heyimbriel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T12:00:51.248Z",
+    "last_updated": "2026-12-13T12:00:51.248Z",
+    "published": "2026-12-13T02:59Z"
   }
 ]
