@@ -255,9 +255,9 @@
     "url": "https://saigonsam.com/my-week-as-a-tesco-employee-in-scotland/",
     "title": "My Week as a Tesco Employee in Scotland",
     "author": "https://saigonsam.com",
-    "toasts": 19,
+    "toasts": 20,
     "first_seen": "2026-12-12T16:00:51.232Z",
-    "last_updated": "2026-12-13T01:00:51.264Z",
+    "last_updated": "2026-12-13T03:00:51.321Z",
     "published": "2026-12-12T14:51Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://secondsteep.bearblog.dev/wish-dressed-as-a-question/",
     "title": "A Wish Dressed as a Question",
     "author": "https://secondsteep.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-12T16:00:51.232Z",
-    "last_updated": "2026-12-12T16:00:51.232Z",
+    "last_updated": "2026-12-13T03:00:51.321Z",
     "published": "2026-12-12T15:20Z"
   },
   {
@@ -291,9 +291,9 @@
     "url": "https://maythecliche.bearblog.dev/do-you-have-to-remember-what-you-read/",
     "title": "Do You Have to Remember What You Read?",
     "author": "https://maythecliche.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-12T16:00:51.232Z",
-    "last_updated": "2026-12-12T17:00:51.220Z",
+    "last_updated": "2026-12-13T03:00:51.321Z",
     "published": "2026-12-12T15:24Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://jetgirl.art/fine-lets-try-to-make-a-netbook/",
     "title": "Fine, let's try to make a netbook...",
     "author": "https://jetgirl.art",
-    "toasts": 48,
+    "toasts": 49,
     "first_seen": "2026-12-12T17:00:51.220Z",
-    "last_updated": "2026-12-13T02:00:51.233Z",
+    "last_updated": "2026-12-13T03:00:51.321Z",
     "published": "2026-12-12T16:01Z"
   },
   {
@@ -507,9 +507,9 @@
     "url": "https://togm.bearblog.dev/my-world-imploded/",
     "title": "My World Imploded",
     "author": "https://togm.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-13T01:00:51.264Z",
-    "last_updated": "2026-12-13T02:00:51.233Z",
+    "last_updated": "2026-12-13T03:00:51.321Z",
     "published": "2026-12-12T23:55Z"
   },
   {
@@ -556,5 +556,23 @@
     "first_seen": "2026-12-13T02:00:51.233Z",
     "last_updated": "2026-12-13T02:00:51.233Z",
     "published": "2026-12-12T15:14Z"
+  },
+  {
+    "url": "https://jeffdelp.bearblog.dev/peace-quiet-and-lawn-mowing/",
+    "title": "peace, quiet, and lawn mowing",
+    "author": "https://jeffdelp.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T03:00:51.321Z",
+    "last_updated": "2026-12-13T03:00:51.321Z",
+    "published": "2026-12-12T23:16Z"
+  },
+  {
+    "url": "https://readingrecluse.bearblog.dev/my-dreadful-body-by-egana-djabbarova/",
+    "title": "\"My Dreadful Body\" by Egana Djabbarova",
+    "author": "https://readingrecluse.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T03:00:51.321Z",
+    "last_updated": "2026-12-13T03:00:51.321Z",
+    "published": "2026-12-12T17:57Z"
   }
 ]
