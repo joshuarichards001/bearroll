@@ -111,27 +111,27 @@
     "url": "https://robertbirming.com/a-quiet-farewell/",
     "title": "A quiet farewell",
     "author": "https://robertbirming.com",
-    "toasts": 9,
+    "toasts": 15,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-13T10:00:51.295Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
     "published": "2026-12-13T07:04Z"
   },
   {
     "url": "https://annoflo.net/the-first-snow/",
     "title": "The First Snow",
     "author": "https://annoflo.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-13T09:00:51.310Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
     "published": "2026-12-13T07:36Z"
   },
   {
     "url": "https://www.toadwanderings.com/a-running-commentary-on-paradise-lost-intro-book-one/",
     "title": "A RUNNING COMMENTARY ON “PARADISE LOST”: INTRO & BOOK ONE",
     "author": "https://www.toadwanderings.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-13T09:00:51.310Z",
-    "last_updated": "2026-12-13T09:00:51.310Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
     "published": "2026-12-13T08:57Z"
   },
   {
@@ -205,5 +205,68 @@
     "first_seen": "2026-12-13T10:00:51.295Z",
     "last_updated": "2026-12-13T10:00:51.295Z",
     "published": "2026-12-13T05:30Z"
+  },
+  {
+    "url": "https://annoflo.net/r-hgcb/",
+    "title": "Recipe: Honey Garlic Chicken with Broccoli",
+    "author": "https://annoflo.net",
+    "toasts": 3,
+    "first_seen": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
+    "published": "2026-12-13T10:40Z"
+  },
+  {
+    "url": "https://actualspine.com/near-the-end-of-2026/",
+    "title": "Near the End of 2026",
+    "author": "https://actualspine.com",
+    "toasts": 3,
+    "first_seen": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
+    "published": "2026-12-13T10:22Z"
+  },
+  {
+    "url": "https://www.eremosuk.com/all-shall-be-well-15th-day-of-advent/",
+    "title": "all shall be well - 15th day of advent",
+    "author": "https://www.eremosuk.com",
+    "toasts": 2,
+    "first_seen": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
+    "published": "2026-12-13T10:26Z"
+  },
+  {
+    "url": "https://73pctgeek.com/weekly-links-26-50/",
+    "title": "Weekly Links 26-50",
+    "author": "https://73pctgeek.com",
+    "toasts": 2,
+    "first_seen": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
+    "published": "2026-12-13T09:22Z"
+  },
+  {
+    "url": "https://73pctgeek.com/1078/",
+    "title": "1078",
+    "author": "https://73pctgeek.com",
+    "toasts": 2,
+    "first_seen": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
+    "published": "2026-12-13T09:06Z"
+  },
+  {
+    "url": "https://fan.bearblog.dev/i-miss-her/",
+    "title": "i miss her",
+    "author": "https://fan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
+    "published": "2026-12-13T07:41Z"
+  },
+  {
+    "url": "https://rnotte.art/we-all-love-themes-right/",
+    "title": "we all love themes, right?",
+    "author": "https://rnotte.art",
+    "toasts": 2,
+    "first_seen": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-13T11:00:51.406Z",
+    "published": "2026-12-13T06:27Z"
   }
 ]
