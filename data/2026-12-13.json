@@ -21,9 +21,9 @@
     "url": "https://widdershins.verja.net/re-drawing-a-line-on-ai/",
     "title": "RE: Drawing a line on AI",
     "author": "https://widdershins.verja.net",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-13T03:00:51.321Z",
-    "last_updated": "2026-12-13T16:00:51.333Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
     "published": "2026-12-13T01:49Z"
   },
   {
@@ -84,9 +84,9 @@
     "url": "https://smallsustainablenotes.bearblog.dev/thefeedproblem/",
     "title": "the feed problem",
     "author": "https://smallsustainablenotes.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-13T06:00:51.201Z",
-    "last_updated": "2026-12-13T18:00:51.261Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
     "published": "2026-12-13T05:09Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://robertbirming.com/a-quiet-farewell/",
     "title": "A quiet farewell",
     "author": "https://robertbirming.com",
-    "toasts": 27,
+    "toasts": 28,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-13T18:00:51.261Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
     "published": "2026-12-13T07:04Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://saigonsam.com/my-web-was-already-small/",
     "title": "My Web Was Already Small",
     "author": "https://saigonsam.com",
-    "toasts": 7,
+    "toasts": 11,
     "first_seen": "2026-12-13T16:00:51.333Z",
-    "last_updated": "2026-12-13T18:00:51.261Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
     "published": "2026-12-13T15:36Z"
   },
   {
@@ -498,9 +498,9 @@
     "url": "https://vinceblog.net/first-beariversary/",
     "title": "First Beariversary!",
     "author": "https://vinceblog.net",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-13T18:00:51.261Z",
-    "last_updated": "2026-12-13T18:00:51.261Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
     "published": "2026-12-13T16:08Z"
   },
   {
@@ -516,9 +516,36 @@
     "url": "https://lance.bearblog.dev/happily-waiting-for-the-benefits-of-ai-cause-im-sure-not-seeing-them-today/",
     "title": "Happily waiting for the benefits of AI. Cause I'm sure not seeing them today.",
     "author": "https://lance.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-13T18:00:51.261Z",
-    "last_updated": "2026-12-13T18:00:51.261Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
     "published": "2026-12-13T17:12Z"
+  },
+  {
+    "url": "https://zwaluw.bearblog.dev/a-horse-shoe-crab/",
+    "title": "A Horse Shoe Crab",
+    "author": "https://zwaluw.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-13T19:00:51.242Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
+    "published": "2026-12-13T18:32Z"
+  },
+  {
+    "url": "https://householderkarl.com/causation-not-judgment/",
+    "title": "Causation, Not Judgment",
+    "author": "https://householderkarl.com",
+    "toasts": 2,
+    "first_seen": "2026-12-13T19:00:51.242Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
+    "published": "2026-12-13T18:08Z"
+  },
+  {
+    "url": "https://musing.ispretty.fyi/blog/chicago-is-nice/",
+    "title": "Chicago is nice",
+    "author": "https://musing.ispretty.fyi",
+    "toasts": 2,
+    "first_seen": "2026-12-13T19:00:51.242Z",
+    "last_updated": "2026-12-13T19:00:51.242Z",
+    "published": "2026-12-13T17:50Z"
   }
 ]
