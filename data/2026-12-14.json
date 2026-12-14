@@ -48,9 +48,27 @@
     "url": "https://chronosaur.us/early-days-and-email-pen-pals/",
     "title": "early days and email pen pals.",
     "author": "https://chronosaur.us",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-14T03:00:51.372Z",
-    "last_updated": "2026-12-14T03:00:51.372Z",
+    "last_updated": "2026-12-14T04:00:51.308Z",
     "published": "2026-12-14T01:08Z"
+  },
+  {
+    "url": "https://brackish-draught.bearblog.dev/reverse-resource-dice/",
+    "title": "Reverse Resource Dice",
+    "author": "https://brackish-draught.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T04:00:51.308Z",
+    "last_updated": "2026-12-14T04:00:51.308Z",
+    "published": "2026-12-14T03:35Z"
+  },
+  {
+    "url": "https://themustyattic.bearblog.dev/earthquake-in-gansu/",
+    "title": "Earthquake in Gansu",
+    "author": "https://themustyattic.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T04:00:51.308Z",
+    "last_updated": "2026-12-14T04:00:51.308Z",
+    "published": "2026-12-14T02:54Z"
   }
 ]
