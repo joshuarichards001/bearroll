@@ -318,9 +318,9 @@
     "url": "https://bommyknocker.bearblog.dev/retirement-xp/",
     "title": "Retirement XP",
     "author": "https://bommyknocker.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-14T12:00:51.448Z",
-    "last_updated": "2026-12-14T13:00:51.268Z",
+    "last_updated": "2026-12-14T14:00:51.301Z",
     "published": "2026-12-14T10:43Z"
   },
   {
@@ -363,27 +363,27 @@
     "url": "https://th.blog.br/faca-isso-antes-que-seja-tarde-demais/",
     "title": "faça isso antes que seja tarde demais",
     "author": "https://th.blog.br",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-14T13:00:51.268Z",
-    "last_updated": "2026-12-14T13:00:51.268Z",
+    "last_updated": "2026-12-14T14:00:51.301Z",
     "published": "2026-12-14T12:28Z"
   },
   {
     "url": "https://widdershins.verja.net/re-re-software-is-not-a-moral-contract/",
     "title": "RE: re: software is not a moral contract",
     "author": "https://widdershins.verja.net",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-14T13:00:51.268Z",
-    "last_updated": "2026-12-14T13:00:51.268Z",
+    "last_updated": "2026-12-14T14:00:51.301Z",
     "published": "2026-12-14T13:00Z"
   },
   {
     "url": "https://afarshadblog.bearblog.dev/september-december-recap/",
     "title": "September - December Recap",
     "author": "https://afarshadblog.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T13:00:51.268Z",
-    "last_updated": "2026-12-14T13:00:51.268Z",
+    "last_updated": "2026-12-14T14:00:51.301Z",
     "published": "2026-12-14T12:40Z"
   },
   {
@@ -394,5 +394,23 @@
     "first_seen": "2026-12-14T13:00:51.268Z",
     "last_updated": "2026-12-14T13:00:51.268Z",
     "published": "2026-12-14T11:06Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/diario-14-de-dezembro/",
+    "title": "Diário (14 de dezembro)",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-14T14:00:51.301Z",
+    "last_updated": "2026-12-14T14:00:51.301Z",
+    "published": "2026-12-14T12:41Z"
+  },
+  {
+    "url": "https://serinkaya.fyi/the-story-of-our-house-brands/",
+    "title": "The Story of Two House Brands",
+    "author": "https://serinkaya.fyi",
+    "toasts": 2,
+    "first_seen": "2026-12-14T14:00:51.301Z",
+    "last_updated": "2026-12-14T14:00:51.301Z",
+    "published": "2026-12-14T13:22Z"
   }
 ]
