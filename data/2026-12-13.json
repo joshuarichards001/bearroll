@@ -84,9 +84,9 @@
     "url": "https://smallsustainablenotes.bearblog.dev/thefeedproblem/",
     "title": "the feed problem",
     "author": "https://smallsustainablenotes.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-13T06:00:51.201Z",
-    "last_updated": "2026-12-14T03:00:51.372Z",
+    "last_updated": "2026-12-14T08:00:51.337Z",
     "published": "2026-12-13T05:09Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://robertbirming.com/a-quiet-farewell/",
     "title": "A quiet farewell",
     "author": "https://robertbirming.com",
-    "toasts": 47,
+    "toasts": 48,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-14T07:00:51.297Z",
+    "last_updated": "2026-12-14T08:00:51.337Z",
     "published": "2026-12-13T07:04Z"
   },
   {
@@ -516,9 +516,9 @@
     "url": "https://lance.bearblog.dev/happily-waiting-for-the-benefits-of-ai-cause-im-sure-not-seeing-them-today/",
     "title": "Happily waiting for the benefits of AI. Cause I'm sure not seeing them today.",
     "author": "https://lance.bearblog.dev",
-    "toasts": 12,
+    "toasts": 14,
     "first_seen": "2026-12-13T18:00:51.261Z",
-    "last_updated": "2026-12-14T03:00:51.372Z",
+    "last_updated": "2026-12-14T08:00:51.337Z",
     "published": "2026-12-13T17:12Z"
   },
   {
@@ -624,9 +624,9 @@
     "url": "https://blog.avas.space/software-moral-contract-reply/",
     "title": "re: software is not a moral contract",
     "author": "https://blog.avas.space",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-13T22:00:51.223Z",
-    "last_updated": "2026-12-14T07:00:51.297Z",
+    "last_updated": "2026-12-14T08:00:51.337Z",
     "published": "2026-12-13T21:53Z"
   },
   {
@@ -781,5 +781,14 @@
     "first_seen": "2026-12-14T03:00:51.372Z",
     "last_updated": "2026-12-14T03:00:51.372Z",
     "published": "2026-12-13T22:43Z"
+  },
+  {
+    "url": "https://barrel.bearblog.dev/acceptance/",
+    "title": "Acceptance",
+    "author": "https://barrel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T08:00:51.337Z",
+    "last_updated": "2026-12-14T08:00:51.337Z",
+    "published": "2026-12-13T23:04Z"
   }
 ]
