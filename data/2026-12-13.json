@@ -66,9 +66,9 @@
     "url": "https://rhama.bearblog.dev/orgulho-e-muito-preconceito-do-publico-uma-analise-da-nova-serie-da-netflix/",
     "title": "orgulho e (muito) preconceito: uma análise da nova série da netflix",
     "author": "https://rhama.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-13T05:00:51.258Z",
-    "last_updated": "2026-12-13T23:00:51.243Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
     "published": "2026-12-13T03:38Z"
   },
   {
@@ -111,18 +111,18 @@
     "url": "https://robertbirming.com/a-quiet-farewell/",
     "title": "A quiet farewell",
     "author": "https://robertbirming.com",
-    "toasts": 38,
+    "toasts": 39,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-13T23:00:51.243Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
     "published": "2026-12-13T07:04Z"
   },
   {
     "url": "https://annoflo.net/the-first-snow/",
     "title": "The First Snow",
     "author": "https://annoflo.net",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-13T11:00:51.406Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
     "published": "2026-12-13T07:36Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://rnotte.art/we-all-love-themes-right/",
     "title": "we all love themes, right?",
     "author": "https://rnotte.art",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-13T11:00:51.406Z",
-    "last_updated": "2026-12-13T22:00:51.223Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
     "published": "2026-12-13T06:27Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://saigonsam.com/my-web-was-already-small/",
     "title": "My Web Was Already Small",
     "author": "https://saigonsam.com",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-13T16:00:51.333Z",
-    "last_updated": "2026-12-13T22:00:51.223Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
     "published": "2026-12-13T15:36Z"
   },
   {
@@ -613,11 +613,11 @@
   },
   {
     "url": "https://edmonddantes.ca/the-gospel-according-to-me/",
-    "title": "The “Gospel” according to me",
+    "title": "The “gospel” according to me",
     "author": "https://edmonddantes.ca",
     "toasts": 5,
     "first_seen": "2026-12-13T22:00:51.223Z",
-    "last_updated": "2026-12-13T22:00:51.223Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
     "published": "2026-12-13T21:43Z"
   },
   {
@@ -709,5 +709,32 @@
     "first_seen": "2026-12-13T23:00:51.243Z",
     "last_updated": "2026-12-13T23:00:51.243Z",
     "published": "2026-12-13T15:59Z"
+  },
+  {
+    "url": "https://zwieblein.bearblog.dev/infinite-questions-in-the-offing/",
+    "title": "Infinite Questions in the Offing",
+    "author": "https://zwieblein.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-14T00:00:51.450Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
+    "published": "2026-12-13T23:21Z"
+  },
+  {
+    "url": "https://diels-daydreams.bearblog.dev/i-thought-i-wasnt-among-the-70-of-women/",
+    "title": "I thought I wasn't among the 70% of women...",
+    "author": "https://diels-daydreams.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T00:00:51.450Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
+    "published": "2026-12-13T22:15Z"
+  },
+  {
+    "url": "https://mugofacorns.bearblog.dev/fallers-and-risers/",
+    "title": "Fallers and Risers",
+    "author": "https://mugofacorns.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T00:00:51.450Z",
+    "last_updated": "2026-12-14T00:00:51.450Z",
+    "published": "2026-12-13T19:12Z"
   }
 ]
