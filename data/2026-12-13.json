@@ -381,9 +381,9 @@
     "url": "https://at-the-cafe.bearblog.dev/arrival-in-belgrade/",
     "title": "Arrival in Belgrade",
     "author": "https://at-the-cafe.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-13T15:00:51.313Z",
-    "last_updated": "2026-12-14T07:00:51.297Z",
+    "last_updated": "2026-12-14T09:00:51.265Z",
     "published": "2026-12-13T14:42Z"
   },
   {
@@ -624,9 +624,9 @@
     "url": "https://blog.avas.space/software-moral-contract-reply/",
     "title": "re: software is not a moral contract",
     "author": "https://blog.avas.space",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-13T22:00:51.223Z",
-    "last_updated": "2026-12-14T08:00:51.337Z",
+    "last_updated": "2026-12-14T09:00:51.265Z",
     "published": "2026-12-13T21:53Z"
   },
   {
@@ -790,5 +790,14 @@
     "first_seen": "2026-12-14T08:00:51.337Z",
     "last_updated": "2026-12-14T08:00:51.337Z",
     "published": "2026-12-13T23:04Z"
+  },
+  {
+    "url": "https://blog.avas.space/health-resentment/",
+    "title": "therapy and punching god in the face",
+    "author": "https://blog.avas.space",
+    "toasts": 5,
+    "first_seen": "2026-12-14T09:00:51.265Z",
+    "last_updated": "2026-12-14T09:00:51.265Z",
+    "published": "2026-12-13T18:17Z"
   }
 ]
