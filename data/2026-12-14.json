@@ -12,18 +12,18 @@
     "url": "https://deelogs.bearblog.dev/cure-loneliness/",
     "title": "A cure to loneliness is being a part of more than one group",
     "author": "https://deelogs.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-14T01:00:51.233Z",
-    "last_updated": "2026-12-14T05:00:51.271Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
     "published": "2026-12-14T00:08Z"
   },
   {
     "url": "https://cultnorthwest.com/streetwise/",
     "title": "Streets of The Lost: The Streetwise Documentary",
     "author": "https://cultnorthwest.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-14T02:00:51.175Z",
-    "last_updated": "2026-12-14T05:00:51.271Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
     "published": "2026-12-14T01:56Z"
   },
   {
@@ -48,18 +48,18 @@
     "url": "https://chronosaur.us/early-days-and-email-pen-pals/",
     "title": "early days and email pen pals.",
     "author": "https://chronosaur.us",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-14T03:00:51.372Z",
-    "last_updated": "2026-12-14T06:00:51.190Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
     "published": "2026-12-14T01:08Z"
   },
   {
     "url": "https://brackish-draught.bearblog.dev/reverse-resource-dice/",
     "title": "Reverse Resource Dice",
     "author": "https://brackish-draught.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T04:00:51.308Z",
-    "last_updated": "2026-12-14T04:00:51.308Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
     "published": "2026-12-14T03:35Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://ambers.blog/a-short-comic-on-my-thoughts-on-ai/",
     "title": "A short comic on my thoughts on AI.",
     "author": "https://ambers.blog",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T06:00:51.190Z",
-    "last_updated": "2026-12-14T06:00:51.190Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
     "published": "2026-12-14T05:24Z"
   },
   {
@@ -129,9 +129,36 @@
     "url": "https://thecultofme.bearblog.dev/bismillah-bitches-basslines/",
     "title": "Bismillah, bitches & basslines",
     "author": "https://thecultofme.bearblog.dev",
-    "toasts": 2,
+    "toasts": 6,
     "first_seen": "2026-12-14T06:00:51.190Z",
-    "last_updated": "2026-12-14T06:00:51.190Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
     "published": "2026-12-14T01:07Z"
+  },
+  {
+    "url": "https://notes.seantaylor.work/just-a-reflector/",
+    "title": "It's Just A Reflector",
+    "author": "https://notes.seantaylor.work",
+    "toasts": 2,
+    "first_seen": "2026-12-14T07:00:51.297Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
+    "published": "2026-12-14T06:00Z"
+  },
+  {
+    "url": "https://midwest.best/week-11-recapweek-12-preview/",
+    "title": "Week 11 Recap/Week 12 Preview",
+    "author": "https://midwest.best",
+    "toasts": 2,
+    "first_seen": "2026-12-14T07:00:51.297Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
+    "published": "2026-12-14T06:01Z"
+  },
+  {
+    "url": "https://fuwa.pet/hamy/",
+    "title": "hamy",
+    "author": "https://fuwa.pet",
+    "toasts": 2,
+    "first_seen": "2026-12-14T07:00:51.297Z",
+    "last_updated": "2026-12-14T07:00:51.297Z",
+    "published": "2026-12-14T02:44Z"
   }
 ]
