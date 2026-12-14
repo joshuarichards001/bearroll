@@ -165,9 +165,9 @@
     "url": "https://calogerobonasia.it/la-terza-molecola/",
     "title": "La terza molecola",
     "author": "https://calogerobonasia.it",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-14T08:00:51.337Z",
-    "last_updated": "2026-12-14T08:00:51.337Z",
+    "last_updated": "2026-12-14T12:00:51.448Z",
     "published": "2026-12-14T07:23Z"
   },
   {
@@ -273,18 +273,18 @@
     "url": "https://serinkaya.fyi/ratzo-a-papier-mache-mask/",
     "title": "Ratzo // A Papier-mâché Mask",
     "author": "https://serinkaya.fyi",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T11:00:51.507Z",
-    "last_updated": "2026-12-14T11:00:51.507Z",
+    "last_updated": "2026-12-14T12:00:51.448Z",
     "published": "2026-12-14T10:36Z"
   },
   {
     "url": "https://inleminati.com/dr-strangelove-and-ai/",
     "title": "나는 어떻게 걱정을 멈추고 AI를 사랑하게 될 것 같은가?",
     "author": "https://inleminati.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T11:00:51.507Z",
-    "last_updated": "2026-12-14T11:00:51.507Z",
+    "last_updated": "2026-12-14T12:00:51.448Z",
     "published": "2026-12-14T10:15Z"
   },
   {
@@ -304,5 +304,50 @@
     "first_seen": "2026-12-14T11:00:51.507Z",
     "last_updated": "2026-12-14T11:00:51.507Z",
     "published": "2026-12-14T07:34Z"
+  },
+  {
+    "url": "https://pujdeto.bearblog.dev/artoteky-v-cr/",
+    "title": "Artotéky v ČR - veřejné půjčovny obrazů",
+    "author": "https://pujdeto.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T12:00:51.448Z",
+    "last_updated": "2026-12-14T12:00:51.448Z",
+    "published": "2026-12-14T11:49Z"
+  },
+  {
+    "url": "https://bommyknocker.bearblog.dev/retirement-xp/",
+    "title": "Retirement XP",
+    "author": "https://bommyknocker.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T12:00:51.448Z",
+    "last_updated": "2026-12-14T12:00:51.448Z",
+    "published": "2026-12-14T10:43Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/snoopy-screensavers-now-with-audio/",
+    "title": "Snoopy Screensavers, Now With Audio",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T12:00:51.448Z",
+    "last_updated": "2026-12-14T12:00:51.448Z",
+    "published": "2026-12-14T08:54Z"
+  },
+  {
+    "url": "https://contentcontext.bearblog.dev/my-cat-is-suspiciously-good-at-user-research/",
+    "title": "My cat is suspiciously good at user research",
+    "author": "https://contentcontext.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T12:00:51.448Z",
+    "last_updated": "2026-12-14T12:00:51.448Z",
+    "published": "2026-12-14T08:46Z"
+  },
+  {
+    "url": "https://sekar.web.id/siapa-aku-tanpa-lewat-layarmu/",
+    "title": "siapa aku tanpa lewat layarmu",
+    "author": "https://sekar.web.id",
+    "toasts": 2,
+    "first_seen": "2026-12-14T12:00:51.448Z",
+    "last_updated": "2026-12-14T12:00:51.448Z",
+    "published": "2026-12-14T03:09Z"
   }
 ]
