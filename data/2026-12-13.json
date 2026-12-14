@@ -111,9 +111,9 @@
     "url": "https://robertbirming.com/a-quiet-farewell/",
     "title": "A quiet farewell",
     "author": "https://robertbirming.com",
-    "toasts": 39,
+    "toasts": 40,
     "first_seen": "2026-12-13T08:00:51.184Z",
-    "last_updated": "2026-12-14T00:00:51.450Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
     "published": "2026-12-13T07:04Z"
   },
   {
@@ -354,18 +354,18 @@
     "url": "https://semdominio.bearblog.dev/semmy-awards-2026-indicados-na-categoria-serie-do-ano/",
     "title": "Semmy Awards 2026: indicados na categoria “Série do ano”",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-13T14:00:51.232Z",
-    "last_updated": "2026-12-13T14:00:51.232Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
     "published": "2026-12-13T13:00Z"
   },
   {
     "url": "https://blog.lauramichet.com/stocking-party/",
     "title": "Stocking party",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-13T14:00:51.232Z",
-    "last_updated": "2026-12-13T17:00:51.329Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
     "published": "2026-12-13T07:10Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://saigonsam.com/my-web-was-already-small/",
     "title": "My Web Was Already Small",
     "author": "https://saigonsam.com",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-13T16:00:51.333Z",
-    "last_updated": "2026-12-14T00:00:51.450Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
     "published": "2026-12-13T15:36Z"
   },
   {
@@ -516,9 +516,9 @@
     "url": "https://lance.bearblog.dev/happily-waiting-for-the-benefits-of-ai-cause-im-sure-not-seeing-them-today/",
     "title": "Happily waiting for the benefits of AI. Cause I'm sure not seeing them today.",
     "author": "https://lance.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-13T18:00:51.261Z",
-    "last_updated": "2026-12-13T23:00:51.243Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
     "published": "2026-12-13T17:12Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://edmonddantes.ca/the-gospel-according-to-me/",
     "title": "The “gospel” according to me",
     "author": "https://edmonddantes.ca",
-    "toasts": 5,
+    "toasts": 8,
     "first_seen": "2026-12-13T22:00:51.223Z",
-    "last_updated": "2026-12-14T00:00:51.450Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
     "published": "2026-12-13T21:43Z"
   },
   {
@@ -736,5 +736,32 @@
     "first_seen": "2026-12-14T00:00:51.450Z",
     "last_updated": "2026-12-14T00:00:51.450Z",
     "published": "2026-12-13T19:12Z"
+  },
+  {
+    "url": "https://miasmagicalplace.com/first-entry/",
+    "title": "First entry",
+    "author": "https://miasmagicalplace.com",
+    "toasts": 2,
+    "first_seen": "2026-12-14T01:00:51.233Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
+    "published": "2026-12-13T23:46Z"
+  },
+  {
+    "url": "https://thecherrynotesdev.bearblog.dev/psa/",
+    "title": "PSA",
+    "author": "https://thecherrynotesdev.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T01:00:51.233Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
+    "published": "2026-12-13T22:51Z"
+  },
+  {
+    "url": "https://togm.bearblog.dev/pennys-bird-we-found-wonder-amidst-the-grief/",
+    "title": "Penny's Bird - We Found Wonder Amidst the Grief",
+    "author": "https://togm.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T01:00:51.233Z",
+    "last_updated": "2026-12-14T01:00:51.233Z",
+    "published": "2026-12-13T22:37Z"
   }
 ]
