@@ -12,9 +12,9 @@
     "url": "https://deelogs.bearblog.dev/cure-loneliness/",
     "title": "A cure to loneliness is being a part of more than one group",
     "author": "https://deelogs.bearblog.dev",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-14T01:00:51.233Z",
-    "last_updated": "2026-12-14T10:00:51.251Z",
+    "last_updated": "2026-12-14T11:00:51.507Z",
     "published": "2026-12-14T00:08Z"
   },
   {
@@ -219,9 +219,9 @@
     "url": "https://astrian.lol/from-sharlayan-to-cheating-coding-and-bulkelligence/",
     "title": "从Sharlayan聊聊外挂、编程和「智能大批发」",
     "author": "https://astrian.lol",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T09:00:51.265Z",
-    "last_updated": "2026-12-14T09:00:51.265Z",
+    "last_updated": "2026-12-14T11:00:51.507Z",
     "published": "2026-12-14T08:59Z"
   },
   {
@@ -259,5 +259,50 @@
     "first_seen": "2026-12-14T10:00:51.251Z",
     "last_updated": "2026-12-14T10:00:51.251Z",
     "published": "2026-12-14T07:25Z"
+  },
+  {
+    "url": "https://weatherlinguist.bearblog.dev/seven-weather-regimes-all-year-round-a-reference-paper-and-a-local-test/",
+    "title": "Seven weather regimes, all year round: a reference paper, and a local test",
+    "author": "https://weatherlinguist.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-14T11:00:51.507Z",
+    "last_updated": "2026-12-14T11:00:51.507Z",
+    "published": "2026-12-14T10:48Z"
+  },
+  {
+    "url": "https://serinkaya.fyi/ratzo-a-papier-mache-mask/",
+    "title": "Ratzo // A Papier-mâché Mask",
+    "author": "https://serinkaya.fyi",
+    "toasts": 2,
+    "first_seen": "2026-12-14T11:00:51.507Z",
+    "last_updated": "2026-12-14T11:00:51.507Z",
+    "published": "2026-12-14T10:36Z"
+  },
+  {
+    "url": "https://inleminati.com/dr-strangelove-and-ai/",
+    "title": "나는 어떻게 걱정을 멈추고 AI를 사랑하게 될 것 같은가?",
+    "author": "https://inleminati.com",
+    "toasts": 2,
+    "first_seen": "2026-12-14T11:00:51.507Z",
+    "last_updated": "2026-12-14T11:00:51.507Z",
+    "published": "2026-12-14T10:15Z"
+  },
+  {
+    "url": "https://www.eremosuk.com/the-heart-as-gods-dwelling-16th-day-of-advent/",
+    "title": "the heart as God's dwelling - 16th day of advent",
+    "author": "https://www.eremosuk.com",
+    "toasts": 2,
+    "first_seen": "2026-12-14T11:00:51.507Z",
+    "last_updated": "2026-12-14T11:00:51.507Z",
+    "published": "2026-12-14T10:06Z"
+  },
+  {
+    "url": "https://73pctgeek.com/1079/",
+    "title": "1079",
+    "author": "https://73pctgeek.com",
+    "toasts": 2,
+    "first_seen": "2026-12-14T11:00:51.507Z",
+    "last_updated": "2026-12-14T11:00:51.507Z",
+    "published": "2026-12-14T07:34Z"
   }
 ]
