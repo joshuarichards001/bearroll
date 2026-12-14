@@ -48,9 +48,9 @@
     "url": "https://chronosaur.us/early-days-and-email-pen-pals/",
     "title": "early days and email pen pals.",
     "author": "https://chronosaur.us",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-14T03:00:51.372Z",
-    "last_updated": "2026-12-14T04:00:51.308Z",
+    "last_updated": "2026-12-14T06:00:51.190Z",
     "published": "2026-12-14T01:08Z"
   },
   {
@@ -66,9 +66,9 @@
     "url": "https://themustyattic.bearblog.dev/earthquake-in-gansu/",
     "title": "Earthquake in Gansu",
     "author": "https://themustyattic.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T04:00:51.308Z",
-    "last_updated": "2026-12-14T04:00:51.308Z",
+    "last_updated": "2026-12-14T06:00:51.190Z",
     "published": "2026-12-14T02:54Z"
   },
   {
@@ -97,5 +97,41 @@
     "first_seen": "2026-12-14T05:00:51.271Z",
     "last_updated": "2026-12-14T05:00:51.271Z",
     "published": "2026-12-14T04:19Z"
+  },
+  {
+    "url": "https://arroyose.co/media-1126/",
+    "title": "Media Consumed - November '26",
+    "author": "https://arroyose.co",
+    "toasts": 3,
+    "first_seen": "2026-12-14T06:00:51.190Z",
+    "last_updated": "2026-12-14T06:00:51.190Z",
+    "published": "2026-12-14T05:00Z"
+  },
+  {
+    "url": "https://ambers.blog/a-short-comic-on-my-thoughts-on-ai/",
+    "title": "A short comic on my thoughts on AI.",
+    "author": "https://ambers.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-14T06:00:51.190Z",
+    "last_updated": "2026-12-14T06:00:51.190Z",
+    "published": "2026-12-14T05:24Z"
+  },
+  {
+    "url": "https://lozravee.bearblog.dev/cyberpunk-2077-pc/",
+    "title": "Cyberpunk 2077 (PC)",
+    "author": "https://lozravee.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T06:00:51.190Z",
+    "last_updated": "2026-12-14T06:00:51.190Z",
+    "published": "2026-12-14T05:06Z"
+  },
+  {
+    "url": "https://thecultofme.bearblog.dev/bismillah-bitches-basslines/",
+    "title": "Bismillah, bitches & basslines",
+    "author": "https://thecultofme.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T06:00:51.190Z",
+    "last_updated": "2026-12-14T06:00:51.190Z",
+    "published": "2026-12-14T01:07Z"
   }
 ]
