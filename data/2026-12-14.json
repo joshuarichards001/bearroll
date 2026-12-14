@@ -12,9 +12,9 @@
     "url": "https://deelogs.bearblog.dev/cure-loneliness/",
     "title": "A cure to loneliness is being a part of more than one group",
     "author": "https://deelogs.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-14T01:00:51.233Z",
-    "last_updated": "2026-12-14T07:00:51.297Z",
+    "last_updated": "2026-12-14T10:00:51.251Z",
     "published": "2026-12-14T00:08Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://derverriss.bearblog.dev/lucia-di-lammermoor-theater-basel-12122026/",
     "title": "Lucia di Lammermoor, Theater Basel, 12.12.2026",
     "author": "https://derverriss.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-14T08:00:51.337Z",
-    "last_updated": "2026-12-14T08:00:51.337Z",
+    "last_updated": "2026-12-14T10:00:51.251Z",
     "published": "2026-12-14T07:56Z"
   },
   {
@@ -228,9 +228,36 @@
     "url": "https://brassicaoleracea.com/backpacking-through-asia-with-a-film-camera-2001-2002/",
     "title": "Backpacking through Asia with a film camera 2001-2002",
     "author": "https://brassicaoleracea.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T09:00:51.265Z",
-    "last_updated": "2026-12-14T09:00:51.265Z",
+    "last_updated": "2026-12-14T10:00:51.251Z",
     "published": "2026-12-14T08:03Z"
+  },
+  {
+    "url": "https://inleminati.com/reading-cyberpunk/",
+    "title": "[감상] 사이버펑크: 도래한 기술-파시즘 디스토피아 (아스마 말라 저)",
+    "author": "https://inleminati.com",
+    "toasts": 2,
+    "first_seen": "2026-12-14T10:00:51.251Z",
+    "last_updated": "2026-12-14T10:00:51.251Z",
+    "published": "2026-12-14T09:29Z"
+  },
+  {
+    "url": "https://jamesandjess.uk/se-asia-part-2-bangkok/",
+    "title": "SE Asia: Part 2 – Bangkok",
+    "author": "https://jamesandjess.uk",
+    "toasts": 2,
+    "first_seen": "2026-12-14T10:00:51.251Z",
+    "last_updated": "2026-12-14T10:00:51.251Z",
+    "published": "2026-12-14T09:09Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/i-do-not-know-how-to-sleep-properly-anymore/",
+    "title": "I Do Not Know How to Sleep Properly Anymore",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T10:00:51.251Z",
+    "last_updated": "2026-12-14T10:00:51.251Z",
+    "published": "2026-12-14T07:25Z"
   }
 ]
