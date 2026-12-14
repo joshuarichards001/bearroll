@@ -12,18 +12,18 @@
     "url": "https://deelogs.bearblog.dev/cure-loneliness/",
     "title": "A cure to loneliness is being a part of more than one group",
     "author": "https://deelogs.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-14T01:00:51.233Z",
-    "last_updated": "2026-12-14T03:00:51.372Z",
+    "last_updated": "2026-12-14T05:00:51.271Z",
     "published": "2026-12-14T00:08Z"
   },
   {
     "url": "https://cultnorthwest.com/streetwise/",
     "title": "Streets of The Lost: The Streetwise Documentary",
     "author": "https://cultnorthwest.com",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-14T02:00:51.175Z",
-    "last_updated": "2026-12-14T03:00:51.372Z",
+    "last_updated": "2026-12-14T05:00:51.271Z",
     "published": "2026-12-14T01:56Z"
   },
   {
@@ -70,5 +70,32 @@
     "first_seen": "2026-12-14T04:00:51.308Z",
     "last_updated": "2026-12-14T04:00:51.308Z",
     "published": "2026-12-14T02:54Z"
+  },
+  {
+    "url": "https://dead-internet.bearblog.dev/wfh-thoughts/",
+    "title": "WFH thoughts",
+    "author": "https://dead-internet.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-14T05:00:51.271Z",
+    "last_updated": "2026-12-14T05:00:51.271Z",
+    "published": "2026-12-14T04:26Z"
+  },
+  {
+    "url": "https://ptiptidayo.bearblog.dev/1570/",
+    "title": "準備",
+    "author": "https://ptiptidayo.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T05:00:51.271Z",
+    "last_updated": "2026-12-14T05:00:51.271Z",
+    "published": "2026-12-14T04:22Z"
+  },
+  {
+    "url": "https://sela.bearblog.dev/sebuah-insiden-kecil-yang-mengingatkanku-tentang-keselamatan-pendakian/",
+    "title": "Sebuah Insiden Kecil yang Mengingatkanku tentang Keselamatan Pendakian",
+    "author": "https://sela.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-14T05:00:51.271Z",
+    "last_updated": "2026-12-14T05:00:51.271Z",
+    "published": "2026-12-14T04:19Z"
   }
 ]
