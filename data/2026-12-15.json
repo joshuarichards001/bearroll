@@ -75,9 +75,9 @@
     "url": "https://jetgirl.art/netbook-v1-planning-stage/",
     "title": "Netbook V1: Planning Stage",
     "author": "https://jetgirl.art",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-15T04:00:51.326Z",
-    "last_updated": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T11:00:51.496Z",
     "published": "2026-12-15T03:07Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
     "title": "being asked to review ai-generated text and what it does to me",
     "author": "https://midnight.bearblog.dev",
-    "toasts": 12,
+    "toasts": 14,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T11:00:51.496Z",
     "published": "2026-12-15T05:39Z"
   },
   {
@@ -282,9 +282,18 @@
     "url": "https://blog.avas.space/hurdles-accessing-help/",
     "title": "getting help without the hurdles",
     "author": "https://blog.avas.space",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T10:00:51.212Z",
-    "last_updated": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T11:00:51.496Z",
     "published": "2026-12-15T09:32Z"
+  },
+  {
+    "url": "https://bhagavan.dev/art-of-knowing/",
+    "title": "Buddhi, Prajñā and the Art of Knowing",
+    "author": "https://bhagavan.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T11:00:51.496Z",
+    "last_updated": "2026-12-15T11:00:51.496Z",
+    "published": "2026-12-15T08:33Z"
   }
 ]
