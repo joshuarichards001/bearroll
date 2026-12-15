@@ -102,9 +102,9 @@
     "url": "https://kangminsuk.com/koyo-is-a-human/",
     "title": "고요 이제 진짜 사람 같다",
     "author": "https://kangminsuk.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-15T05:00:51.189Z",
-    "last_updated": "2026-12-15T05:00:51.189Z",
+    "last_updated": "2026-12-15T07:00:51.227Z",
     "published": "2026-12-15T04:52Z"
   },
   {
@@ -160,5 +160,41 @@
     "first_seen": "2026-12-15T06:00:51.260Z",
     "last_updated": "2026-12-15T06:00:51.260Z",
     "published": "2026-12-15T05:39Z"
+  },
+  {
+    "url": "https://maestroandrea.bearblog.dev/alla-scoperta-del-friuli-venezia-giulia/",
+    "title": "Alla scoperta del Friuli-Venezia Giulia",
+    "author": "https://maestroandrea.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-15T07:00:51.227Z",
+    "last_updated": "2026-12-15T07:00:51.227Z",
+    "published": "2026-12-15T06:34Z"
+  },
+  {
+    "url": "https://lunarose.bearblog.dev/when-the-greats-are-all-gone/",
+    "title": "What happens when the greats are all gone?",
+    "author": "https://lunarose.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T07:00:51.227Z",
+    "last_updated": "2026-12-15T07:00:51.227Z",
+    "published": "2026-12-15T06:42Z"
+  },
+  {
+    "url": "https://betweentheskyscrapers.bearblog.dev/drugs/",
+    "title": "drugs",
+    "author": "https://betweentheskyscrapers.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T07:00:51.227Z",
+    "last_updated": "2026-12-15T07:00:51.227Z",
+    "published": "2026-12-15T05:56Z"
+  },
+  {
+    "url": "https://greenleaves.bearblog.dev/the-resolutions-have-already-started/",
+    "title": "The Resolutions Have Already Started",
+    "author": "https://greenleaves.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T07:00:51.227Z",
+    "last_updated": "2026-12-15T07:00:51.227Z",
+    "published": "2026-12-15T05:51Z"
   }
 ]
