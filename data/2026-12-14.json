@@ -48,9 +48,9 @@
     "url": "https://chronosaur.us/early-days-and-email-pen-pals/",
     "title": "early days and email pen pals.",
     "author": "https://chronosaur.us",
-    "toasts": 20,
+    "toasts": 21,
     "first_seen": "2026-12-14T03:00:51.372Z",
-    "last_updated": "2026-12-14T23:00:51.202Z",
+    "last_updated": "2026-12-15T00:00:51.190Z",
     "published": "2026-12-14T01:08Z"
   },
   {
@@ -471,18 +471,18 @@
     "url": "https://lwaller.ca/wtf-html/",
     "title": "wtf, html?",
     "author": "https://lwaller.ca",
-    "toasts": 17,
+    "toasts": 18,
     "first_seen": "2026-12-14T16:00:51.317Z",
-    "last_updated": "2026-12-14T22:00:51.552Z",
+    "last_updated": "2026-12-15T00:00:51.190Z",
     "published": "2026-12-14T15:00Z"
   },
   {
     "url": "https://saigonsam.com/im-stupid-and-lazy/",
     "title": "I'm Stupid and Lazy",
     "author": "https://saigonsam.com",
-    "toasts": 18,
+    "toasts": 19,
     "first_seen": "2026-12-14T16:00:51.317Z",
-    "last_updated": "2026-12-14T22:00:51.552Z",
+    "last_updated": "2026-12-15T00:00:51.190Z",
     "published": "2026-12-14T14:10Z"
   },
   {
@@ -786,9 +786,9 @@
     "url": "https://advantageonarcana.bearblog.dev/character-advancement-subsystem-draft/",
     "title": "An Idea for Part of a Character Advancement Subsystem",
     "author": "https://advantageonarcana.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T23:00:51.202Z",
-    "last_updated": "2026-12-14T23:00:51.202Z",
+    "last_updated": "2026-12-15T00:00:51.190Z",
     "published": "2026-12-14T22:39Z"
   },
   {
@@ -804,9 +804,9 @@
     "url": "https://sultansmusings.bearblog.dev/shadowdark-thracia-25/",
     "title": "Shadowdark Thracia 25",
     "author": "https://sultansmusings.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T23:00:51.202Z",
-    "last_updated": "2026-12-14T23:00:51.202Z",
+    "last_updated": "2026-12-15T00:00:51.190Z",
     "published": "2026-12-14T22:26Z"
   },
   {
@@ -817,5 +817,23 @@
     "first_seen": "2026-12-14T23:00:51.202Z",
     "last_updated": "2026-12-14T23:00:51.202Z",
     "published": "2026-12-14T22:07Z"
+  },
+  {
+    "url": "https://metanomad.blog/its-all-in-your-head/",
+    "title": "It's All In Your Head!",
+    "author": "https://metanomad.blog",
+    "toasts": 4,
+    "first_seen": "2026-12-15T00:00:51.190Z",
+    "last_updated": "2026-12-15T00:00:51.190Z",
+    "published": "2026-12-14T23:06Z"
+  },
+  {
+    "url": "https://yohann.io/what-donald-trumps-evangelical-boosters-have-done-to-the-churchs-witness/",
+    "title": "What Donald Trump's Evangelical boosters have done to the church's witness",
+    "author": "https://yohann.io",
+    "toasts": 2,
+    "first_seen": "2026-12-15T00:00:51.190Z",
+    "last_updated": "2026-12-15T00:00:51.190Z",
+    "published": "2026-12-14T19:47Z"
   }
 ]
