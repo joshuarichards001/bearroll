@@ -115,5 +115,50 @@
     "first_seen": "2026-12-15T05:00:51.189Z",
     "last_updated": "2026-12-15T05:00:51.189Z",
     "published": "2026-12-15T04:50Z"
+  },
+  {
+    "url": "https://lunarose.bearblog.dev/today-is-a-day/",
+    "title": "Today is a day",
+    "author": "https://lunarose.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-15T06:00:51.260Z",
+    "last_updated": "2026-12-15T06:00:51.260Z",
+    "published": "2026-12-15T05:29Z"
+  },
+  {
+    "url": "https://ostinato.bearblog.dev/hi-again-books-and-etcetera/",
+    "title": "hi again (books and etcetera)",
+    "author": "https://ostinato.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-15T06:00:51.260Z",
+    "last_updated": "2026-12-15T06:00:51.260Z",
+    "published": "2026-12-15T00:26Z"
+  },
+  {
+    "url": "https://antechei.bearblog.dev/03-lean-in-show-up-burn-it-the-fck-down/",
+    "title": "03 - lean in, show up, burn it the f*ck down",
+    "author": "https://antechei.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T06:00:51.260Z",
+    "last_updated": "2026-12-15T06:00:51.260Z",
+    "published": "2026-12-15T05:52Z"
+  },
+  {
+    "url": "https://teddyaryono.dev/the-things-you-know-but-cant-explain/",
+    "title": "The Things You Know But Can't Explain",
+    "author": "https://teddyaryono.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T06:00:51.260Z",
+    "last_updated": "2026-12-15T06:00:51.260Z",
+    "published": "2026-12-15T05:49Z"
+  },
+  {
+    "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
+    "title": "being asked to review ai-generated text and what it does to me",
+    "author": "https://midnight.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T06:00:51.260Z",
+    "last_updated": "2026-12-15T06:00:51.260Z",
+    "published": "2026-12-15T05:39Z"
   }
 ]
