@@ -516,9 +516,9 @@
     "url": "https://conniesue.me/overthinking-about-overthinking/",
     "title": "Overthinking About Overthinking",
     "author": "https://conniesue.me",
-    "toasts": 17,
+    "toasts": 19,
     "first_seen": "2026-12-14T17:00:51.451Z",
-    "last_updated": "2026-12-15T09:00:51.218Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
     "published": "2026-12-14T15:49Z"
   },
   {
@@ -624,9 +624,9 @@
     "url": "https://writeitdown.bearblog.dev/the-caged-birds/",
     "title": "The bird who flies away",
     "author": "https://writeitdown.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-14T19:00:51.234Z",
-    "last_updated": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
     "published": "2026-12-14T18:24Z"
   },
   {
@@ -696,9 +696,9 @@
     "url": "https://nina-imprecisely.bearblog.dev/monday-core/",
     "title": "monday core",
     "author": "https://nina-imprecisely.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-14T21:00:51.325Z",
-    "last_updated": "2026-12-14T21:00:51.325Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
     "published": "2026-12-14T15:33Z"
   },
   {
@@ -813,9 +813,9 @@
     "url": "https://plxadv.bearblog.dev/breaking-us-energy-department-nasa-oak-ridge-national-nuclear-supercomputer-lab-and-80-other-us-government-agencies-hit-by-ai-cyberattack-through-microsoft-per-reuters/",
     "title": "BREAKING: US Energy Department, NASA, Oak Ridge national nuclear & supercomputer lab, and 80 other US government agencies hit by AI cyberattack through Microsoft, per Reuters.",
     "author": "https://plxadv.bearblog.dev",
-    "toasts": 12,
+    "toasts": 14,
     "first_seen": "2026-12-14T23:00:51.202Z",
-    "last_updated": "2026-12-15T08:00:51.202Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
     "published": "2026-12-14T22:07Z"
   },
   {
@@ -853,5 +853,14 @@
     "first_seen": "2026-12-15T01:00:51.314Z",
     "last_updated": "2026-12-15T01:00:51.314Z",
     "published": "2026-12-14T22:30Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261214/",
+    "title": "不承认，不代表不存在",
+    "author": "https://blog.solazy.me",
+    "toasts": 4,
+    "first_seen": "2026-12-15T13:00:51.244Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
+    "published": "2026-12-14T15:00Z"
   }
 ]

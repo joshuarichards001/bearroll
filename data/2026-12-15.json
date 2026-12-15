@@ -156,9 +156,9 @@
     "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
     "title": "being asked to review ai-generated text and what it does to me",
     "author": "https://midnight.bearblog.dev",
-    "toasts": 16,
+    "toasts": 18,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
     "published": "2026-12-15T05:39Z"
   },
   {
@@ -264,18 +264,18 @@
     "url": "https://blog.lauramichet.com/moviebuff-dot-social/",
     "title": "Moviebuff dot social",
     "author": "https://blog.lauramichet.com",
-    "toasts": 6,
+    "toasts": 10,
     "first_seen": "2026-12-15T10:00:51.212Z",
-    "last_updated": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
     "published": "2026-12-15T07:47Z"
   },
   {
     "url": "https://chl.bearblog.dev/the-right-to-write-badly/",
     "title": "The Right to Draw Badly",
     "author": "https://chl.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-15T10:00:51.212Z",
-    "last_updated": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
     "published": "2026-12-15T09:45Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://blog.avas.space/caffeine-fatigue/",
     "title": "caffeine and (chronic) fatigue",
     "author": "https://blog.avas.space",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T12:00:51.399Z",
-    "last_updated": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
     "published": "2026-12-15T11:35Z"
   },
   {
@@ -340,5 +340,32 @@
     "first_seen": "2026-12-15T12:00:51.399Z",
     "last_updated": "2026-12-15T12:00:51.399Z",
     "published": "2026-12-15T09:06Z"
+  },
+  {
+    "url": "https://cult247.bearblog.dev/post-mortem-2010/",
+    "title": "Post Mortem (2010)",
+    "author": "https://cult247.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T13:00:51.244Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
+    "published": "2026-12-15T12:14Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/apple-delay-ai-features-due-to-feedback-of-privacy-concerns/",
+    "title": "Apple Delay AI Features Due to Feedback of Privacy Concerns",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T13:00:51.244Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
+    "published": "2026-12-15T12:09Z"
+  },
+  {
+    "url": "https://imaginaryinpho.com/my-trip-to-greece-day-two/",
+    "title": "My Trip to Greece - Day Two",
+    "author": "https://imaginaryinpho.com",
+    "toasts": 2,
+    "first_seen": "2026-12-15T13:00:51.244Z",
+    "last_updated": "2026-12-15T13:00:51.244Z",
+    "published": "2026-12-15T12:00Z"
   }
 ]
