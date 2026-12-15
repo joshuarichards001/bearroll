@@ -12,9 +12,9 @@
     "url": "https://dead-internet.bearblog.dev/teared-up-watching-good-will-hunting/",
     "title": "Teared up watching Good Will Hunting",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T01:00:51.314Z",
-    "last_updated": "2026-12-15T01:00:51.314Z",
+    "last_updated": "2026-12-15T05:00:51.189Z",
     "published": "2026-12-15T00:27Z"
   },
   {
@@ -39,9 +39,9 @@
     "url": "https://trialandfailure.net/re-xkcd-free-speech/",
     "title": "Re: XKCD #1357: Free Speech | Randall Munroe and the Free Speech Misfire",
     "author": "https://trialandfailure.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T02:00:51.340Z",
-    "last_updated": "2026-12-15T02:00:51.340Z",
+    "last_updated": "2026-12-15T05:00:51.189Z",
     "published": "2026-12-15T01:08Z"
   },
   {
@@ -93,9 +93,27 @@
     "url": "https://jollyanchorblog.bearblog.dev/proud-of-myself/",
     "title": "proud of myself",
     "author": "https://jollyanchorblog.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T04:00:51.326Z",
-    "last_updated": "2026-12-15T04:00:51.326Z",
+    "last_updated": "2026-12-15T05:00:51.189Z",
     "published": "2026-12-15T03:01Z"
+  },
+  {
+    "url": "https://kangminsuk.com/koyo-is-a-human/",
+    "title": "고요 이제 진짜 사람 같다",
+    "author": "https://kangminsuk.com",
+    "toasts": 3,
+    "first_seen": "2026-12-15T05:00:51.189Z",
+    "last_updated": "2026-12-15T05:00:51.189Z",
+    "published": "2026-12-15T04:52Z"
+  },
+  {
+    "url": "https://sekar.web.id/perasaan-sedih-yang-penting/",
+    "title": "Perasaan Sedih yang Penting",
+    "author": "https://sekar.web.id",
+    "toasts": 2,
+    "first_seen": "2026-12-15T05:00:51.189Z",
+    "last_updated": "2026-12-15T05:00:51.189Z",
+    "published": "2026-12-15T04:50Z"
   }
 ]
