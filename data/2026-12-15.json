@@ -75,9 +75,9 @@
     "url": "https://jetgirl.art/netbook-v1-planning-stage/",
     "title": "Netbook V1: Planning Stage",
     "author": "https://jetgirl.art",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-15T04:00:51.326Z",
-    "last_updated": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
     "published": "2026-12-15T03:07Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
     "title": "being asked to review ai-generated text and what it does to me",
     "author": "https://midnight.bearblog.dev",
-    "toasts": 20,
+    "toasts": 22,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
     "published": "2026-12-15T05:39Z"
   },
   {
@@ -318,18 +318,18 @@
     "url": "https://blog.avas.space/caffeine-fatigue/",
     "title": "caffeine and (chronic) fatigue",
     "author": "https://blog.avas.space",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-15T12:00:51.399Z",
-    "last_updated": "2026-12-15T13:00:51.244Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
     "published": "2026-12-15T11:35Z"
   },
   {
     "url": "https://ivikrant.net/update-on-custom-domain-email-with-apple-mail/",
     "title": "Update on Custom Domain Email with Apple Mail",
     "author": "https://ivikrant.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T12:00:51.399Z",
-    "last_updated": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
     "published": "2026-12-15T10:08Z"
   },
   {
@@ -381,18 +381,18 @@
     "url": "https://folkflora.co/the-secret-history-of-british-midwinter-greenery/",
     "title": "The secret history of British midwinter greenery",
     "author": "https://folkflora.co",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-15T14:00:51.242Z",
-    "last_updated": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
     "published": "2026-12-15T11:11Z"
   },
   {
     "url": "https://inleminati.com/art-and-ai-headache/",
     "title": "AI와 예술에 관한 뒤죽박죽 생각들",
     "author": "https://inleminati.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T14:00:51.242Z",
-    "last_updated": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
     "published": "2026-12-15T13:06Z"
   },
   {
@@ -412,5 +412,32 @@
     "first_seen": "2026-12-15T14:00:51.242Z",
     "last_updated": "2026-12-15T14:00:51.242Z",
     "published": "2026-12-15T13:00Z"
+  },
+  {
+    "url": "https://theprivacydad.com/the-jolla-phone-user-experience/",
+    "title": "The Jolla Phone User Experience",
+    "author": "https://theprivacydad.com",
+    "toasts": 9,
+    "first_seen": "2026-12-15T15:00:51.270Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
+    "published": "2026-12-15T13:55Z"
+  },
+  {
+    "url": "https://streamunconsciousness.com/writings/colors/",
+    "title": "Colors",
+    "author": "https://streamunconsciousness.com",
+    "toasts": 2,
+    "first_seen": "2026-12-15T15:00:51.270Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
+    "published": "2026-12-15T13:54Z"
+  },
+  {
+    "url": "https://2amthoughts.bearblog.dev/playing-rhythm-games/",
+    "title": "playing rhythm games",
+    "author": "https://2amthoughts.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T15:00:51.270Z",
+    "last_updated": "2026-12-15T15:00:51.270Z",
+    "published": "2026-12-15T13:37Z"
   }
 ]
