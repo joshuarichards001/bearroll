@@ -75,9 +75,9 @@
     "url": "https://jetgirl.art/netbook-v1-planning-stage/",
     "title": "Netbook V1: Planning Stage",
     "author": "https://jetgirl.art",
-    "toasts": 10,
+    "toasts": 14,
     "first_seen": "2026-12-15T04:00:51.326Z",
-    "last_updated": "2026-12-15T11:00:51.496Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
     "published": "2026-12-15T03:07Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
     "title": "being asked to review ai-generated text and what it does to me",
     "author": "https://midnight.bearblog.dev",
-    "toasts": 18,
+    "toasts": 20,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-15T13:00:51.244Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
     "published": "2026-12-15T05:39Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://calogerobonasia.it/alzare-i-tassi-abbassare-il-controllo/",
     "title": "Alzare i tassi, abbassare il controllo",
     "author": "https://calogerobonasia.it",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-15T10:00:51.212Z",
-    "last_updated": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
     "published": "2026-12-15T08:58Z"
   },
   {
@@ -363,9 +363,54 @@
     "url": "https://imaginaryinpho.com/my-trip-to-greece-day-two/",
     "title": "My Trip to Greece - Day Two",
     "author": "https://imaginaryinpho.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T13:00:51.244Z",
-    "last_updated": "2026-12-15T13:00:51.244Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
     "published": "2026-12-15T12:00Z"
+  },
+  {
+    "url": "https://th.blog.br/tutorial-de-como-lavar-roupa-branca/",
+    "title": "tutorial de como lavar roupa branca",
+    "author": "https://th.blog.br",
+    "toasts": 3,
+    "first_seen": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
+    "published": "2026-12-15T13:37Z"
+  },
+  {
+    "url": "https://folkflora.co/the-secret-history-of-british-midwinter-greenery/",
+    "title": "The secret history of British midwinter greenery",
+    "author": "https://folkflora.co",
+    "toasts": 3,
+    "first_seen": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
+    "published": "2026-12-15T11:11Z"
+  },
+  {
+    "url": "https://inleminati.com/art-and-ai-headache/",
+    "title": "AI와 예술에 관한 뒤죽박죽 생각들",
+    "author": "https://inleminati.com",
+    "toasts": 2,
+    "first_seen": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
+    "published": "2026-12-15T13:06Z"
+  },
+  {
+    "url": "https://nina-imprecisely.bearblog.dev/act-ii/",
+    "title": "act ii !!",
+    "author": "https://nina-imprecisely.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
+    "published": "2026-12-15T13:02Z"
+  },
+  {
+    "url": "https://afterstan.bearblog.dev/happy-birthday-ben/",
+    "title": "Happy birthday Ben",
+    "author": "https://afterstan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T14:00:51.242Z",
+    "last_updated": "2026-12-15T14:00:51.242Z",
+    "published": "2026-12-15T13:00Z"
   }
 ]
