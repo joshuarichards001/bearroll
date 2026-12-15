@@ -93,9 +93,9 @@
     "url": "https://jollyanchorblog.bearblog.dev/proud-of-myself/",
     "title": "proud of myself",
     "author": "https://jollyanchorblog.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-15T04:00:51.326Z",
-    "last_updated": "2026-12-15T05:00:51.189Z",
+    "last_updated": "2026-12-15T09:00:51.218Z",
     "published": "2026-12-15T03:01Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
     "title": "being asked to review ai-generated text and what it does to me",
     "author": "https://midnight.bearblog.dev",
-    "toasts": 3,
+    "toasts": 10,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-15T08:00:51.202Z",
+    "last_updated": "2026-12-15T09:00:51.218Z",
     "published": "2026-12-15T05:39Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://lunarose.bearblog.dev/when-the-greats-are-all-gone/",
     "title": "What happens when the greats are all gone?",
     "author": "https://lunarose.bearblog.dev",
-    "toasts": 6,
+    "toasts": 9,
     "first_seen": "2026-12-15T07:00:51.227Z",
-    "last_updated": "2026-12-15T08:00:51.202Z",
+    "last_updated": "2026-12-15T09:00:51.218Z",
     "published": "2026-12-15T06:42Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://greenleaves.bearblog.dev/the-resolutions-have-already-started/",
     "title": "The Resolutions Have Already Started",
     "author": "https://greenleaves.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T07:00:51.227Z",
-    "last_updated": "2026-12-15T07:00:51.227Z",
+    "last_updated": "2026-12-15T09:00:51.218Z",
     "published": "2026-12-15T05:51Z"
   },
   {
@@ -214,5 +214,32 @@
     "first_seen": "2026-12-15T08:00:51.202Z",
     "last_updated": "2026-12-15T08:00:51.202Z",
     "published": "2026-12-15T06:41Z"
+  },
+  {
+    "url": "https://vinceblog.net/weekend-ktv/",
+    "title": "Weekend KTV!",
+    "author": "https://vinceblog.net",
+    "toasts": 2,
+    "first_seen": "2026-12-15T09:00:51.218Z",
+    "last_updated": "2026-12-15T09:00:51.218Z",
+    "published": "2026-12-15T04:51Z"
+  },
+  {
+    "url": "https://goldfish.bearblog.dev/4318/",
+    "title": "电子围炉",
+    "author": "https://goldfish.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T09:00:51.218Z",
+    "last_updated": "2026-12-15T09:00:51.218Z",
+    "published": "2026-12-15T04:13Z"
+  },
+  {
+    "url": "https://tism.help/christmas-miracle-the-12x1l-san-pellegrinos-are-on-sale/",
+    "title": "Christmas Miracle: The 12x1L San Pellegrinos are on sale",
+    "author": "https://tism.help",
+    "toasts": 2,
+    "first_seen": "2026-12-15T09:00:51.218Z",
+    "last_updated": "2026-12-15T09:00:51.218Z",
+    "published": "2026-12-15T07:51Z"
   }
 ]
