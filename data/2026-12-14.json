@@ -12,9 +12,9 @@
     "url": "https://deelogs.bearblog.dev/cure-loneliness/",
     "title": "A cure to loneliness is being a part of more than one group",
     "author": "https://deelogs.bearblog.dev",
-    "toasts": 19,
+    "toasts": 20,
     "first_seen": "2026-12-14T01:00:51.233Z",
-    "last_updated": "2026-12-14T22:00:51.552Z",
+    "last_updated": "2026-12-15T01:00:51.314Z",
     "published": "2026-12-14T00:08Z"
   },
   {
@@ -246,9 +246,9 @@
     "url": "https://jamesandjess.uk/se-asia-part-2-bangkok/",
     "title": "SE Asia: Part 2 – Bangkok",
     "author": "https://jamesandjess.uk",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-14T10:00:51.251Z",
-    "last_updated": "2026-12-14T23:00:51.202Z",
+    "last_updated": "2026-12-15T01:00:51.314Z",
     "published": "2026-12-14T09:09Z"
   },
   {
@@ -336,9 +336,9 @@
     "url": "https://contentcontext.bearblog.dev/my-cat-is-suspiciously-good-at-user-research/",
     "title": "My cat is suspiciously good at user research",
     "author": "https://contentcontext.bearblog.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-14T12:00:51.448Z",
-    "last_updated": "2026-12-14T22:00:51.552Z",
+    "last_updated": "2026-12-15T01:00:51.314Z",
     "published": "2026-12-14T08:46Z"
   },
   {
@@ -480,9 +480,9 @@
     "url": "https://saigonsam.com/im-stupid-and-lazy/",
     "title": "I'm Stupid and Lazy",
     "author": "https://saigonsam.com",
-    "toasts": 19,
+    "toasts": 21,
     "first_seen": "2026-12-14T16:00:51.317Z",
-    "last_updated": "2026-12-15T00:00:51.190Z",
+    "last_updated": "2026-12-15T01:00:51.314Z",
     "published": "2026-12-14T14:10Z"
   },
   {
@@ -624,9 +624,9 @@
     "url": "https://writeitdown.bearblog.dev/the-caged-birds/",
     "title": "The bird who flies away",
     "author": "https://writeitdown.bearblog.dev",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-14T19:00:51.234Z",
-    "last_updated": "2026-12-14T23:00:51.202Z",
+    "last_updated": "2026-12-15T01:00:51.314Z",
     "published": "2026-12-14T18:24Z"
   },
   {
@@ -813,9 +813,9 @@
     "url": "https://plxadv.bearblog.dev/breaking-us-energy-department-nasa-oak-ridge-national-nuclear-supercomputer-lab-and-80-other-us-government-agencies-hit-by-ai-cyberattack-through-microsoft-per-reuters/",
     "title": "BREAKING: US Energy Department, NASA, Oak Ridge national nuclear & supercomputer lab, and 80 other US government agencies hit by AI cyberattack through Microsoft, per Reuters.",
     "author": "https://plxadv.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-14T23:00:51.202Z",
-    "last_updated": "2026-12-14T23:00:51.202Z",
+    "last_updated": "2026-12-15T01:00:51.314Z",
     "published": "2026-12-14T22:07Z"
   },
   {
@@ -835,5 +835,23 @@
     "first_seen": "2026-12-15T00:00:51.190Z",
     "last_updated": "2026-12-15T00:00:51.190Z",
     "published": "2026-12-14T19:47Z"
+  },
+  {
+    "url": "https://jdtorian.com/djjd-from-austin/",
+    "title": "DJJD from Austin",
+    "author": "https://jdtorian.com",
+    "toasts": 2,
+    "first_seen": "2026-12-15T01:00:51.314Z",
+    "last_updated": "2026-12-15T01:00:51.314Z",
+    "published": "2026-12-14T23:14Z"
+  },
+  {
+    "url": "https://twtwaw.bearblog.dev/brekky-bomb/",
+    "title": "Brekky Bomb",
+    "author": "https://twtwaw.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T01:00:51.314Z",
+    "last_updated": "2026-12-15T01:00:51.314Z",
+    "published": "2026-12-14T22:30Z"
   }
 ]
