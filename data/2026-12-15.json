@@ -75,9 +75,9 @@
     "url": "https://jetgirl.art/netbook-v1-planning-stage/",
     "title": "Netbook V1: Planning Stage",
     "author": "https://jetgirl.art",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-15T04:00:51.326Z",
-    "last_updated": "2026-12-15T08:00:51.202Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
     "published": "2026-12-15T03:07Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://antechei.bearblog.dev/03-lean-in-show-up-burn-it-the-fck-down/",
     "title": "03 - lean in, show up, burn it the f*ck down",
     "author": "https://antechei.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-15T08:00:51.202Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
     "published": "2026-12-15T05:52Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
     "title": "being asked to review ai-generated text and what it does to me",
     "author": "https://midnight.bearblog.dev",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-15T09:00:51.218Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
     "published": "2026-12-15T05:39Z"
   },
   {
@@ -174,18 +174,18 @@
     "url": "https://lunarose.bearblog.dev/when-the-greats-are-all-gone/",
     "title": "What happens when the greats are all gone?",
     "author": "https://lunarose.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-15T07:00:51.227Z",
-    "last_updated": "2026-12-15T09:00:51.218Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
     "published": "2026-12-15T06:42Z"
   },
   {
     "url": "https://betweentheskyscrapers.bearblog.dev/drugs/",
     "title": "drugs",
     "author": "https://betweentheskyscrapers.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T07:00:51.227Z",
-    "last_updated": "2026-12-15T07:00:51.227Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
     "published": "2026-12-15T05:56Z"
   },
   {
@@ -241,5 +241,50 @@
     "first_seen": "2026-12-15T09:00:51.218Z",
     "last_updated": "2026-12-15T09:00:51.218Z",
     "published": "2026-12-15T07:51Z"
+  },
+  {
+    "url": "https://magnusps.dev/on-christmas-spirit/",
+    "title": "On Christmas Spirit",
+    "author": "https://magnusps.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
+    "published": "2026-12-15T09:10Z"
+  },
+  {
+    "url": "https://calogerobonasia.it/alzare-i-tassi-abbassare-il-controllo/",
+    "title": "Alzare i tassi, abbassare il controllo",
+    "author": "https://calogerobonasia.it",
+    "toasts": 5,
+    "first_seen": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
+    "published": "2026-12-15T08:58Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/moviebuff-dot-social/",
+    "title": "Moviebuff dot social",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 5,
+    "first_seen": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
+    "published": "2026-12-15T07:47Z"
+  },
+  {
+    "url": "https://chl.bearblog.dev/the-right-to-write-badly/",
+    "title": "The Right to Draw Badly",
+    "author": "https://chl.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
+    "published": "2026-12-15T09:45Z"
+  },
+  {
+    "url": "https://blog.avas.space/hurdles-accessing-help/",
+    "title": "getting help without the hurdles",
+    "author": "https://blog.avas.space",
+    "toasts": 2,
+    "first_seen": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T10:00:51.212Z",
+    "published": "2026-12-15T09:32Z"
   }
 ]
