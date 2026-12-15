@@ -156,9 +156,9 @@
     "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
     "title": "being asked to review ai-generated text and what it does to me",
     "author": "https://midnight.bearblog.dev",
-    "toasts": 14,
+    "toasts": 16,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-15T11:00:51.496Z",
+    "last_updated": "2026-12-15T12:00:51.399Z",
     "published": "2026-12-15T05:39Z"
   },
   {
@@ -264,18 +264,18 @@
     "url": "https://blog.lauramichet.com/moviebuff-dot-social/",
     "title": "Moviebuff dot social",
     "author": "https://blog.lauramichet.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-15T10:00:51.212Z",
-    "last_updated": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T12:00:51.399Z",
     "published": "2026-12-15T07:47Z"
   },
   {
     "url": "https://chl.bearblog.dev/the-right-to-write-badly/",
     "title": "The Right to Draw Badly",
     "author": "https://chl.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-15T10:00:51.212Z",
-    "last_updated": "2026-12-15T10:00:51.212Z",
+    "last_updated": "2026-12-15T12:00:51.399Z",
     "published": "2026-12-15T09:45Z"
   },
   {
@@ -295,5 +295,50 @@
     "first_seen": "2026-12-15T11:00:51.496Z",
     "last_updated": "2026-12-15T11:00:51.496Z",
     "published": "2026-12-15T08:33Z"
+  },
+  {
+    "url": "https://vidknight.bearblog.dev/project-progress-thing-15-things-are-going-good-im-hyped/",
+    "title": "Project progress thing #15 (Things are going good. I'm hyped)",
+    "author": "https://vidknight.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T12:00:51.399Z",
+    "published": "2026-12-15T04:39Z"
+  },
+  {
+    "url": "https://catand.bearblog.dev/the-dark-emu-debate-indigenous-pedagogy/",
+    "title": "The Dark Emu Debate & Indigenous Pedagogy",
+    "author": "https://catand.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T12:00:51.399Z",
+    "published": "2026-12-15T11:55Z"
+  },
+  {
+    "url": "https://blog.avas.space/caffeine-fatigue/",
+    "title": "caffeine and (chronic) fatigue",
+    "author": "https://blog.avas.space",
+    "toasts": 2,
+    "first_seen": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T12:00:51.399Z",
+    "published": "2026-12-15T11:35Z"
+  },
+  {
+    "url": "https://ivikrant.net/update-on-custom-domain-email-with-apple-mail/",
+    "title": "Update on Custom Domain Email with Apple Mail",
+    "author": "https://ivikrant.net",
+    "toasts": 2,
+    "first_seen": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T12:00:51.399Z",
+    "published": "2026-12-15T10:08Z"
+  },
+  {
+    "url": "https://xoxoebv.bearblog.dev/when-does-life-actually-get-good/",
+    "title": "When Does Life Actually Get Good?",
+    "author": "https://xoxoebv.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-15T12:00:51.399Z",
+    "last_updated": "2026-12-15T12:00:51.399Z",
+    "published": "2026-12-15T09:06Z"
   }
 ]
