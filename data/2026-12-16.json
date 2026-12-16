@@ -183,9 +183,9 @@
     "url": "https://reasonsden.bearblog.dev/lautre-jour/",
     "title": "L'Autre jour",
     "author": "https://reasonsden.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-16T16:00:51.595Z",
-    "last_updated": "2026-12-16T16:00:51.595Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
     "published": "2026-12-16T15:09Z"
   },
   {
@@ -210,18 +210,18 @@
     "url": "https://patientspider.org/word-by-bird/",
     "title": "word by bird",
     "author": "https://patientspider.org",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-16T18:00:51.287Z",
-    "last_updated": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
     "published": "2026-12-16T17:23Z"
   },
   {
     "url": "https://explicatingelle.bearblog.dev/i-want-to-read-it-but-it-doesnt-exist-yet/",
     "title": "I want to read it, but it doesn't exist yet",
     "author": "https://explicatingelle.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-16T18:00:51.287Z",
-    "last_updated": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
     "published": "2026-12-16T17:02Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://thankyoufor.bearblog.dev/big-thief/",
     "title": "Big Thief",
     "author": "https://thankyoufor.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-16T20:00:51.420Z",
-    "last_updated": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
     "published": "2026-12-16T18:05Z"
   },
   {
@@ -304,5 +304,50 @@
     "first_seen": "2026-12-16T20:00:51.420Z",
     "last_updated": "2026-12-16T20:00:51.420Z",
     "published": "2026-12-16T19:05Z"
+  },
+  {
+    "url": "https://blog.curiousquail.com/wearing-the-wrong-shoes/",
+    "title": "Wearing the Wrong Shoes",
+    "author": "https://blog.curiousquail.com",
+    "toasts": 3,
+    "first_seen": "2026-12-16T21:00:51.288Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
+    "published": "2026-12-16T20:31Z"
+  },
+  {
+    "url": "https://imperfect.bearblog.dev/value-over-purity/",
+    "title": "value over purity",
+    "author": "https://imperfect.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-16T21:00:51.288Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
+    "published": "2026-12-16T20:30Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/adventday16/",
+    "title": "advent day 16 ⚹ christmas school snacks",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-16T21:00:51.288Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
+    "published": "2026-12-16T20:30Z"
+  },
+  {
+    "url": "https://householderkarl.com/looking-west-splitting-hairs/",
+    "title": "Looking West, Splitting Hairs",
+    "author": "https://householderkarl.com",
+    "toasts": 2,
+    "first_seen": "2026-12-16T21:00:51.288Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
+    "published": "2026-12-16T20:24Z"
+  },
+  {
+    "url": "https://qmf.bearblog.dev/for-gammal-for-sombr-tydligen-inte/",
+    "title": "För gammal för sombr? Tydligen inte",
+    "author": "https://qmf.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-16T21:00:51.288Z",
+    "last_updated": "2026-12-16T21:00:51.288Z",
+    "published": "2026-12-16T19:59Z"
   }
 ]
