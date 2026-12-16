@@ -138,9 +138,9 @@
     "url": "https://lordtoots.bearblog.dev/permacomputing-sheffield-1-what-is-your-favourite-file/",
     "title": "Permacomputing Sheffield #1: what is your favourite file?",
     "author": "https://lordtoots.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-16T12:00:51.295Z",
-    "last_updated": "2026-12-16T15:00:51.820Z",
+    "last_updated": "2026-12-16T19:00:51.381Z",
     "published": "2026-12-16T11:10Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://coreyblogs.com/a-eulogy-for-his-first-macbook/",
     "title": "...a eulogy for his first MacBook.",
     "author": "https://coreyblogs.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-16T15:00:51.820Z",
-    "last_updated": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T19:00:51.381Z",
     "published": "2026-12-16T14:25Z"
   },
   {
@@ -241,5 +241,41 @@
     "first_seen": "2026-12-16T18:00:51.287Z",
     "last_updated": "2026-12-16T18:00:51.287Z",
     "published": "2026-12-16T18:00Z"
+  },
+  {
+    "url": "https://annoflo.net/parasite-eve-the-powerhouse-of-the-cell-and-where-it-all-began/",
+    "title": "Parasite Eve - The Powerhouse of the Cell and Where it All Began",
+    "author": "https://annoflo.net",
+    "toasts": 3,
+    "first_seen": "2026-12-16T19:00:51.381Z",
+    "last_updated": "2026-12-16T19:00:51.381Z",
+    "published": "2026-12-16T17:46Z"
+  },
+  {
+    "url": "https://futureperfect.bearblog.dev/insider-experts-are-everywhere-and-other-updates/",
+    "title": "Insider experts are everywhere… and other updates",
+    "author": "https://futureperfect.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-16T19:00:51.381Z",
+    "last_updated": "2026-12-16T19:00:51.381Z",
+    "published": "2026-12-16T14:29Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/semmy-awards-2026-indicados-na-categoria-filme-do-ano/",
+    "title": "Semmy Awards 2026: indicados na categoria “Filme do ano”",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-16T19:00:51.381Z",
+    "last_updated": "2026-12-16T19:00:51.381Z",
+    "published": "2026-12-16T12:00Z"
+  },
+  {
+    "url": "https://saigonsam.com/on-being-a-quality-migrant/",
+    "title": "On Being a Quality Migrant",
+    "author": "https://saigonsam.com",
+    "toasts": 2,
+    "first_seen": "2026-12-16T19:00:51.381Z",
+    "last_updated": "2026-12-16T19:00:51.381Z",
+    "published": "2026-12-16T18:23Z"
   }
 ]
