@@ -75,9 +75,9 @@
     "url": "https://jetgirl.art/netbook-v1-planning-stage/",
     "title": "Netbook V1: Planning Stage",
     "author": "https://jetgirl.art",
-    "toasts": 28,
+    "toasts": 30,
     "first_seen": "2026-12-15T04:00:51.326Z",
-    "last_updated": "2026-12-16T06:00:51.302Z",
+    "last_updated": "2026-12-16T07:00:51.445Z",
     "published": "2026-12-15T03:07Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/",
     "title": "being asked to review ai-generated text and what it does to me",
     "author": "https://midnight.bearblog.dev",
-    "toasts": 45,
+    "toasts": 48,
     "first_seen": "2026-12-15T06:00:51.260Z",
-    "last_updated": "2026-12-16T06:00:51.302Z",
+    "last_updated": "2026-12-16T07:00:51.445Z",
     "published": "2026-12-15T05:39Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://lunarose.bearblog.dev/when-the-greats-are-all-gone/",
     "title": "What happens when the greats are all gone?",
     "author": "https://lunarose.bearblog.dev",
-    "toasts": 19,
+    "toasts": 21,
     "first_seen": "2026-12-15T07:00:51.227Z",
-    "last_updated": "2026-12-16T06:00:51.302Z",
+    "last_updated": "2026-12-16T07:00:51.445Z",
     "published": "2026-12-15T06:42Z"
   },
   {
@@ -444,9 +444,9 @@
     "url": "https://robertbirming.com/re-when-does-life-actually-get-good/",
     "title": "Re: When does life actually get good?",
     "author": "https://robertbirming.com",
-    "toasts": 40,
+    "toasts": 41,
     "first_seen": "2026-12-15T16:00:51.282Z",
-    "last_updated": "2026-12-16T06:00:51.302Z",
+    "last_updated": "2026-12-16T07:00:51.445Z",
     "published": "2026-12-15T14:40Z"
   },
   {
@@ -552,9 +552,9 @@
     "url": "https://itsme.bearblog.dev/is-he-serious/",
     "title": "Is he serious?",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-15T19:00:51.433Z",
-    "last_updated": "2026-12-16T03:00:51.315Z",
+    "last_updated": "2026-12-16T07:00:51.445Z",
     "published": "2026-12-15T18:03Z"
   },
   {
@@ -700,5 +700,23 @@
     "first_seen": "2026-12-16T00:00:51.186Z",
     "last_updated": "2026-12-16T00:00:51.186Z",
     "published": "2026-12-15T21:42Z"
+  },
+  {
+    "url": "https://kattkirsch.bearblog.dev/seer-of-stars/",
+    "title": "Seer of Stars: An Old-School Prestige Class",
+    "author": "https://kattkirsch.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-16T07:00:51.445Z",
+    "last_updated": "2026-12-16T07:00:51.445Z",
+    "published": "2026-12-15T23:22Z"
+  },
+  {
+    "url": "https://togm.bearblog.dev/pennys-bird-2/",
+    "title": "Penny's Bird",
+    "author": "https://togm.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-16T07:00:51.445Z",
+    "last_updated": "2026-12-16T07:00:51.445Z",
+    "published": "2026-12-15T21:25Z"
   }
 ]
