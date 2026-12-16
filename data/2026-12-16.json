@@ -192,9 +192,9 @@
     "url": "https://bruja.bearblog.dev/sidebar-no-bearblog/",
     "title": "Sidebar no bearblog",
     "author": "https://bruja.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-16T17:00:51.516Z",
-    "last_updated": "2026-12-16T17:00:51.516Z",
+    "last_updated": "2026-12-16T23:00:51.352Z",
     "published": "2026-12-16T16:13Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://saigonsam.com/on-being-a-quality-migrant/",
     "title": "On Being a Quality Migrant",
     "author": "https://saigonsam.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-16T19:00:51.381Z",
-    "last_updated": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-16T23:00:51.352Z",
     "published": "2026-12-16T18:23Z"
   },
   {
@@ -381,9 +381,9 @@
     "url": "https://blogbysophiamarie.bearblog.dev/maslows-hierarchy-of-blog/",
     "title": "Maslow's Hierarchy of Blog",
     "author": "https://blogbysophiamarie.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-16T22:00:51.194Z",
-    "last_updated": "2026-12-16T22:00:51.194Z",
+    "last_updated": "2026-12-16T23:00:51.352Z",
     "published": "2026-12-16T21:37Z"
   },
   {
@@ -394,5 +394,50 @@
     "first_seen": "2026-12-16T22:00:51.194Z",
     "last_updated": "2026-12-16T22:00:51.194Z",
     "published": "2026-12-16T21:25Z"
+  },
+  {
+    "url": "https://secondsteep.bearblog.dev/handy-hotel/",
+    "title": "The Handy Hotel",
+    "author": "https://secondsteep.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-16T23:00:51.352Z",
+    "last_updated": "2026-12-16T23:00:51.352Z",
+    "published": "2026-12-16T21:40Z"
+  },
+  {
+    "url": "https://www.calliope.prof/last-jedi-hardboiled/",
+    "title": "The Last Jedi as Hardboiled Fiction",
+    "author": "https://www.calliope.prof",
+    "toasts": 5,
+    "first_seen": "2026-12-16T23:00:51.352Z",
+    "last_updated": "2026-12-16T23:00:51.352Z",
+    "published": "2026-12-16T05:00Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/a-good-negative-review/",
+    "title": "A good negative review",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 2,
+    "first_seen": "2026-12-16T23:00:51.352Z",
+    "last_updated": "2026-12-16T23:00:51.352Z",
+    "published": "2026-12-16T22:46Z"
+  },
+  {
+    "url": "https://kaleidoscopic.bearblog.dev/is-aspirational/",
+    "title": "🥬is aspirational!",
+    "author": "https://kaleidoscopic.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-16T23:00:51.352Z",
+    "last_updated": "2026-12-16T23:00:51.352Z",
+    "published": "2026-12-16T22:10Z"
+  },
+  {
+    "url": "https://noahmickel.com/up-from-debauchery-10-months-into-my-transition-to-gym-bro/",
+    "title": "up from debauchery: 10 months into my transition to gym bro",
+    "author": "https://noahmickel.com",
+    "toasts": 2,
+    "first_seen": "2026-12-16T23:00:51.352Z",
+    "last_updated": "2026-12-16T23:00:51.352Z",
+    "published": "2026-12-16T21:50Z"
   }
 ]
