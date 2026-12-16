@@ -48,9 +48,9 @@
     "url": "https://marginstoonarrow.com/ocarina-of-time-is-a-masterclass-in-remakes/ocarina-of-time-is-a-masterclass-in-remakes/",
     "title": "Ocarina of Time is a masterclass in remakes.",
     "author": "https://marginstoonarrow.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-16T05:00:51.284Z",
-    "last_updated": "2026-12-16T14:00:51.234Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
     "published": "2026-12-16T03:58Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://blog.lauramichet.com/some-more-gta-thoughts/",
     "title": "Some more GTA thoughts",
     "author": "https://blog.lauramichet.com",
-    "toasts": 9,
+    "toasts": 11,
     "first_seen": "2026-12-16T11:00:51.285Z",
-    "last_updated": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
     "published": "2026-12-16T07:58Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://abloggymess.com/till-debt-do-us-part/",
     "title": "Till Debt Do Us Part",
     "author": "https://abloggymess.com",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-16T13:00:51.377Z",
-    "last_updated": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
     "published": "2026-12-16T11:48Z"
   },
   {
@@ -210,18 +210,18 @@
     "url": "https://patientspider.org/word-by-bird/",
     "title": "word by bird",
     "author": "https://patientspider.org",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-16T18:00:51.287Z",
-    "last_updated": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
     "published": "2026-12-16T17:23Z"
   },
   {
     "url": "https://explicatingelle.bearblog.dev/i-want-to-read-it-but-it-doesnt-exist-yet/",
     "title": "I want to read it, but it doesn't exist yet",
     "author": "https://explicatingelle.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-16T18:00:51.287Z",
-    "last_updated": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
     "published": "2026-12-16T17:02Z"
   },
   {
@@ -273,9 +273,36 @@
     "url": "https://saigonsam.com/on-being-a-quality-migrant/",
     "title": "On Being a Quality Migrant",
     "author": "https://saigonsam.com",
-    "toasts": 2,
+    "toasts": 6,
     "first_seen": "2026-12-16T19:00:51.381Z",
-    "last_updated": "2026-12-16T19:00:51.381Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
     "published": "2026-12-16T18:23Z"
+  },
+  {
+    "url": "https://thankyoufor.bearblog.dev/big-thief/",
+    "title": "Big Thief",
+    "author": "https://thankyoufor.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
+    "published": "2026-12-16T18:05Z"
+  },
+  {
+    "url": "https://chrisschlarb.com/the-eyes-have-it/",
+    "title": "The Eyes Have It",
+    "author": "https://chrisschlarb.com",
+    "toasts": 2,
+    "first_seen": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
+    "published": "2026-12-16T19:54Z"
+  },
+  {
+    "url": "https://ardens-asides.bearblog.dev/trying-to-make-my-ugly-room-feel-like-home/",
+    "title": "trying to make my ugly room feel like home",
+    "author": "https://ardens-asides.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-16T20:00:51.420Z",
+    "published": "2026-12-16T19:05Z"
   }
 ]
