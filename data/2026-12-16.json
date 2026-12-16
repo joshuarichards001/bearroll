@@ -120,9 +120,9 @@
     "url": "https://blog.lauramichet.com/some-more-gta-thoughts/",
     "title": "Some more GTA thoughts",
     "author": "https://blog.lauramichet.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-16T11:00:51.285Z",
-    "last_updated": "2026-12-16T11:00:51.285Z",
+    "last_updated": "2026-12-16T13:00:51.377Z",
     "published": "2026-12-16T07:58Z"
   },
   {
@@ -142,5 +142,23 @@
     "first_seen": "2026-12-16T12:00:51.295Z",
     "last_updated": "2026-12-16T12:00:51.295Z",
     "published": "2026-12-16T11:10Z"
+  },
+  {
+    "url": "https://abloggymess.com/till-debt-do-us-part/",
+    "title": "Till Debt Do Us Part",
+    "author": "https://abloggymess.com",
+    "toasts": 5,
+    "first_seen": "2026-12-16T13:00:51.377Z",
+    "last_updated": "2026-12-16T13:00:51.377Z",
+    "published": "2026-12-16T11:48Z"
+  },
+  {
+    "url": "https://josefgofak.cz/nihil/",
+    "title": "Nihil",
+    "author": "https://josefgofak.cz",
+    "toasts": 5,
+    "first_seen": "2026-12-16T13:00:51.377Z",
+    "last_updated": "2026-12-16T13:00:51.377Z",
+    "published": "2026-12-16T11:42Z"
   }
 ]
