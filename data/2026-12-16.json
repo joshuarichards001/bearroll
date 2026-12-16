@@ -66,9 +66,9 @@
     "url": "https://unturnedhovel.bearblog.dev/2026-retrospective/",
     "title": "2026 Retrospective",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-16T07:00:51.445Z",
-    "last_updated": "2026-12-16T14:00:51.234Z",
+    "last_updated": "2026-12-16T15:00:51.820Z",
     "published": "2026-12-16T05:49Z"
   },
   {
@@ -138,18 +138,18 @@
     "url": "https://lordtoots.bearblog.dev/permacomputing-sheffield-1-what-is-your-favourite-file/",
     "title": "Permacomputing Sheffield #1: what is your favourite file?",
     "author": "https://lordtoots.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-16T12:00:51.295Z",
-    "last_updated": "2026-12-16T14:00:51.234Z",
+    "last_updated": "2026-12-16T15:00:51.820Z",
     "published": "2026-12-16T11:10Z"
   },
   {
     "url": "https://abloggymess.com/till-debt-do-us-part/",
     "title": "Till Debt Do Us Part",
     "author": "https://abloggymess.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-16T13:00:51.377Z",
-    "last_updated": "2026-12-16T14:00:51.234Z",
+    "last_updated": "2026-12-16T15:00:51.820Z",
     "published": "2026-12-16T11:48Z"
   },
   {
@@ -169,5 +169,14 @@
     "first_seen": "2026-12-16T14:00:51.234Z",
     "last_updated": "2026-12-16T14:00:51.234Z",
     "published": "2026-12-16T13:05Z"
+  },
+  {
+    "url": "https://coreyblogs.com/a-eulogy-for-his-first-macbook/",
+    "title": "...a eulogy for his first MacBook.",
+    "author": "https://coreyblogs.com",
+    "toasts": 6,
+    "first_seen": "2026-12-16T15:00:51.820Z",
+    "last_updated": "2026-12-16T15:00:51.820Z",
+    "published": "2026-12-16T14:25Z"
   }
 ]
