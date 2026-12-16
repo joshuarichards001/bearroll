@@ -66,9 +66,9 @@
     "url": "https://unturnedhovel.bearblog.dev/2026-retrospective/",
     "title": "2026 Retrospective",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 12,
+    "toasts": 14,
     "first_seen": "2026-12-16T07:00:51.445Z",
-    "last_updated": "2026-12-16T17:00:51.516Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
     "published": "2026-12-16T05:49Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://blog.lauramichet.com/some-more-gta-thoughts/",
     "title": "Some more GTA thoughts",
     "author": "https://blog.lauramichet.com",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-16T11:00:51.285Z",
-    "last_updated": "2026-12-16T17:00:51.516Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
     "published": "2026-12-16T07:58Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://abloggymess.com/till-debt-do-us-part/",
     "title": "Till Debt Do Us Part",
     "author": "https://abloggymess.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-16T13:00:51.377Z",
-    "last_updated": "2026-12-16T16:00:51.595Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
     "published": "2026-12-16T11:48Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://coreyblogs.com/a-eulogy-for-his-first-macbook/",
     "title": "...a eulogy for his first MacBook.",
     "author": "https://coreyblogs.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-16T15:00:51.820Z",
-    "last_updated": "2026-12-16T15:00:51.820Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
     "published": "2026-12-16T14:25Z"
   },
   {
@@ -201,9 +201,45 @@
     "url": "https://cultnorthwest.com/northwest-good-news-1/",
     "title": "Northwest Good News #1",
     "author": "https://cultnorthwest.com",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-16T17:00:51.516Z",
-    "last_updated": "2026-12-16T17:00:51.516Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
     "published": "2026-12-16T17:00Z"
+  },
+  {
+    "url": "https://patientspider.org/word-by-bird/",
+    "title": "word by bird",
+    "author": "https://patientspider.org",
+    "toasts": 5,
+    "first_seen": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
+    "published": "2026-12-16T17:23Z"
+  },
+  {
+    "url": "https://explicatingelle.bearblog.dev/i-want-to-read-it-but-it-doesnt-exist-yet/",
+    "title": "I want to read it, but it doesn't exist yet",
+    "author": "https://explicatingelle.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
+    "published": "2026-12-16T17:02Z"
+  },
+  {
+    "url": "https://lwaller.ca/i-never-prepped-for-y2k-but-i-got-my-bf-to-marry-me/",
+    "title": "8:14AM I never prepped for Y2K, but I got my bf to marry me.",
+    "author": "https://lwaller.ca",
+    "toasts": 3,
+    "first_seen": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
+    "published": "2026-12-16T15:12Z"
+  },
+  {
+    "url": "https://francescrossley.com/trolls-in-the-fog/",
+    "title": "Trolls in the fog",
+    "author": "https://francescrossley.com",
+    "toasts": 2,
+    "first_seen": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-16T18:00:51.287Z",
+    "published": "2026-12-16T18:00Z"
   }
 ]
