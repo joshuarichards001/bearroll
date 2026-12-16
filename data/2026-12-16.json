@@ -147,9 +147,9 @@
     "url": "https://abloggymess.com/till-debt-do-us-part/",
     "title": "Till Debt Do Us Part",
     "author": "https://abloggymess.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-16T13:00:51.377Z",
-    "last_updated": "2026-12-16T15:00:51.820Z",
+    "last_updated": "2026-12-16T16:00:51.595Z",
     "published": "2026-12-16T11:48Z"
   },
   {
@@ -178,5 +178,14 @@
     "first_seen": "2026-12-16T15:00:51.820Z",
     "last_updated": "2026-12-16T15:00:51.820Z",
     "published": "2026-12-16T14:25Z"
+  },
+  {
+    "url": "https://reasonsden.bearblog.dev/lautre-jour/",
+    "title": "L'Autre jour",
+    "author": "https://reasonsden.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-16T16:00:51.595Z",
+    "last_updated": "2026-12-16T16:00:51.595Z",
+    "published": "2026-12-16T15:09Z"
   }
 ]
