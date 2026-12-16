@@ -66,9 +66,9 @@
     "url": "https://unturnedhovel.bearblog.dev/2026-retrospective/",
     "title": "2026 Retrospective",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-16T07:00:51.445Z",
-    "last_updated": "2026-12-16T15:00:51.820Z",
+    "last_updated": "2026-12-16T17:00:51.516Z",
     "published": "2026-12-16T05:49Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://blog.lauramichet.com/some-more-gta-thoughts/",
     "title": "Some more GTA thoughts",
     "author": "https://blog.lauramichet.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-16T11:00:51.285Z",
-    "last_updated": "2026-12-16T13:00:51.377Z",
+    "last_updated": "2026-12-16T17:00:51.516Z",
     "published": "2026-12-16T07:58Z"
   },
   {
@@ -187,5 +187,23 @@
     "first_seen": "2026-12-16T16:00:51.595Z",
     "last_updated": "2026-12-16T16:00:51.595Z",
     "published": "2026-12-16T15:09Z"
+  },
+  {
+    "url": "https://bruja.bearblog.dev/sidebar-no-bearblog/",
+    "title": "Sidebar no bearblog",
+    "author": "https://bruja.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-16T17:00:51.516Z",
+    "last_updated": "2026-12-16T17:00:51.516Z",
+    "published": "2026-12-16T16:13Z"
+  },
+  {
+    "url": "https://cultnorthwest.com/northwest-good-news-1/",
+    "title": "Northwest Good News #1",
+    "author": "https://cultnorthwest.com",
+    "toasts": 2,
+    "first_seen": "2026-12-16T17:00:51.516Z",
+    "last_updated": "2026-12-16T17:00:51.516Z",
+    "published": "2026-12-16T17:00Z"
   }
 ]
