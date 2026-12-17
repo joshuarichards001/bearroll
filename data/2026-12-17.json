@@ -30,18 +30,18 @@
     "url": "https://littlehouse.bearblog.dev/we-should-have-gatekept-bullet-journaling-better/",
     "title": "we should have gatekept bullet journaling better",
     "author": "https://littlehouse.bearblog.dev",
-    "toasts": 19,
+    "toasts": 21,
     "first_seen": "2026-12-17T01:00:51.430Z",
-    "last_updated": "2026-12-17T12:00:51.395Z",
+    "last_updated": "2026-12-17T14:00:51.380Z",
     "published": "2026-12-17T00:34Z"
   },
   {
     "url": "https://nburchett.com/what-the-water-keeps/",
     "title": "What the Water Keeps",
     "author": "https://nburchett.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-17T02:00:51.367Z",
-    "last_updated": "2026-12-17T02:00:51.367Z",
+    "last_updated": "2026-12-17T14:00:51.380Z",
     "published": "2026-12-17T01:18Z"
   },
   {
@@ -219,18 +219,18 @@
     "url": "https://mychair.bearblog.dev/opinion-fatigue/",
     "title": "opinion fatigue",
     "author": "https://mychair.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-17T11:00:51.221Z",
-    "last_updated": "2026-12-17T13:00:51.250Z",
+    "last_updated": "2026-12-17T14:00:51.380Z",
     "published": "2026-12-17T10:29Z"
   },
   {
     "url": "https://elmc.at/practice-polemics-products/",
     "title": "Practice Polemics Products",
     "author": "https://elmc.at",
-    "toasts": 14,
+    "toasts": 17,
     "first_seen": "2026-12-17T11:00:51.221Z",
-    "last_updated": "2026-12-17T13:00:51.250Z",
+    "last_updated": "2026-12-17T14:00:51.380Z",
     "published": "2026-12-17T10:54Z"
   },
   {
@@ -295,5 +295,32 @@
     "first_seen": "2026-12-17T13:00:51.250Z",
     "last_updated": "2026-12-17T13:00:51.250Z",
     "published": "2026-12-17T12:02Z"
+  },
+  {
+    "url": "https://atfzl.com/coding-agents-need-better-systems/",
+    "title": "Coding agents need better systems, not smarter models",
+    "author": "https://atfzl.com",
+    "toasts": 6,
+    "first_seen": "2026-12-17T14:00:51.380Z",
+    "last_updated": "2026-12-17T14:00:51.380Z",
+    "published": "2026-12-17T13:29Z"
+  },
+  {
+    "url": "https://metanomad.blog/ai-apophatics-or-the-hell-of-fulfilment/",
+    "title": "AI Apophatics, or: The Hell of Fulfilment",
+    "author": "https://metanomad.blog",
+    "toasts": 3,
+    "first_seen": "2026-12-17T14:00:51.380Z",
+    "last_updated": "2026-12-17T14:00:51.380Z",
+    "published": "2026-12-17T13:09Z"
+  },
+  {
+    "url": "https://www.samuelblack.fr/micro-nouvelle-donne-lui-tout-de-meme-a-boire/",
+    "title": "MICRO-NOUVELLE \"DONNE LUI TOUT DE MEME A BOIRE\"",
+    "author": "https://www.samuelblack.fr",
+    "toasts": 2,
+    "first_seen": "2026-12-17T14:00:51.380Z",
+    "last_updated": "2026-12-17T14:00:51.380Z",
+    "published": "2026-12-17T13:29Z"
   }
 ]
