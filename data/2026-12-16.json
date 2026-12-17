@@ -120,9 +120,9 @@
     "url": "https://blog.lauramichet.com/some-more-gta-thoughts/",
     "title": "Some more GTA thoughts",
     "author": "https://blog.lauramichet.com",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-16T11:00:51.285Z",
-    "last_updated": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
     "published": "2026-12-16T07:58Z"
   },
   {
@@ -210,18 +210,18 @@
     "url": "https://patientspider.org/word-by-bird/",
     "title": "word by bird",
     "author": "https://patientspider.org",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-16T18:00:51.287Z",
-    "last_updated": "2026-12-16T21:00:51.288Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
     "published": "2026-12-16T17:23Z"
   },
   {
     "url": "https://explicatingelle.bearblog.dev/i-want-to-read-it-but-it-doesnt-exist-yet/",
     "title": "I want to read it, but it doesn't exist yet",
     "author": "https://explicatingelle.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-16T18:00:51.287Z",
-    "last_updated": "2026-12-16T22:00:51.194Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
     "published": "2026-12-16T17:02Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://mrmr.bearblog.dev/adventday16/",
     "title": "advent day 16 ⚹ christmas school snacks",
     "author": "https://mrmr.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-16T21:00:51.288Z",
-    "last_updated": "2026-12-16T21:00:51.288Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
     "published": "2026-12-16T20:30Z"
   },
   {
@@ -381,9 +381,9 @@
     "url": "https://blogbysophiamarie.bearblog.dev/maslows-hierarchy-of-blog/",
     "title": "Maslow's Hierarchy of Blog",
     "author": "https://blogbysophiamarie.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-16T22:00:51.194Z",
-    "last_updated": "2026-12-16T23:00:51.352Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
     "published": "2026-12-16T21:37Z"
   },
   {
@@ -435,9 +435,54 @@
     "url": "https://noahmickel.com/up-from-debauchery-10-months-into-my-transition-to-gym-bro/",
     "title": "up from debauchery: 10 months into my transition to gym bro",
     "author": "https://noahmickel.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-16T23:00:51.352Z",
-    "last_updated": "2026-12-16T23:00:51.352Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
     "published": "2026-12-16T21:50Z"
+  },
+  {
+    "url": "https://ninetimes.bearblog.dev/reading-stuff-online-is-getting-confusing/",
+    "title": "reading stuff online is getting confusing",
+    "author": "https://ninetimes.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
+    "published": "2026-12-16T23:13Z"
+  },
+  {
+    "url": "https://onlyonpaper.bearblog.dev/my-white-whale-rpg-campaign/",
+    "title": "My White Whale RPG Campaign",
+    "author": "https://onlyonpaper.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
+    "published": "2026-12-16T21:46Z"
+  },
+  {
+    "url": "https://maisonette9.online/when-toothpaste-was-a-radio-station/",
+    "title": "when toothpaste was a radio station",
+    "author": "https://maisonette9.online",
+    "toasts": 2,
+    "first_seen": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
+    "published": "2026-12-16T23:24Z"
+  },
+  {
+    "url": "https://yerinbaekfan01.bearblog.dev/new-post/",
+    "title": "30 year old man attempts to increase his vert",
+    "author": "https://yerinbaekfan01.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
+    "published": "2026-12-16T23:15Z"
+  },
+  {
+    "url": "https://beachcomber.bearblog.dev/0148/",
+    "title": "0148",
+    "author": "https://beachcomber.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T00:00:51.484Z",
+    "published": "2026-12-16T23:07Z"
   }
 ]
