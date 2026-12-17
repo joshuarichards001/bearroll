@@ -30,9 +30,9 @@
     "url": "https://littlehouse.bearblog.dev/we-should-have-gatekept-bullet-journaling-better/",
     "title": "we should have gatekept bullet journaling better",
     "author": "https://littlehouse.bearblog.dev",
-    "toasts": 14,
+    "toasts": 16,
     "first_seen": "2026-12-17T01:00:51.430Z",
-    "last_updated": "2026-12-17T08:00:51.318Z",
+    "last_updated": "2026-12-17T10:00:51.225Z",
     "published": "2026-12-17T00:34Z"
   },
   {
@@ -48,9 +48,9 @@
     "url": "https://reflexprotokoll.de/log2646-nullkommaneun/",
     "title": "LOG/26/46 - Nullkommaneun",
     "author": "https://reflexprotokoll.de",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-17T03:00:51.207Z",
-    "last_updated": "2026-12-17T03:00:51.207Z",
+    "last_updated": "2026-12-17T10:00:51.225Z",
     "published": "2026-12-17T01:52Z"
   },
   {
@@ -111,18 +111,18 @@
     "url": "https://toska.bearblog.dev/on-becoming-being-and-self-discovery/",
     "title": "On becoming, being, and self-discovery",
     "author": "https://toska.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-17T06:00:51.205Z",
-    "last_updated": "2026-12-17T09:00:51.314Z",
+    "last_updated": "2026-12-17T10:00:51.225Z",
     "published": "2026-12-17T04:53Z"
   },
   {
     "url": "https://www.hardrefresh.life/why-isnt-it-called-a-pizza-chart/",
     "title": "Why Is It Called A Pie Chart And Not A Pizza Chart?",
     "author": "https://www.hardrefresh.life",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-17T07:00:51.227Z",
-    "last_updated": "2026-12-17T09:00:51.314Z",
+    "last_updated": "2026-12-17T10:00:51.225Z",
     "published": "2026-12-17T06:15Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://idraluna-archives.bearblog.dev/2026-bookpost/",
     "title": "2026 Bookpost",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-17T07:00:51.227Z",
-    "last_updated": "2026-12-17T07:00:51.227Z",
+    "last_updated": "2026-12-17T10:00:51.225Z",
     "published": "2026-12-17T06:03Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://lunarose.bearblog.dev/library-adventures/",
     "title": "The Library Was Never Really the Point",
     "author": "https://lunarose.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-17T09:00:51.314Z",
-    "last_updated": "2026-12-17T09:00:51.314Z",
+    "last_updated": "2026-12-17T10:00:51.225Z",
     "published": "2026-12-17T08:56Z"
   },
   {
@@ -196,5 +196,23 @@
     "first_seen": "2026-12-17T09:00:51.314Z",
     "last_updated": "2026-12-17T09:00:51.314Z",
     "published": "2026-12-17T08:10Z"
+  },
+  {
+    "url": "https://blog.avas.space/drawing-the-line/",
+    "title": "drawing the line",
+    "author": "https://blog.avas.space",
+    "toasts": 3,
+    "first_seen": "2026-12-17T10:00:51.225Z",
+    "last_updated": "2026-12-17T10:00:51.225Z",
+    "published": "2026-12-17T09:19Z"
+  },
+  {
+    "url": "https://vikramtech.cc/day-notes-17-12/",
+    "title": "day-notes-17-12",
+    "author": "https://vikramtech.cc",
+    "toasts": 2,
+    "first_seen": "2026-12-17T10:00:51.225Z",
+    "last_updated": "2026-12-17T10:00:51.225Z",
+    "published": "2026-12-17T08:47Z"
   }
 ]
