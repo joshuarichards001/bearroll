@@ -66,9 +66,9 @@
     "url": "https://unturnedhovel.bearblog.dev/2026-retrospective/",
     "title": "2026 Retrospective",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-16T07:00:51.445Z",
-    "last_updated": "2026-12-16T18:00:51.287Z",
+    "last_updated": "2026-12-17T01:00:51.430Z",
     "published": "2026-12-16T05:49Z"
   },
   {
@@ -210,18 +210,18 @@
     "url": "https://patientspider.org/word-by-bird/",
     "title": "word by bird",
     "author": "https://patientspider.org",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-16T18:00:51.287Z",
-    "last_updated": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T01:00:51.430Z",
     "published": "2026-12-16T17:23Z"
   },
   {
     "url": "https://explicatingelle.bearblog.dev/i-want-to-read-it-but-it-doesnt-exist-yet/",
     "title": "I want to read it, but it doesn't exist yet",
     "author": "https://explicatingelle.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-16T18:00:51.287Z",
-    "last_updated": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T01:00:51.430Z",
     "published": "2026-12-16T17:02Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://ardens-asides.bearblog.dev/trying-to-make-my-ugly-room-feel-like-home/",
     "title": "trying to make my ugly room feel like home",
     "author": "https://ardens-asides.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-16T20:00:51.420Z",
-    "last_updated": "2026-12-16T20:00:51.420Z",
+    "last_updated": "2026-12-17T01:00:51.430Z",
     "published": "2026-12-16T19:05Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://blog.lauramichet.com/a-good-negative-review/",
     "title": "A good negative review",
     "author": "https://blog.lauramichet.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-16T23:00:51.352Z",
-    "last_updated": "2026-12-16T23:00:51.352Z",
+    "last_updated": "2026-12-17T01:00:51.430Z",
     "published": "2026-12-16T22:46Z"
   },
   {
@@ -444,18 +444,18 @@
     "url": "https://ninetimes.bearblog.dev/reading-stuff-online-is-getting-confusing/",
     "title": "reading stuff online is getting confusing",
     "author": "https://ninetimes.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-17T00:00:51.484Z",
-    "last_updated": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T01:00:51.430Z",
     "published": "2026-12-16T23:13Z"
   },
   {
     "url": "https://onlyonpaper.bearblog.dev/my-white-whale-rpg-campaign/",
     "title": "My White Whale RPG Campaign",
     "author": "https://onlyonpaper.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-17T00:00:51.484Z",
-    "last_updated": "2026-12-17T00:00:51.484Z",
+    "last_updated": "2026-12-17T01:00:51.430Z",
     "published": "2026-12-16T21:46Z"
   },
   {
@@ -484,5 +484,14 @@
     "first_seen": "2026-12-17T00:00:51.484Z",
     "last_updated": "2026-12-17T00:00:51.484Z",
     "published": "2026-12-16T23:07Z"
+  },
+  {
+    "url": "https://lifebythesea.bearblog.dev/the-meaning-of-life-is-not-something-to-be-sought-meaning-is-given-to-life/",
+    "title": "The meaning of life is not something to be sought; meaning is given to life",
+    "author": "https://lifebythesea.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-17T01:00:51.430Z",
+    "last_updated": "2026-12-17T01:00:51.430Z",
+    "published": "2026-12-16T20:45Z"
   }
 ]
