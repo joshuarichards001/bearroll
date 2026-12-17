@@ -12,9 +12,9 @@
     "url": "https://againstthecultofthecommodity.bearblog.dev/campaigns-2026-end-of-the-year-post/",
     "title": "Campaign(s) 2026 - End of the Year Post",
     "author": "https://againstthecultofthecommodity.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-17T01:00:51.430Z",
-    "last_updated": "2026-12-17T07:00:51.227Z",
+    "last_updated": "2026-12-17T08:00:51.318Z",
     "published": "2026-12-17T00:40Z"
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://littlehouse.bearblog.dev/we-should-have-gatekept-bullet-journaling-better/",
     "title": "we should have gatekept bullet journaling better",
     "author": "https://littlehouse.bearblog.dev",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-17T01:00:51.430Z",
-    "last_updated": "2026-12-17T07:00:51.227Z",
+    "last_updated": "2026-12-17T08:00:51.318Z",
     "published": "2026-12-17T00:34Z"
   },
   {
@@ -142,5 +142,32 @@
     "first_seen": "2026-12-17T07:00:51.227Z",
     "last_updated": "2026-12-17T07:00:51.227Z",
     "published": "2026-12-17T06:03Z"
+  },
+  {
+    "url": "https://playpretend.fyi/reviews/liminal-horror/",
+    "title": "Liminal Horror",
+    "author": "https://playpretend.fyi",
+    "toasts": 5,
+    "first_seen": "2026-12-17T08:00:51.318Z",
+    "last_updated": "2026-12-17T08:00:51.318Z",
+    "published": "2026-12-17T06:42Z"
+  },
+  {
+    "url": "https://thehourisblue.com/the-art-of-eating-in-italy/",
+    "title": "The Art of Eating in Italy",
+    "author": "https://thehourisblue.com",
+    "toasts": 2,
+    "first_seen": "2026-12-17T08:00:51.318Z",
+    "last_updated": "2026-12-17T08:00:51.318Z",
+    "published": "2026-12-17T02:04Z"
+  },
+  {
+    "url": "https://sultansmusings.bearblog.dev/shadowdark-thracia-retrospective/",
+    "title": "Shadowdark Thracia Retrospective",
+    "author": "https://sultansmusings.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-17T08:00:51.318Z",
+    "last_updated": "2026-12-17T08:00:51.318Z",
+    "published": "2026-12-17T07:50Z"
   }
 ]
