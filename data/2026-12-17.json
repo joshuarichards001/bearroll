@@ -12,9 +12,9 @@
     "url": "https://againstthecultofthecommodity.bearblog.dev/campaigns-2026-end-of-the-year-post/",
     "title": "Campaign(s) 2026 - End of the Year Post",
     "author": "https://againstthecultofthecommodity.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-17T01:00:51.430Z",
-    "last_updated": "2026-12-17T06:00:51.205Z",
+    "last_updated": "2026-12-17T07:00:51.227Z",
     "published": "2026-12-17T00:40Z"
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://littlehouse.bearblog.dev/we-should-have-gatekept-bullet-journaling-better/",
     "title": "we should have gatekept bullet journaling better",
     "author": "https://littlehouse.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-17T01:00:51.430Z",
-    "last_updated": "2026-12-17T06:00:51.205Z",
+    "last_updated": "2026-12-17T07:00:51.227Z",
     "published": "2026-12-17T00:34Z"
   },
   {
@@ -57,9 +57,9 @@
     "url": "https://thisismylast.bearblog.dev/saying-no-to-gen-ai-in-the-tools-we-use/",
     "title": "Saying No to Gen AI in the Tools We Use",
     "author": "https://thisismylast.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-17T03:00:51.207Z",
-    "last_updated": "2026-12-17T05:00:51.223Z",
+    "last_updated": "2026-12-17T07:00:51.227Z",
     "published": "2026-12-17T02:27Z"
   },
   {
@@ -111,9 +111,36 @@
     "url": "https://toska.bearblog.dev/on-becoming-being-and-self-discovery/",
     "title": "On becoming, being, and self-discovery",
     "author": "https://toska.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-17T06:00:51.205Z",
-    "last_updated": "2026-12-17T06:00:51.205Z",
+    "last_updated": "2026-12-17T07:00:51.227Z",
     "published": "2026-12-17T04:53Z"
+  },
+  {
+    "url": "https://www.hardrefresh.life/why-isnt-it-called-a-pizza-chart/",
+    "title": "Why Is It Called A Pie Chart And Not A Pizza Chart?",
+    "author": "https://www.hardrefresh.life",
+    "toasts": 3,
+    "first_seen": "2026-12-17T07:00:51.227Z",
+    "last_updated": "2026-12-17T07:00:51.227Z",
+    "published": "2026-12-17T06:15Z"
+  },
+  {
+    "url": "https://virtualsanctum.bearblog.dev/quando-il-sangue-non-si-scioglie-e-la-ragione-si-coagula/",
+    "title": "Quando il sangue non si scioglie e la ragione si coagula",
+    "author": "https://virtualsanctum.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-17T07:00:51.227Z",
+    "last_updated": "2026-12-17T07:00:51.227Z",
+    "published": "2026-12-17T06:15Z"
+  },
+  {
+    "url": "https://idraluna-archives.bearblog.dev/2026-bookpost/",
+    "title": "2026 Bookpost",
+    "author": "https://idraluna-archives.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-17T07:00:51.227Z",
+    "last_updated": "2026-12-17T07:00:51.227Z",
+    "published": "2026-12-17T06:03Z"
   }
 ]
