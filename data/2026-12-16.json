@@ -444,9 +444,9 @@
     "url": "https://ninetimes.bearblog.dev/reading-stuff-online-is-getting-confusing/",
     "title": "reading stuff online is getting confusing",
     "author": "https://ninetimes.bearblog.dev",
-    "toasts": 25,
+    "toasts": 27,
     "first_seen": "2026-12-17T00:00:51.484Z",
-    "last_updated": "2026-12-17T14:00:51.380Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
     "published": "2026-12-16T23:13Z"
   },
   {
@@ -511,5 +511,14 @@
     "first_seen": "2026-12-17T04:00:51.331Z",
     "last_updated": "2026-12-17T04:00:51.331Z",
     "published": "2026-12-16T15:04Z"
+  },
+  {
+    "url": "https://blogdoth.bearblog.dev/eu-assisti-em-nome-do-outro/",
+    "title": "Eu assisti Em Nome do Outro",
+    "author": "https://blogdoth.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-17T15:00:51.306Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
+    "published": "2026-12-16T14:40Z"
   }
 ]

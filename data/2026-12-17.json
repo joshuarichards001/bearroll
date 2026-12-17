@@ -30,9 +30,9 @@
     "url": "https://littlehouse.bearblog.dev/we-should-have-gatekept-bullet-journaling-better/",
     "title": "we should have gatekept bullet journaling better",
     "author": "https://littlehouse.bearblog.dev",
-    "toasts": 21,
+    "toasts": 23,
     "first_seen": "2026-12-17T01:00:51.430Z",
-    "last_updated": "2026-12-17T14:00:51.380Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
     "published": "2026-12-17T00:34Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://lunarose.bearblog.dev/library-adventures/",
     "title": "The Library Was Never Really the Point",
     "author": "https://lunarose.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-17T09:00:51.314Z",
-    "last_updated": "2026-12-17T10:00:51.225Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
     "published": "2026-12-17T08:56Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://blog.avas.space/drawing-the-line/",
     "title": "drawing the line",
     "author": "https://blog.avas.space",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-17T10:00:51.225Z",
-    "last_updated": "2026-12-17T12:00:51.395Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
     "published": "2026-12-17T09:19Z"
   },
   {
@@ -219,18 +219,18 @@
     "url": "https://mychair.bearblog.dev/opinion-fatigue/",
     "title": "opinion fatigue",
     "author": "https://mychair.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-17T11:00:51.221Z",
-    "last_updated": "2026-12-17T14:00:51.380Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
     "published": "2026-12-17T10:29Z"
   },
   {
     "url": "https://elmc.at/practice-polemics-products/",
     "title": "Practice Polemics Products",
     "author": "https://elmc.at",
-    "toasts": 17,
+    "toasts": 19,
     "first_seen": "2026-12-17T11:00:51.221Z",
-    "last_updated": "2026-12-17T14:00:51.380Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
     "published": "2026-12-17T10:54Z"
   },
   {
@@ -322,5 +322,41 @@
     "first_seen": "2026-12-17T14:00:51.380Z",
     "last_updated": "2026-12-17T14:00:51.380Z",
     "published": "2026-12-17T13:29Z"
+  },
+  {
+    "url": "https://wundeblume.bearblog.dev/rauch-ist-rauch/",
+    "title": "Rauch ist Rauch",
+    "author": "https://wundeblume.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-17T15:00:51.306Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
+    "published": "2026-12-17T14:21Z"
+  },
+  {
+    "url": "https://murugappan.com/long-live-annas-archive/",
+    "title": "Long Live Anna's Archive",
+    "author": "https://murugappan.com",
+    "toasts": 5,
+    "first_seen": "2026-12-17T15:00:51.306Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
+    "published": "2026-12-17T14:03Z"
+  },
+  {
+    "url": "https://whiisper.bearblog.dev/the-more-i-know-something-the-less-i-know-something-or-whatever-the-quote-is/",
+    "title": "The more I know something the less i know something or whatever the quote is",
+    "author": "https://whiisper.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-17T15:00:51.306Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
+    "published": "2026-12-17T14:02Z"
+  },
+  {
+    "url": "https://lwaller.ca/613am-dear-diary/",
+    "title": "6:13AM - Dear Diary",
+    "author": "https://lwaller.ca",
+    "toasts": 2,
+    "first_seen": "2026-12-17T15:00:51.306Z",
+    "last_updated": "2026-12-17T15:00:51.306Z",
+    "published": "2026-12-17T13:45Z"
   }
 ]
