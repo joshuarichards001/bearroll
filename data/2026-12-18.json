@@ -111,9 +111,9 @@
     "url": "https://sync.bearblog.dev/internet-friends/",
     "title": "Internet friends",
     "author": "https://sync.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T18:00:51.309Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
     "published": "2026-12-18T07:12Z"
   },
   {
@@ -309,9 +309,9 @@
     "url": "https://edmonddantes.ca/angels-dancing/",
     "title": "Angels dancing",
     "author": "https://edmonddantes.ca",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-18T16:00:51.403Z",
-    "last_updated": "2026-12-18T19:00:51.366Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
     "published": "2026-12-18T14:56Z"
   },
   {
@@ -381,9 +381,9 @@
     "url": "https://robertbirming.com/knowember-2026-numbers/",
     "title": "Knowember 2026 in numbers",
     "author": "https://robertbirming.com",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-18T17:00:51.276Z",
-    "last_updated": "2026-12-18T18:00:51.309Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
     "published": "2026-12-18T15:55Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://semdominio.bearblog.dev/a-minha-bibliotecaria/",
     "title": "A minha bibliotecária",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T18:00:51.309Z",
-    "last_updated": "2026-12-18T18:00:51.309Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
     "published": "2026-12-18T17:24Z"
   },
   {
@@ -462,9 +462,9 @@
     "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
     "title": "The wastefulness of tech",
     "author": "https://tadaima.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T19:00:51.366Z",
-    "last_updated": "2026-12-18T19:00:51.366Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
     "published": "2026-12-18T18:41Z"
   },
   {
@@ -502,5 +502,41 @@
     "first_seen": "2026-12-18T19:00:51.366Z",
     "last_updated": "2026-12-18T19:00:51.366Z",
     "published": "2026-12-18T16:06Z"
+  },
+  {
+    "url": "https://coreyblogs.com/the-weekly-ellie-7/",
+    "title": "...the weekly Ellie!",
+    "author": "https://coreyblogs.com",
+    "toasts": 2,
+    "first_seen": "2026-12-18T20:00:51.469Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
+    "published": "2026-12-18T19:42Z"
+  },
+  {
+    "url": "https://saigonsam.com/aging-is-a-cosmic-humiliation-ritual/",
+    "title": "Aging Is a Cosmic Humiliation Ritual",
+    "author": "https://saigonsam.com",
+    "toasts": 2,
+    "first_seen": "2026-12-18T20:00:51.469Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
+    "published": "2026-12-18T19:38Z"
+  },
+  {
+    "url": "https://bruja.bearblog.dev/porque-eu-continuo-estudando-mesmo-sem-perspectiva/",
+    "title": "Porquê eu continuo estudando, mesmo sem perspectiva",
+    "author": "https://bruja.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T20:00:51.469Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
+    "published": "2026-12-18T19:33Z"
+  },
+  {
+    "url": "https://www.eileenramos.com/go-for-it/",
+    "title": "Go for it",
+    "author": "https://www.eileenramos.com",
+    "toasts": 2,
+    "first_seen": "2026-12-18T20:00:51.469Z",
+    "last_updated": "2026-12-18T20:00:51.469Z",
+    "published": "2026-12-18T19:03Z"
   }
 ]
