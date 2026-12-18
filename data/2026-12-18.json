@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 13,
+    "toasts": 16,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T17:00:51.276Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -156,18 +156,18 @@
     "url": "https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/",
     "title": "There is so much toilet related content in GTA 6",
     "author": "https://blog.lauramichet.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-18T09:00:51.267Z",
-    "last_updated": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T17:00:51.276Z",
     "published": "2026-12-18T07:30Z"
   },
   {
     "url": "https://blog.solazy.me/202612/",
     "title": "关于提前预判和亲自感受",
     "author": "https://blog.solazy.me",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-18T09:00:51.267Z",
-    "last_updated": "2026-12-18T12:00:51.244Z",
+    "last_updated": "2026-12-18T17:00:51.276Z",
     "published": "2026-12-18T08:00Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/",
     "title": "The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective",
     "author": "https://gorgonbones.bearblog.dev",
-    "toasts": 9,
+    "toasts": 11,
     "first_seen": "2026-12-18T10:00:51.339Z",
-    "last_updated": "2026-12-18T15:00:51.344Z",
+    "last_updated": "2026-12-18T17:00:51.276Z",
     "published": "2026-12-18T09:55Z"
   },
   {
@@ -376,5 +376,32 @@
     "first_seen": "2026-12-18T16:00:51.403Z",
     "last_updated": "2026-12-18T16:00:51.403Z",
     "published": "2026-12-18T12:38Z"
+  },
+  {
+    "url": "https://robertbirming.com/knowember-2026-numbers/",
+    "title": "Knowember 2026 in numbers",
+    "author": "https://robertbirming.com",
+    "toasts": 3,
+    "first_seen": "2026-12-18T17:00:51.276Z",
+    "last_updated": "2026-12-18T17:00:51.276Z",
+    "published": "2026-12-18T15:55Z"
+  },
+  {
+    "url": "https://coreyblogs.com/his-avengers-doomsday-experience-including-one-very-san-francisco-moment/",
+    "title": "...his Avengers: Doomsday experience (including one very San Francisco moment).",
+    "author": "https://coreyblogs.com",
+    "toasts": 3,
+    "first_seen": "2026-12-18T17:00:51.276Z",
+    "last_updated": "2026-12-18T17:00:51.276Z",
+    "published": "2026-12-18T15:26Z"
+  },
+  {
+    "url": "https://torn.bearblog.dev/mastery-in-a-dungeon-crawling-game/",
+    "title": "Mastery in a Dungeon Crawling Game",
+    "author": "https://torn.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T17:00:51.276Z",
+    "last_updated": "2026-12-18T17:00:51.276Z",
+    "published": "2026-12-18T15:31Z"
   }
 ]
