@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-18T12:00:51.244Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -111,18 +111,18 @@
     "url": "https://sync.bearblog.dev/internet-friends/",
     "title": "Internet friends",
     "author": "https://sync.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T08:00:51.229Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
     "published": "2026-12-18T07:12Z"
   },
   {
     "url": "https://lonelygirlphenomenology.bearblog.dev/chinese-incels-2/",
     "title": "Chinese Incels",
     "author": "https://lonelygirlphenomenology.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T08:00:51.229Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
     "published": "2026-12-18T06:35Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/",
     "title": "There is so much toilet related content in GTA 6",
     "author": "https://blog.lauramichet.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-18T09:00:51.267Z",
-    "last_updated": "2026-12-18T11:00:51.230Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
     "published": "2026-12-18T07:30Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/",
     "title": "The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective",
     "author": "https://gorgonbones.bearblog.dev",
-    "toasts": 4,
+    "toasts": 8,
     "first_seen": "2026-12-18T10:00:51.339Z",
-    "last_updated": "2026-12-18T12:00:51.244Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
     "published": "2026-12-18T09:55Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://ambers.blog/travel-stories-of-egypt/",
     "title": "Travel stories of Egypt (Part II)",
     "author": "https://ambers.blog",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T11:00:51.230Z",
-    "last_updated": "2026-12-18T11:00:51.230Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
     "published": "2026-12-18T10:18Z"
   },
   {
@@ -232,5 +232,32 @@
     "first_seen": "2026-12-18T12:00:51.244Z",
     "last_updated": "2026-12-18T12:00:51.244Z",
     "published": "2026-12-18T11:01Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/anti-evil/",
+    "title": "AntI evil",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
+    "published": "2026-12-18T12:21Z"
+  },
+  {
+    "url": "https://marcg.net/ai-rules-of-engagement/",
+    "title": "AI Rules of Engagement",
+    "author": "https://marcg.net",
+    "toasts": 2,
+    "first_seen": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
+    "published": "2026-12-18T12:05Z"
+  },
+  {
+    "url": "https://secretsofmeowgic.bearblog.dev/when-the-world-goes-beige/",
+    "title": "When the World Goes Beige",
+    "author": "https://secretsofmeowgic.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T13:00:51.382Z",
+    "published": "2026-12-18T11:53Z"
   }
 ]
