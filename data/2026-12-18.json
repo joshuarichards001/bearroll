@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 10,
+    "toasts": 13,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-18T14:00:51.321Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -120,18 +120,18 @@
     "url": "https://lonelygirlphenomenology.bearblog.dev/chinese-incels-2/",
     "title": "Chinese Incels",
     "author": "https://lonelygirlphenomenology.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
     "published": "2026-12-18T06:35Z"
   },
   {
     "url": "https://maxsomewhere.bearblog.dev/to-weronika/",
     "title": "to weronika (poland),",
     "author": "https://maxsomewhere.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T09:00:51.267Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
     "published": "2026-12-18T06:26Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://ambers.blog/travel-stories-of-egypt/",
     "title": "Travel stories of Egypt (Part II)",
     "author": "https://ambers.blog",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T11:00:51.230Z",
-    "last_updated": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
     "published": "2026-12-18T10:18Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://itsme.bearblog.dev/anti-evil/",
     "title": "AntI evil",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-18T13:00:51.382Z",
-    "last_updated": "2026-12-18T15:00:51.344Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
     "published": "2026-12-18T12:21Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://love-returns.bearblog.dev/the-woman-of-my-dreams/",
     "title": "The Woman of My Dreams",
     "author": "https://love-returns.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T14:00:51.321Z",
-    "last_updated": "2026-12-18T14:00:51.321Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
     "published": "2026-12-18T13:15Z"
   },
   {
@@ -291,9 +291,90 @@
     "url": "https://lelelife.bearblog.dev/blog/",
     "title": "寫 Blog 半年後",
     "author": "https://lelelife.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T15:00:51.344Z",
-    "last_updated": "2026-12-18T15:00:51.344Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
     "published": "2026-12-18T14:07Z"
+  },
+  {
+    "url": "https://blog.avas.space/conjectures-chronic-illness/",
+    "title": "anthropic's conjectures & complicated feelings",
+    "author": "https://blog.avas.space",
+    "toasts": 9,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T15:15Z"
+  },
+  {
+    "url": "https://edmonddantes.ca/angels-dancing/",
+    "title": "Angels dancing",
+    "author": "https://edmonddantes.ca",
+    "toasts": 5,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T14:56Z"
+  },
+  {
+    "url": "https://lazywriting.bearblog.dev/stop-with-this-ai-shit/",
+    "title": "stop with this ai shit",
+    "author": "https://lazywriting.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T15:12Z"
+  },
+  {
+    "url": "https://wintertea.bearblog.dev/not-forgotten/",
+    "title": "Not Forgotten",
+    "author": "https://wintertea.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T15:00Z"
+  },
+  {
+    "url": "https://clemencon.bearblog.dev/one-ai-trust-ladder-is-not-enough/",
+    "title": "One AI Trust Ladder Is Not Enough for Your Whole System",
+    "author": "https://clemencon.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T15:00Z"
+  },
+  {
+    "url": "https://unprocreate.bearblog.dev/ai-vegan/",
+    "title": "I am not strong enough to be vegan, but I try my best",
+    "author": "https://unprocreate.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T14:39Z"
+  },
+  {
+    "url": "https://kangminsuk.com/do-you-use-ai-for-writing/",
+    "title": "The possible answers to “do you use AI for your writing?”",
+    "author": "https://kangminsuk.com",
+    "toasts": 3,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T01:18Z"
+  },
+  {
+    "url": "https://saeng.bearblog.dev/mixed-doubles/",
+    "title": "\"Mixed Doubles\" (Japanese film) [review]",
+    "author": "https://saeng.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T13:30Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/time-sure-flies-when-you-are-older/",
+    "title": "Time Sure Flies When You Are Older",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T16:00:51.403Z",
+    "published": "2026-12-18T12:38Z"
   }
 ]
