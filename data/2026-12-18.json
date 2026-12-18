@@ -156,18 +156,18 @@
     "url": "https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/",
     "title": "There is so much toilet related content in GTA 6",
     "author": "https://blog.lauramichet.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-18T09:00:51.267Z",
-    "last_updated": "2026-12-18T09:00:51.267Z",
+    "last_updated": "2026-12-18T10:00:51.339Z",
     "published": "2026-12-18T07:30Z"
   },
   {
     "url": "https://blog.solazy.me/202612/",
     "title": "关于提前预判和亲自感受",
     "author": "https://blog.solazy.me",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T09:00:51.267Z",
-    "last_updated": "2026-12-18T09:00:51.267Z",
+    "last_updated": "2026-12-18T10:00:51.339Z",
     "published": "2026-12-18T08:00Z"
   },
   {
@@ -178,5 +178,32 @@
     "first_seen": "2026-12-18T09:00:51.267Z",
     "last_updated": "2026-12-18T09:00:51.267Z",
     "published": "2026-12-18T08:59Z"
+  },
+  {
+    "url": "https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/",
+    "title": "The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective",
+    "author": "https://gorgonbones.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T10:00:51.339Z",
+    "last_updated": "2026-12-18T10:00:51.339Z",
+    "published": "2026-12-18T09:55Z"
+  },
+  {
+    "url": "https://brassicaoleracea.com/rejecting-myself-before-someone-else-can/",
+    "title": "Rejecting myself before someone else can",
+    "author": "https://brassicaoleracea.com",
+    "toasts": 2,
+    "first_seen": "2026-12-18T10:00:51.339Z",
+    "last_updated": "2026-12-18T10:00:51.339Z",
+    "published": "2026-12-18T09:08Z"
+  },
+  {
+    "url": "https://galacticman.bearblog.dev/rps-wappity-19th-dec-2026/",
+    "title": "RPS Wappity - 19th Dec 2026",
+    "author": "https://galacticman.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T10:00:51.339Z",
+    "last_updated": "2026-12-18T10:00:51.339Z",
+    "published": "2026-12-18T06:22Z"
   }
 ]
