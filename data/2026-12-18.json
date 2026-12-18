@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 16,
+    "toasts": 18,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-18T17:00:51.276Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://sync.bearblog.dev/internet-friends/",
     "title": "Internet friends",
     "author": "https://sync.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
     "published": "2026-12-18T07:12Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/",
     "title": "The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective",
     "author": "https://gorgonbones.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-18T10:00:51.339Z",
-    "last_updated": "2026-12-18T17:00:51.276Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
     "published": "2026-12-18T09:55Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://itsme.bearblog.dev/anti-evil/",
     "title": "AntI evil",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-18T13:00:51.382Z",
-    "last_updated": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
     "published": "2026-12-18T12:21Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://secretsofmeowgic.bearblog.dev/when-the-world-goes-beige/",
     "title": "When the World Goes Beige",
     "author": "https://secretsofmeowgic.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T13:00:51.382Z",
-    "last_updated": "2026-12-18T14:00:51.321Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
     "published": "2026-12-18T11:53Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://lazywriting.bearblog.dev/stop-with-this-ai-shit/",
     "title": "stop with this ai shit",
     "author": "https://lazywriting.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T16:00:51.403Z",
-    "last_updated": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
     "published": "2026-12-18T15:12Z"
   },
   {
@@ -381,9 +381,9 @@
     "url": "https://robertbirming.com/knowember-2026-numbers/",
     "title": "Knowember 2026 in numbers",
     "author": "https://robertbirming.com",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-18T17:00:51.276Z",
-    "last_updated": "2026-12-18T17:00:51.276Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
     "published": "2026-12-18T15:55Z"
   },
   {
@@ -403,5 +403,32 @@
     "first_seen": "2026-12-18T17:00:51.276Z",
     "last_updated": "2026-12-18T17:00:51.276Z",
     "published": "2026-12-18T15:31Z"
+  },
+  {
+    "url": "https://annoflo.net/hawaii-que/",
+    "title": "On Dinner Variety",
+    "author": "https://annoflo.net",
+    "toasts": 2,
+    "first_seen": "2026-12-18T18:00:51.309Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
+    "published": "2026-12-18T17:50Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/a-minha-bibliotecaria/",
+    "title": "A minha bibliotecária",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T18:00:51.309Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
+    "published": "2026-12-18T17:24Z"
+  },
+  {
+    "url": "https://chrisschlarb.com/tj-in-jt/",
+    "title": "T.J. in J.T.",
+    "author": "https://chrisschlarb.com",
+    "toasts": 2,
+    "first_seen": "2026-12-18T18:00:51.309Z",
+    "last_updated": "2026-12-18T18:00:51.309Z",
+    "published": "2026-12-18T17:12Z"
   }
 ]
