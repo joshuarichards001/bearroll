@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-18T11:00:51.230Z",
+    "last_updated": "2026-12-18T12:00:51.244Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://mediumsandmessages.bearblog.dev/gloggies-2026-nominations/",
     "title": "Gloggies 2026 Nominations",
     "author": "https://mediumsandmessages.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T08:00:51.229Z",
+    "last_updated": "2026-12-18T12:00:51.244Z",
     "published": "2026-12-18T06:54Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://blog.solazy.me/202612/",
     "title": "关于提前预判和亲自感受",
     "author": "https://blog.solazy.me",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-18T09:00:51.267Z",
-    "last_updated": "2026-12-18T10:00:51.339Z",
+    "last_updated": "2026-12-18T12:00:51.244Z",
     "published": "2026-12-18T08:00Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/",
     "title": "The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective",
     "author": "https://gorgonbones.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T10:00:51.339Z",
-    "last_updated": "2026-12-18T11:00:51.230Z",
+    "last_updated": "2026-12-18T12:00:51.244Z",
     "published": "2026-12-18T09:55Z"
   },
   {
@@ -214,5 +214,23 @@
     "first_seen": "2026-12-18T11:00:51.230Z",
     "last_updated": "2026-12-18T11:00:51.230Z",
     "published": "2026-12-18T10:18Z"
+  },
+  {
+    "url": "https://hendrvx.bearblog.dev/your-debugger-is-lying-to-you/",
+    "title": "Your Debugger Is Lying To You",
+    "author": "https://hendrvx.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-18T12:00:51.244Z",
+    "last_updated": "2026-12-18T12:00:51.244Z",
+    "published": "2026-12-18T11:00Z"
+  },
+  {
+    "url": "https://lire-thierry-noiret.bearblog.dev/elytis/",
+    "title": "Poésie et oratorio",
+    "author": "https://lire-thierry-noiret.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T12:00:51.244Z",
+    "last_updated": "2026-12-18T12:00:51.244Z",
+    "published": "2026-12-18T11:01Z"
   }
 ]
