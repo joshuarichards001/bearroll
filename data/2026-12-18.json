@@ -183,9 +183,9 @@
     "url": "https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/",
     "title": "The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective",
     "author": "https://gorgonbones.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-18T10:00:51.339Z",
-    "last_updated": "2026-12-18T19:00:51.366Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T09:55Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://itsme.bearblog.dev/anti-evil/",
     "title": "AntI evil",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-18T13:00:51.382Z",
-    "last_updated": "2026-12-18T22:00:51.228Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T12:21Z"
   },
   {
@@ -453,18 +453,18 @@
     "url": "https://9thdescent.monster/2026readingreview/",
     "title": "2026 Reading Review",
     "author": "https://9thdescent.monster",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T19:00:51.366Z",
-    "last_updated": "2026-12-18T19:00:51.366Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T18:53Z"
   },
   {
     "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
     "title": "The wastefulness of tech",
     "author": "https://tadaima.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-18T19:00:51.366Z",
-    "last_updated": "2026-12-18T21:00:51.216Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T18:41Z"
   },
   {
@@ -516,18 +516,18 @@
     "url": "https://saigonsam.com/aging-is-a-cosmic-humiliation-ritual/",
     "title": "Aging Is a Cosmic Humiliation Ritual",
     "author": "https://saigonsam.com",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-18T20:00:51.469Z",
-    "last_updated": "2026-12-18T22:00:51.228Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T19:38Z"
   },
   {
     "url": "https://bruja.bearblog.dev/porque-eu-continuo-estudando-mesmo-sem-perspectiva/",
     "title": "Porquê eu continuo estudando, mesmo sem perspectiva",
     "author": "https://bruja.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T20:00:51.469Z",
-    "last_updated": "2026-12-18T21:00:51.216Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T19:33Z"
   },
   {
@@ -543,9 +543,9 @@
     "url": "https://reynaert.me/knowledge-is-free-as-long-as-you-pay-for-it/",
     "title": "Knowledge is free, as long as you pay for it",
     "author": "https://reynaert.me",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-18T21:00:51.216Z",
-    "last_updated": "2026-12-18T21:00:51.216Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T19:41Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://thecynicalnerd.bearblog.dev/i-witnessed-the-industrial-revolution-from-my-toilet/",
     "title": "I Witnessed the Industrial Revolution From My Toilet",
     "author": "https://thecynicalnerd.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-18T22:00:51.228Z",
-    "last_updated": "2026-12-18T22:00:51.228Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T21:06Z"
   },
   {
@@ -579,9 +579,9 @@
     "url": "https://tbr.bearblog.dev/to-be-resolved-endies-2026/",
     "title": "To Be Resolved - Endies 2026",
     "author": "https://tbr.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T22:00:51.228Z",
-    "last_updated": "2026-12-18T22:00:51.228Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T21:03Z"
   },
   {
@@ -592,5 +592,14 @@
     "first_seen": "2026-12-18T22:00:51.228Z",
     "last_updated": "2026-12-18T22:00:51.228Z",
     "published": "2026-12-18T20:30Z"
+  },
+  {
+    "url": "https://blog.avas.space/human-rights-privacy/",
+    "title": "your fundamental rights rely on privacy rights!",
+    "author": "https://blog.avas.space",
+    "toasts": 3,
+    "first_seen": "2026-12-18T23:00:51.654Z",
+    "last_updated": "2026-12-18T23:00:51.654Z",
+    "published": "2026-12-18T22:00Z"
   }
 ]
