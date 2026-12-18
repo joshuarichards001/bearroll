@@ -336,9 +336,9 @@
     "url": "https://murugappan.com/long-live-annas-archive/",
     "title": "Long Live Anna's Archive",
     "author": "https://murugappan.com",
-    "toasts": 33,
+    "toasts": 34,
     "first_seen": "2026-12-17T15:00:51.306Z",
-    "last_updated": "2026-12-18T05:00:51.206Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
     "published": "2026-12-17T14:03Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://coreyblogs.com/about-cookie-run/",
     "title": "...about Cookie Run!",
     "author": "https://coreyblogs.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-17T16:00:51.377Z",
-    "last_updated": "2026-12-18T05:00:51.206Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
     "published": "2026-12-17T14:37Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://blog.curiousquail.com/i-was-not-ready-for-the-internet-friends-xkcd/",
     "title": "I Was Not Ready for the \"Internet Friends\" XKCD",
     "author": "https://blog.curiousquail.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-17T21:00:51.284Z",
-    "last_updated": "2026-12-18T05:00:51.206Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
     "published": "2026-12-17T20:27Z"
   },
   {
@@ -691,5 +691,14 @@
     "first_seen": "2026-12-18T03:00:51.244Z",
     "last_updated": "2026-12-18T03:00:51.244Z",
     "published": "2026-12-17T22:26Z"
+  },
+  {
+    "url": "https://goodgollyzines.ca/co-working-as-an-excuse-to-gather/",
+    "title": "co-working as an excuse to gather",
+    "author": "https://goodgollyzines.ca",
+    "toasts": 2,
+    "first_seen": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
+    "published": "2026-12-17T21:22Z"
   }
 ]

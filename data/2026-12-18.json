@@ -34,5 +34,50 @@
     "first_seen": "2026-12-18T05:00:51.206Z",
     "last_updated": "2026-12-18T05:00:51.206Z",
     "published": "2026-12-18T04:00Z"
+  },
+  {
+    "url": "https://blog.triplelog.com/a-game-ai-written-in-z-index/",
+    "title": "Creating an AI Opponent with CSS",
+    "author": "https://blog.triplelog.com",
+    "toasts": 5,
+    "first_seen": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
+    "published": "2026-12-18T04:46Z"
+  },
+  {
+    "url": "https://nostalgia.bearblog.dev/best-game-in-the-world/",
+    "title": "全世界最好玩的游戏",
+    "author": "https://nostalgia.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
+    "published": "2026-12-18T05:24Z"
+  },
+  {
+    "url": "https://zsuzsyb.bearblog.dev/2027-hogy-szeresselek/",
+    "title": "2027 - hogy szeresselek?",
+    "author": "https://zsuzsyb.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
+    "published": "2026-12-18T05:10Z"
+  },
+  {
+    "url": "https://lazywriting.bearblog.dev/so-im-back/",
+    "title": "so, I'm back",
+    "author": "https://lazywriting.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
+    "published": "2026-12-18T03:52Z"
+  },
+  {
+    "url": "https://milog.bearblog.dev/portal-to-another-world/",
+    "title": "Portal to Another World",
+    "author": "https://milog.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T06:00:51.285Z",
+    "published": "2026-12-18T03:08Z"
   }
 ]
