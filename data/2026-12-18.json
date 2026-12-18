@@ -39,9 +39,9 @@
     "url": "https://blog.triplelog.com/a-game-ai-written-in-z-index/",
     "title": "Creating an AI Opponent with CSS",
     "author": "https://blog.triplelog.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-18T06:00:51.285Z",
-    "last_updated": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T11:00:51.230Z",
     "published": "2026-12-18T04:46Z"
   },
   {
@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-18T09:00:51.267Z",
+    "last_updated": "2026-12-18T11:00:51.230Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/",
     "title": "There is so much toilet related content in GTA 6",
     "author": "https://blog.lauramichet.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-18T09:00:51.267Z",
-    "last_updated": "2026-12-18T10:00:51.339Z",
+    "last_updated": "2026-12-18T11:00:51.230Z",
     "published": "2026-12-18T07:30Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/",
     "title": "The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective",
     "author": "https://gorgonbones.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T10:00:51.339Z",
-    "last_updated": "2026-12-18T10:00:51.339Z",
+    "last_updated": "2026-12-18T11:00:51.230Z",
     "published": "2026-12-18T09:55Z"
   },
   {
@@ -205,5 +205,14 @@
     "first_seen": "2026-12-18T10:00:51.339Z",
     "last_updated": "2026-12-18T10:00:51.339Z",
     "published": "2026-12-18T06:22Z"
+  },
+  {
+    "url": "https://ambers.blog/travel-stories-of-egypt/",
+    "title": "Travel stories of Egypt (Part II)",
+    "author": "https://ambers.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-18T11:00:51.230Z",
+    "last_updated": "2026-12-18T11:00:51.230Z",
+    "published": "2026-12-18T10:18Z"
   }
 ]
