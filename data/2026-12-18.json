@@ -75,18 +75,18 @@
     "url": "https://milog.bearblog.dev/portal-to-another-world/",
     "title": "Portal to Another World",
     "author": "https://milog.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T06:00:51.285Z",
-    "last_updated": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T14:00:51.321Z",
     "published": "2026-12-18T03:08Z"
   },
   {
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T14:00:51.321Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -255,9 +255,27 @@
     "url": "https://secretsofmeowgic.bearblog.dev/when-the-world-goes-beige/",
     "title": "When the World Goes Beige",
     "author": "https://secretsofmeowgic.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T13:00:51.382Z",
-    "last_updated": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T14:00:51.321Z",
     "published": "2026-12-18T11:53Z"
+  },
+  {
+    "url": "https://love-returns.bearblog.dev/the-woman-of-my-dreams/",
+    "title": "The Woman of My Dreams",
+    "author": "https://love-returns.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-18T14:00:51.321Z",
+    "last_updated": "2026-12-18T14:00:51.321Z",
+    "published": "2026-12-18T13:15Z"
+  },
+  {
+    "url": "https://rabbit-reading.bearblog.dev/day-58-john-woods-denis-johnson-clive-james/",
+    "title": "Day 58: John Woods, Denis Johnson, Clive James",
+    "author": "https://rabbit-reading.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T14:00:51.321Z",
+    "last_updated": "2026-12-18T14:00:51.321Z",
+    "published": "2026-12-18T10:16Z"
   }
 ]
