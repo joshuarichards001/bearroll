@@ -66,9 +66,9 @@
     "url": "https://lazywriting.bearblog.dev/so-im-back/",
     "title": "so, I'm back",
     "author": "https://lazywriting.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T06:00:51.285Z",
-    "last_updated": "2026-12-18T06:00:51.285Z",
+    "last_updated": "2026-12-18T15:00:51.344Z",
     "published": "2026-12-18T03:52Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://danielducharme.net/le-temps-lecriture-la-vie/",
     "title": "Le temps, l'écriture, la vie",
     "author": "https://danielducharme.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T08:00:51.229Z",
+    "last_updated": "2026-12-18T15:00:51.344Z",
     "published": "2026-12-18T05:00Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/",
     "title": "The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective",
     "author": "https://gorgonbones.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-18T10:00:51.339Z",
-    "last_updated": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T15:00:51.344Z",
     "published": "2026-12-18T09:55Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://itsme.bearblog.dev/anti-evil/",
     "title": "AntI evil",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T13:00:51.382Z",
-    "last_updated": "2026-12-18T13:00:51.382Z",
+    "last_updated": "2026-12-18T15:00:51.344Z",
     "published": "2026-12-18T12:21Z"
   },
   {
@@ -277,5 +277,23 @@
     "first_seen": "2026-12-18T14:00:51.321Z",
     "last_updated": "2026-12-18T14:00:51.321Z",
     "published": "2026-12-18T10:16Z"
+  },
+  {
+    "url": "https://serinkaya.fyi/lost-in-marpha-the-film/",
+    "title": "Lost in Marpha (the Short Film)",
+    "author": "https://serinkaya.fyi",
+    "toasts": 2,
+    "first_seen": "2026-12-18T15:00:51.344Z",
+    "last_updated": "2026-12-18T15:00:51.344Z",
+    "published": "2026-12-18T14:14Z"
+  },
+  {
+    "url": "https://lelelife.bearblog.dev/blog/",
+    "title": "寫 Blog 半年後",
+    "author": "https://lelelife.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T15:00:51.344Z",
+    "last_updated": "2026-12-18T15:00:51.344Z",
+    "published": "2026-12-18T14:07Z"
   }
 ]
