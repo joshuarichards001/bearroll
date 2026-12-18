@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-18T07:00:51.234Z",
+    "last_updated": "2026-12-18T09:00:51.267Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://maxsomewhere.bearblog.dev/to-weronika/",
     "title": "to weronika (poland),",
     "author": "https://maxsomewhere.bearblog.dev",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-18T08:00:51.229Z",
+    "last_updated": "2026-12-18T09:00:51.267Z",
     "published": "2026-12-18T06:26Z"
   },
   {
@@ -151,5 +151,32 @@
     "first_seen": "2026-12-18T08:00:51.229Z",
     "last_updated": "2026-12-18T08:00:51.229Z",
     "published": "2026-12-18T06:54Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/",
+    "title": "There is so much toilet related content in GTA 6",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 5,
+    "first_seen": "2026-12-18T09:00:51.267Z",
+    "last_updated": "2026-12-18T09:00:51.267Z",
+    "published": "2026-12-18T07:30Z"
+  },
+  {
+    "url": "https://blog.solazy.me/202612/",
+    "title": "关于提前预判和亲自感受",
+    "author": "https://blog.solazy.me",
+    "toasts": 3,
+    "first_seen": "2026-12-18T09:00:51.267Z",
+    "last_updated": "2026-12-18T09:00:51.267Z",
+    "published": "2026-12-18T08:00Z"
+  },
+  {
+    "url": "https://wegwijzer.bearblog.dev/de-zeven-departementen-en-hun-belang-voor-de-ontwikkeling-van-de-huidige-mens/",
+    "title": "De zeven departementen en hun belang voor de ontwikkeling van de huidige mens",
+    "author": "https://wegwijzer.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-18T09:00:51.267Z",
+    "last_updated": "2026-12-18T09:00:51.267Z",
+    "published": "2026-12-18T08:59Z"
   }
 ]
