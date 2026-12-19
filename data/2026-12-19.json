@@ -12,9 +12,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/digital-pen-pals/",
     "title": "Digital Pen pals",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 21,
+    "toasts": 23,
     "first_seen": "2026-12-19T02:00:51.679Z",
-    "last_updated": "2026-12-19T13:00:51.292Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
     "published": "2026-12-19T01:59Z"
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://winedown35.bearblog.dev/gratitude/",
     "title": "Gratitude",
     "author": "https://winedown35.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-19T03:00:51.286Z",
-    "last_updated": "2026-12-19T10:00:51.321Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
     "published": "2026-12-19T02:03Z"
   },
   {
@@ -93,9 +93,9 @@
     "url": "https://sususol.bearblog.dev/am-i-selfish-for-wanting-to-share-my-art/",
     "title": "am i selfish for wanting to share my art?",
     "author": "https://sususol.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-19T07:00:51.212Z",
-    "last_updated": "2026-12-19T12:00:51.426Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
     "published": "2026-12-19T05:37Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/i-had-over-400-open-tabs-on-my-phone/",
     "title": "I had over 400 open tabs on my phone",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-19T10:00:51.321Z",
-    "last_updated": "2026-12-19T11:00:51.323Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
     "published": "2026-12-19T07:39Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://pens.me/workflowy-focus-stylus/",
     "title": "Workflowy 极简优化（开关版）",
     "author": "https://pens.me",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-19T12:00:51.426Z",
-    "last_updated": "2026-12-19T12:00:51.426Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
     "published": "2026-12-19T09:38Z"
   },
   {
@@ -313,5 +313,41 @@
     "first_seen": "2026-12-19T13:00:51.292Z",
     "last_updated": "2026-12-19T13:00:51.292Z",
     "published": "2026-12-19T11:56Z"
+  },
+  {
+    "url": "https://robertbirming.com/postroll/",
+    "title": "Postroll",
+    "author": "https://robertbirming.com",
+    "toasts": 3,
+    "first_seen": "2026-12-19T14:00:51.238Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
+    "published": "2026-12-19T13:01Z"
+  },
+  {
+    "url": "https://afterstan.bearblog.dev/something-that-made-me-smile-during-my-run/",
+    "title": "Something that made me smile during my run",
+    "author": "https://afterstan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T14:00:51.238Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
+    "published": "2026-12-19T13:27Z"
+  },
+  {
+    "url": "https://kangminsuk.com/audience/",
+    "title": "관중으로 살기는 싫잖아",
+    "author": "https://kangminsuk.com",
+    "toasts": 2,
+    "first_seen": "2026-12-19T14:00:51.238Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
+    "published": "2026-12-19T13:22Z"
+  },
+  {
+    "url": "https://th.blog.br/manha-de-sabado/",
+    "title": "manhã de sábado",
+    "author": "https://th.blog.br",
+    "toasts": 2,
+    "first_seen": "2026-12-19T14:00:51.238Z",
+    "last_updated": "2026-12-19T14:00:51.238Z",
+    "published": "2026-12-19T13:04Z"
   }
 ]
