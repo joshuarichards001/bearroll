@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 20,
+    "toasts": 21,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-19T06:00:51.404Z",
+    "last_updated": "2026-12-19T08:00:51.321Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -462,9 +462,9 @@
     "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
     "title": "The wastefulness of tech",
     "author": "https://tadaima.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-18T19:00:51.366Z",
-    "last_updated": "2026-12-19T07:00:51.212Z",
+    "last_updated": "2026-12-19T08:00:51.321Z",
     "published": "2026-12-18T18:41Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://thecynicalnerd.bearblog.dev/i-witnessed-the-industrial-revolution-from-my-toilet/",
     "title": "I Witnessed the Industrial Revolution From My Toilet",
     "author": "https://thecynicalnerd.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-18T22:00:51.228Z",
-    "last_updated": "2026-12-19T07:00:51.212Z",
+    "last_updated": "2026-12-19T08:00:51.321Z",
     "published": "2026-12-18T21:06Z"
   },
   {
@@ -655,5 +655,14 @@
     "first_seen": "2026-12-19T03:00:51.286Z",
     "last_updated": "2026-12-19T06:00:51.404Z",
     "published": "2026-12-18T23:54Z"
+  },
+  {
+    "url": "https://secondsteep.bearblog.dev/fascinating-stranger/",
+    "title": "A Fascinating Stranger",
+    "author": "https://secondsteep.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-19T08:00:51.321Z",
+    "last_updated": "2026-12-19T08:00:51.321Z",
+    "published": "2026-12-18T21:30Z"
   }
 ]
