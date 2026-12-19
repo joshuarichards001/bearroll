@@ -210,9 +210,9 @@
     "url": "https://ambers.blog/travel-stories-of-egypt/",
     "title": "Travel stories of Egypt (Part II)",
     "author": "https://ambers.blog",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-18T11:00:51.230Z",
-    "last_updated": "2026-12-18T16:00:51.403Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
     "published": "2026-12-18T10:18Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://itsme.bearblog.dev/anti-evil/",
     "title": "AntI evil",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 13,
+    "toasts": 15,
     "first_seen": "2026-12-18T13:00:51.382Z",
-    "last_updated": "2026-12-18T23:00:51.654Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
     "published": "2026-12-18T12:21Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://secretsofmeowgic.bearblog.dev/when-the-world-goes-beige/",
     "title": "When the World Goes Beige",
     "author": "https://secretsofmeowgic.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-18T13:00:51.382Z",
-    "last_updated": "2026-12-18T21:00:51.216Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
     "published": "2026-12-18T11:53Z"
   },
   {
@@ -444,9 +444,9 @@
     "url": "https://coreyblogs.com/his-doomsday-thoughts/",
     "title": "...his Doomsday thoughts.",
     "author": "https://coreyblogs.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T19:00:51.366Z",
-    "last_updated": "2026-12-18T19:00:51.366Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
     "published": "2026-12-18T15:26Z"
   },
   {
@@ -462,9 +462,9 @@
     "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
     "title": "The wastefulness of tech",
     "author": "https://tadaima.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-18T19:00:51.366Z",
-    "last_updated": "2026-12-18T23:00:51.654Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
     "published": "2026-12-18T18:41Z"
   },
   {
@@ -507,9 +507,9 @@
     "url": "https://coreyblogs.com/the-weekly-ellie-7/",
     "title": "...the weekly Ellie!",
     "author": "https://coreyblogs.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-18T20:00:51.469Z",
-    "last_updated": "2026-12-18T21:00:51.216Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
     "published": "2026-12-18T19:42Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://thecynicalnerd.bearblog.dev/i-witnessed-the-industrial-revolution-from-my-toilet/",
     "title": "I Witnessed the Industrial Revolution From My Toilet",
     "author": "https://thecynicalnerd.bearblog.dev",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-18T22:00:51.228Z",
-    "last_updated": "2026-12-18T23:00:51.654Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
     "published": "2026-12-18T21:06Z"
   },
   {
@@ -601,5 +601,32 @@
     "first_seen": "2026-12-18T23:00:51.654Z",
     "last_updated": "2026-12-18T23:00:51.654Z",
     "published": "2026-12-18T22:00Z"
+  },
+  {
+    "url": "https://shreckoner.bearblog.dev/ai-infra-atlas-08-llm-inference-engines/",
+    "title": "<AI Infra Atlas> 学习笔记08 / LLM INFERENCE ENGINES",
+    "author": "https://shreckoner.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-19T00:00:51.363Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
+    "published": "2026-12-18T22:36Z"
+  },
+  {
+    "url": "https://beachcomber.bearblog.dev/0150/",
+    "title": "0150",
+    "author": "https://beachcomber.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T00:00:51.363Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
+    "published": "2026-12-18T23:26Z"
+  },
+  {
+    "url": "https://pinewind.bearblog.dev/some-thoughts-on-disco-elysium/",
+    "title": "some thoughts on Disco Elysium",
+    "author": "https://pinewind.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T00:00:51.363Z",
+    "last_updated": "2026-12-19T00:00:51.363Z",
+    "published": "2026-12-18T23:15Z"
   }
 ]
