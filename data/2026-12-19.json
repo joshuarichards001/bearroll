@@ -3,18 +3,18 @@
     "url": "https://halinu.bearblog.dev/i-cant-consume-digital-content-normally-anymore/",
     "title": "I can’t consume digital content normally anymore",
     "author": "https://halinu.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-19T01:00:51.298Z",
-    "last_updated": "2026-12-19T01:00:51.298Z",
+    "last_updated": "2026-12-19T11:00:51.323Z",
     "published": "2026-12-19T00:10Z"
   },
   {
     "url": "https://elliesunsettledmind.bearblog.dev/digital-pen-pals/",
     "title": "Digital Pen pals",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 14,
+    "toasts": 18,
     "first_seen": "2026-12-19T02:00:51.679Z",
-    "last_updated": "2026-12-19T10:00:51.321Z",
+    "last_updated": "2026-12-19T11:00:51.323Z",
     "published": "2026-12-19T01:59Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/i-had-over-400-open-tabs-on-my-phone/",
     "title": "I had over 400 open tabs on my phone",
     "author": "https://blog.lauramichet.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-19T10:00:51.321Z",
-    "last_updated": "2026-12-19T10:00:51.321Z",
+    "last_updated": "2026-12-19T11:00:51.323Z",
     "published": "2026-12-19T07:39Z"
   },
   {
@@ -196,5 +196,41 @@
     "first_seen": "2026-12-19T10:00:51.321Z",
     "last_updated": "2026-12-19T10:00:51.321Z",
     "published": "2026-12-19T01:58Z"
+  },
+  {
+    "url": "https://hospitalshakira.bearblog.dev/postal/",
+    "title": "Postal",
+    "author": "https://hospitalshakira.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-19T11:00:51.323Z",
+    "last_updated": "2026-12-19T11:00:51.323Z",
+    "published": "2026-12-19T09:55Z"
+  },
+  {
+    "url": "https://mgx.bearblog.dev/how-to-mount-a-storage-box-on-macos-with-rclone/",
+    "title": "How to mount a storage box on macOS with rclone",
+    "author": "https://mgx.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T11:00:51.323Z",
+    "last_updated": "2026-12-19T11:00:51.323Z",
+    "published": "2026-12-19T10:52Z"
+  },
+  {
+    "url": "https://blog.ghardatradewa.com/on-buying-and-fixing-my-first-espresso-machine/",
+    "title": "on buying and FIXING my first espresso machine",
+    "author": "https://blog.ghardatradewa.com",
+    "toasts": 2,
+    "first_seen": "2026-12-19T11:00:51.323Z",
+    "last_updated": "2026-12-19T11:00:51.323Z",
+    "published": "2026-12-19T09:22Z"
+  },
+  {
+    "url": "https://okkyachmad.com/barangkali-ada-yang-membutuhkan/",
+    "title": "Barangkali Ada yang Membutuhkan",
+    "author": "https://okkyachmad.com",
+    "toasts": 2,
+    "first_seen": "2026-12-19T11:00:51.323Z",
+    "last_updated": "2026-12-19T11:00:51.323Z",
+    "published": "2026-12-19T09:13Z"
   }
 ]
