@@ -12,9 +12,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/digital-pen-pals/",
     "title": "Digital Pen pals",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-19T02:00:51.679Z",
-    "last_updated": "2026-12-19T03:00:51.286Z",
+    "last_updated": "2026-12-19T05:00:51.274Z",
     "published": "2026-12-19T01:59Z"
   },
   {
@@ -61,5 +61,14 @@
     "first_seen": "2026-12-19T04:00:51.226Z",
     "last_updated": "2026-12-19T04:00:51.226Z",
     "published": "2026-12-19T01:59Z"
+  },
+  {
+    "url": "https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/",
+    "title": "Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models",
+    "author": "https://ighoshsubho.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-19T05:00:51.274Z",
+    "last_updated": "2026-12-19T05:00:51.274Z",
+    "published": "2026-12-19T04:55Z"
   }
 ]
