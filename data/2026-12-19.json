@@ -408,9 +408,9 @@
     "url": "https://www.natemeyvis.com/reading-notes-you-can-just-do-things/",
     "title": "Reading notes: 'You Can Just Do Things'",
     "author": "https://www.natemeyvis.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-19T16:00:51.230Z",
-    "last_updated": "2026-12-19T17:00:51.329Z",
+    "last_updated": "2026-12-19T22:00:51.409Z",
     "published": "2026-12-19T15:23Z"
   },
   {
@@ -525,9 +525,9 @@
     "url": "https://saigonsam.com/night-time-is-the-right-time/",
     "title": "Night Time Is the Right Time",
     "author": "https://saigonsam.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-19T18:00:51.427Z",
-    "last_updated": "2026-12-19T20:00:51.342Z",
+    "last_updated": "2026-12-19T22:00:51.409Z",
     "published": "2026-12-19T17:45Z"
   },
   {
@@ -552,18 +552,18 @@
     "url": "https://current.bearblog.dev/the-square/",
     "title": "The Square",
     "author": "https://current.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-19T18:00:51.427Z",
-    "last_updated": "2026-12-19T18:00:51.427Z",
+    "last_updated": "2026-12-19T22:00:51.409Z",
     "published": "2026-12-19T16:48Z"
   },
   {
     "url": "https://neutrinobathing.com/taking-refuge/",
     "title": "TAKING REFUGE",
     "author": "https://neutrinobathing.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-19T19:00:51.211Z",
-    "last_updated": "2026-12-19T19:00:51.211Z",
+    "last_updated": "2026-12-19T22:00:51.409Z",
     "published": "2026-12-19T18:15Z"
   },
   {
@@ -633,9 +633,9 @@
     "url": "https://grendels-stepdad.bearblog.dev/crows-2026-in-elfgames/",
     "title": "Crow's 2026 in Elfgames",
     "author": "https://grendels-stepdad.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-19T21:00:51.457Z",
-    "last_updated": "2026-12-19T21:00:51.457Z",
+    "last_updated": "2026-12-19T22:00:51.409Z",
     "published": "2026-12-19T20:29Z"
   },
   {
@@ -682,5 +682,14 @@
     "first_seen": "2026-12-19T21:00:51.457Z",
     "last_updated": "2026-12-19T21:00:51.457Z",
     "published": "2026-12-19T20:36Z"
+  },
+  {
+    "url": "https://o4fs.bearblog.dev/newsletter-pop/",
+    "title": "newsletter pop",
+    "author": "https://o4fs.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T22:00:51.409Z",
+    "last_updated": "2026-12-19T22:00:51.409Z",
+    "published": "2026-12-19T21:22Z"
   }
 ]
