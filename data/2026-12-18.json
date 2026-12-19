@@ -84,9 +84,9 @@
     "url": "https://jetgirl.art/gave-the-netbook-a-name/",
     "title": "Gave the Netbook a name...",
     "author": "https://jetgirl.art",
-    "toasts": 23,
+    "toasts": 24,
     "first_seen": "2026-12-18T07:00:51.234Z",
-    "last_updated": "2026-12-19T17:00:51.329Z",
+    "last_updated": "2026-12-19T19:00:51.211Z",
     "published": "2026-12-18T04:41Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://maxsomewhere.bearblog.dev/to-weronika/",
     "title": "to weronika (poland),",
     "author": "https://maxsomewhere.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-18T08:00:51.229Z",
-    "last_updated": "2026-12-19T18:00:51.427Z",
+    "last_updated": "2026-12-19T19:00:51.211Z",
     "published": "2026-12-18T06:26Z"
   },
   {
@@ -462,9 +462,9 @@
     "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
     "title": "The wastefulness of tech",
     "author": "https://tadaima.bearblog.dev",
-    "toasts": 180,
+    "toasts": 202,
     "first_seen": "2026-12-18T19:00:51.366Z",
-    "last_updated": "2026-12-19T18:00:51.427Z",
+    "last_updated": "2026-12-19T19:00:51.211Z",
     "published": "2026-12-18T18:41Z"
   },
   {
@@ -664,5 +664,14 @@
     "first_seen": "2026-12-19T08:00:51.321Z",
     "last_updated": "2026-12-19T08:00:51.321Z",
     "published": "2026-12-18T21:30Z"
+  },
+  {
+    "url": "https://idraluna-archives.bearblog.dev/untitled-underworld-section-d/",
+    "title": "Untitled Underworld Section D",
+    "author": "https://idraluna-archives.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-19T19:00:51.211Z",
+    "last_updated": "2026-12-19T19:00:51.211Z",
+    "published": "2026-12-18T23:23Z"
   }
 ]
