@@ -93,9 +93,9 @@
     "url": "https://sususol.bearblog.dev/am-i-selfish-for-wanting-to-share-my-art/",
     "title": "am i selfish for wanting to share my art?",
     "author": "https://sususol.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-19T07:00:51.212Z",
-    "last_updated": "2026-12-19T20:00:51.342Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
     "published": "2026-12-19T05:37Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://abloggymess.com/solitary-confinement-with-212-baths/",
     "title": "Solitary Confinement with 2½ Baths",
     "author": "https://abloggymess.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-19T17:00:51.329Z",
-    "last_updated": "2026-12-19T18:00:51.427Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
     "published": "2026-12-19T16:20Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://ramblingfox.bearblog.dev/top-15-albums-of-2026/",
     "title": "Flint Presents: Top 15 of 2026",
     "author": "https://ramblingfox.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-19T21:00:51.457Z",
-    "last_updated": "2026-12-19T21:00:51.457Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
     "published": "2026-12-19T19:37Z"
   },
   {
@@ -691,5 +691,59 @@
     "first_seen": "2026-12-19T22:00:51.409Z",
     "last_updated": "2026-12-19T22:00:51.409Z",
     "published": "2026-12-19T21:22Z"
+  },
+  {
+    "url": "https://nanoujeanne.bearblog.dev/silence/",
+    "title": "Silence",
+    "author": "https://nanoujeanne.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
+    "published": "2026-12-19T22:59Z"
+  },
+  {
+    "url": "https://nanoujeanne.bearblog.dev/sortir/",
+    "title": "Sortir",
+    "author": "https://nanoujeanne.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
+    "published": "2026-12-19T22:58Z"
+  },
+  {
+    "url": "https://beachcomber.bearblog.dev/0151/",
+    "title": "0151",
+    "author": "https://beachcomber.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
+    "published": "2026-12-19T22:54Z"
+  },
+  {
+    "url": "https://shreckoner.bearblog.dev/4707/",
+    "title": "心的远行",
+    "author": "https://shreckoner.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
+    "published": "2026-12-19T22:16Z"
+  },
+  {
+    "url": "https://o4fs.bearblog.dev/the-lacking-rhyme/",
+    "title": "the lacking rhyme",
+    "author": "https://o4fs.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
+    "published": "2026-12-19T21:38Z"
+  },
+  {
+    "url": "https://tiramisu.bearblog.dev/dumbphone2/",
+    "title": "i got a dumbphone!",
+    "author": "https://tiramisu.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-19T23:00:51.421Z",
+    "published": "2026-12-19T21:04Z"
   }
 ]
