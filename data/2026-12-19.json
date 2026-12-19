@@ -12,9 +12,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/digital-pen-pals/",
     "title": "Digital Pen pals",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 18,
+    "toasts": 21,
     "first_seen": "2026-12-19T02:00:51.679Z",
-    "last_updated": "2026-12-19T11:00:51.323Z",
+    "last_updated": "2026-12-19T13:00:51.292Z",
     "published": "2026-12-19T01:59Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://blog.happyfellow.dev/osteoporosis-of-the-mind/",
     "title": "Osteoporosis of the mind",
     "author": "https://blog.happyfellow.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-19T09:00:51.481Z",
-    "last_updated": "2026-12-19T09:00:51.481Z",
+    "last_updated": "2026-12-19T13:00:51.292Z",
     "published": "2026-12-19T07:40Z"
   },
   {
@@ -268,5 +268,50 @@
     "first_seen": "2026-12-19T12:00:51.426Z",
     "last_updated": "2026-12-19T12:00:51.426Z",
     "published": "2026-12-19T09:35Z"
+  },
+  {
+    "url": "https://hendrvx.bearblog.dev/the-fingerprint-you-didnt-choose/",
+    "title": "The Fingerprint You Didn't Choose",
+    "author": "https://hendrvx.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-19T13:00:51.292Z",
+    "last_updated": "2026-12-19T13:00:51.292Z",
+    "published": "2026-12-19T12:33Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/um-presente-inesperado/",
+    "title": "Um presente inesperado",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-19T13:00:51.292Z",
+    "last_updated": "2026-12-19T13:00:51.292Z",
+    "published": "2026-12-19T12:26Z"
+  },
+  {
+    "url": "https://serinkaya.fyi/turpid-oh-an-accordion-art-book/",
+    "title": "Turpid-Oh! // An Accordion Zine",
+    "author": "https://serinkaya.fyi",
+    "toasts": 2,
+    "first_seen": "2026-12-19T13:00:51.292Z",
+    "last_updated": "2026-12-19T13:00:51.292Z",
+    "published": "2026-12-19T12:36Z"
+  },
+  {
+    "url": "https://anonymous-wanderers.life/encryption-delirium/",
+    "title": "Encryption delirium",
+    "author": "https://anonymous-wanderers.life",
+    "toasts": 2,
+    "first_seen": "2026-12-19T13:00:51.292Z",
+    "last_updated": "2026-12-19T13:00:51.292Z",
+    "published": "2026-12-19T12:11Z"
+  },
+  {
+    "url": "https://randomideas.io/the-lost-champions/",
+    "title": "The Lost Champions",
+    "author": "https://randomideas.io",
+    "toasts": 2,
+    "first_seen": "2026-12-19T13:00:51.292Z",
+    "last_updated": "2026-12-19T13:00:51.292Z",
+    "published": "2026-12-19T11:56Z"
   }
 ]
