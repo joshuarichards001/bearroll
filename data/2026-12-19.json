@@ -30,9 +30,9 @@
     "url": "https://winedown35.bearblog.dev/gratitude/",
     "title": "Gratitude",
     "author": "https://winedown35.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-19T03:00:51.286Z",
-    "last_updated": "2026-12-19T03:00:51.286Z",
+    "last_updated": "2026-12-19T06:00:51.404Z",
     "published": "2026-12-19T02:03Z"
   },
   {
@@ -70,5 +70,14 @@
     "first_seen": "2026-12-19T05:00:51.274Z",
     "last_updated": "2026-12-19T05:00:51.274Z",
     "published": "2026-12-19T04:55Z"
+  },
+  {
+    "url": "https://notes.partlark.com/iata-travel-centre-for-intl-travel-requirements/",
+    "title": "IATA Travel Centre - for international travel requirements",
+    "author": "https://notes.partlark.com",
+    "toasts": 2,
+    "first_seen": "2026-12-19T06:00:51.404Z",
+    "last_updated": "2026-12-19T06:00:51.404Z",
+    "published": "2026-12-19T05:53Z"
   }
 ]
