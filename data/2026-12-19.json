@@ -12,9 +12,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/digital-pen-pals/",
     "title": "Digital Pen pals",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 9,
+    "toasts": 13,
     "first_seen": "2026-12-19T02:00:51.679Z",
-    "last_updated": "2026-12-19T05:00:51.274Z",
+    "last_updated": "2026-12-19T09:00:51.481Z",
     "published": "2026-12-19T01:59Z"
   },
   {
@@ -93,9 +93,9 @@
     "url": "https://sususol.bearblog.dev/am-i-selfish-for-wanting-to-share-my-art/",
     "title": "am i selfish for wanting to share my art?",
     "author": "https://sususol.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-19T07:00:51.212Z",
-    "last_updated": "2026-12-19T07:00:51.212Z",
+    "last_updated": "2026-12-19T09:00:51.481Z",
     "published": "2026-12-19T05:37Z"
   },
   {
@@ -106,5 +106,50 @@
     "first_seen": "2026-12-19T08:00:51.321Z",
     "last_updated": "2026-12-19T08:00:51.321Z",
     "published": "2026-12-19T07:05Z"
+  },
+  {
+    "url": "https://blog.happyfellow.dev/osteoporosis-of-the-mind/",
+    "title": "Osteoporosis of the mind",
+    "author": "https://blog.happyfellow.dev",
+    "toasts": 7,
+    "first_seen": "2026-12-19T09:00:51.481Z",
+    "last_updated": "2026-12-19T09:00:51.481Z",
+    "published": "2026-12-19T07:40Z"
+  },
+  {
+    "url": "https://annoflo.net/ups-hate/",
+    "title": "A Tired Tirade about UPS",
+    "author": "https://annoflo.net",
+    "toasts": 3,
+    "first_seen": "2026-12-19T09:00:51.481Z",
+    "last_updated": "2026-12-19T09:00:51.481Z",
+    "published": "2026-12-19T08:48Z"
+  },
+  {
+    "url": "https://killingmythscom.bearblog.dev/the-twilight-of-the-priests-return-to-grassroots-work-just-plain-honest-work/",
+    "title": "The Twilight of the Priests. Return to Grassroots Work… Just Plain, Honest Work",
+    "author": "https://killingmythscom.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T09:00:51.481Z",
+    "last_updated": "2026-12-19T09:00:51.481Z",
+    "published": "2026-12-19T07:54Z"
+  },
+  {
+    "url": "https://blogbysophiamarie.bearblog.dev/2027-goals/",
+    "title": "2027 Goals",
+    "author": "https://blogbysophiamarie.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T09:00:51.481Z",
+    "last_updated": "2026-12-19T09:00:51.481Z",
+    "published": "2026-12-19T03:41Z"
+  },
+  {
+    "url": "https://dead-internet.bearblog.dev/why-do-i-know-my-future/",
+    "title": "Why do I know my future?",
+    "author": "https://dead-internet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T09:00:51.481Z",
+    "last_updated": "2026-12-19T09:00:51.481Z",
+    "published": "2026-12-19T00:28Z"
   }
 ]
