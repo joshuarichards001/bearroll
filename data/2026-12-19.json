@@ -12,9 +12,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/digital-pen-pals/",
     "title": "Digital Pen pals",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 25,
+    "toasts": 26,
     "first_seen": "2026-12-19T02:00:51.679Z",
-    "last_updated": "2026-12-19T18:00:51.427Z",
+    "last_updated": "2026-12-19T20:00:51.342Z",
     "published": "2026-12-19T01:59Z"
   },
   {
@@ -93,9 +93,9 @@
     "url": "https://sususol.bearblog.dev/am-i-selfish-for-wanting-to-share-my-art/",
     "title": "am i selfish for wanting to share my art?",
     "author": "https://sususol.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-19T07:00:51.212Z",
-    "last_updated": "2026-12-19T19:00:51.211Z",
+    "last_updated": "2026-12-19T20:00:51.342Z",
     "published": "2026-12-19T05:37Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/i-had-over-400-open-tabs-on-my-phone/",
     "title": "I had over 400 open tabs on my phone",
     "author": "https://blog.lauramichet.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-19T10:00:51.321Z",
-    "last_updated": "2026-12-19T19:00:51.211Z",
+    "last_updated": "2026-12-19T20:00:51.342Z",
     "published": "2026-12-19T07:39Z"
   },
   {
@@ -525,9 +525,9 @@
     "url": "https://saigonsam.com/night-time-is-the-right-time/",
     "title": "Night Time Is the Right Time",
     "author": "https://saigonsam.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-19T18:00:51.427Z",
-    "last_updated": "2026-12-19T19:00:51.211Z",
+    "last_updated": "2026-12-19T20:00:51.342Z",
     "published": "2026-12-19T17:45Z"
   },
   {
@@ -592,5 +592,23 @@
     "first_seen": "2026-12-19T19:00:51.211Z",
     "last_updated": "2026-12-19T19:00:51.211Z",
     "published": "2026-12-19T16:49Z"
+  },
+  {
+    "url": "https://goyavoyage.bearblog.dev/two-sapphic-weekends-in-paris-one-year-apart/",
+    "title": "Two sapphic weekends in Paris, one year apart",
+    "author": "https://goyavoyage.bearblog.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-19T20:00:51.342Z",
+    "last_updated": "2026-12-19T20:00:51.342Z",
+    "published": "2026-12-19T18:39Z"
+  },
+  {
+    "url": "https://frum.bearblog.dev/journey/",
+    "title": "Journey",
+    "author": "https://frum.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-19T20:00:51.342Z",
+    "last_updated": "2026-12-19T20:00:51.342Z",
+    "published": "2026-12-19T18:36Z"
   }
 ]
