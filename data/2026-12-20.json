@@ -21,9 +21,9 @@
     "url": "https://usamin.bearblog.dev/thoughts-on-xkcd/",
     "title": "A lot of people on here have what I'd call a \"Great Replacement\" view of \"social media\"",
     "author": "https://usamin.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-20T03:00:51.240Z",
-    "last_updated": "2026-12-20T12:00:51.354Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
     "published": "2026-12-20T01:37Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://idraluna-archives.bearblog.dev/zurth-version-4/",
     "title": "Zurth Version 4",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-20T08:00:51.237Z",
-    "last_updated": "2026-12-20T10:00:51.207Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
     "published": "2026-12-20T07:11Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://o4fs.bearblog.dev/never-a-writer/",
     "title": "never a writer",
     "author": "https://o4fs.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T11:00:51.331Z",
-    "last_updated": "2026-12-20T11:00:51.331Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
     "published": "2026-12-20T10:04Z"
   },
   {
@@ -219,9 +219,9 @@
     "url": "https://blog.ogremilkshake.com/feeding/",
     "title": "Feeding",
     "author": "https://blog.ogremilkshake.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T12:00:51.354Z",
-    "last_updated": "2026-12-20T12:00:51.354Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
     "published": "2026-12-20T11:49Z"
   },
   {
@@ -255,9 +255,63 @@
     "url": "https://semdominio.bearblog.dev/chorona/",
     "title": "Chorona",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T13:00:51.222Z",
-    "last_updated": "2026-12-20T13:00:51.222Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
     "published": "2026-12-20T12:51Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/what-does-llm-really-stand-for/",
+    "title": "What does 'LLM' really stand for?",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
+    "published": "2026-12-20T12:41Z"
+  },
+  {
+    "url": "https://sageandsiren.co.uk/bear-blog-question-challenge/",
+    "title": "blog question challenge",
+    "author": "https://sageandsiren.co.uk",
+    "toasts": 3,
+    "first_seen": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
+    "published": "2026-12-20T11:35Z"
+  },
+  {
+    "url": "https://absurdthoughts.bearblog.dev/waiting-for-life-to-happen-to-you/",
+    "title": "waiting for life to happen to you",
+    "author": "https://absurdthoughts.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
+    "published": "2026-12-20T12:51Z"
+  },
+  {
+    "url": "https://xoxoebv.bearblog.dev/24-days-until-thailand/",
+    "title": "24 Days Until Thailand",
+    "author": "https://xoxoebv.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
+    "published": "2026-12-20T12:00Z"
+  },
+  {
+    "url": "https://blog.jimwei.ca/three-minutes-of-passion/",
+    "title": "Three minutes of passion",
+    "author": "https://blog.jimwei.ca",
+    "toasts": 2,
+    "first_seen": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
+    "published": "2026-12-20T11:52Z"
+  },
+  {
+    "url": "https://serinkaya.fyi/fuck-control-z/",
+    "title": "Never Undo!",
+    "author": "https://serinkaya.fyi",
+    "toasts": 2,
+    "first_seen": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T14:00:51.317Z",
+    "published": "2026-12-20T10:36Z"
   }
 ]
