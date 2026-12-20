@@ -255,18 +255,18 @@
     "url": "https://semdominio.bearblog.dev/chorona/",
     "title": "Chorona",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T13:00:51.222Z",
-    "last_updated": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
     "published": "2026-12-20T12:51Z"
   },
   {
     "url": "https://itsme.bearblog.dev/what-does-llm-really-stand-for/",
     "title": "What does 'LLM' really stand for?",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-20T14:00:51.317Z",
-    "last_updated": "2026-12-20T17:00:51.514Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
     "published": "2026-12-20T12:41Z"
   },
   {
@@ -345,18 +345,18 @@
     "url": "https://jonathansimmons.ca/the-internet-was-somewhere-you-went/",
     "title": "the internet was somewhere you went",
     "author": "https://jonathansimmons.ca",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T18:00:51.492Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
     "published": "2026-12-20T15:19Z"
   },
   {
     "url": "https://robertbirming.com/tldr/",
     "title": "TL;DR",
     "author": "https://robertbirming.com",
-    "toasts": 10,
+    "toasts": 17,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T18:00:51.492Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
     "published": "2026-12-20T15:24Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://saigonsam.com/the-elephant-in-my-room/",
     "title": "The Elephant in My Room",
     "author": "https://saigonsam.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-20T17:00:51.514Z",
-    "last_updated": "2026-12-20T18:00:51.492Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
     "published": "2026-12-20T15:54Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://coreyblogs.com/a-san-francisco-sunset-swap/",
     "title": "...a San Francisco sunset swap!",
     "author": "https://coreyblogs.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-20T17:00:51.514Z",
-    "last_updated": "2026-12-20T18:00:51.492Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
     "published": "2026-12-20T16:37Z"
   },
   {
@@ -466,5 +466,41 @@
     "first_seen": "2026-12-20T18:00:51.492Z",
     "last_updated": "2026-12-20T18:00:51.492Z",
     "published": "2026-12-20T15:52Z"
+  },
+  {
+    "url": "https://achyutjoshi.blog/office-spaces/",
+    "title": "The last day at Greendesk",
+    "author": "https://achyutjoshi.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
+    "published": "2026-12-20T18:35Z"
+  },
+  {
+    "url": "https://nostalgia.bearblog.dev/bird-shit/",
+    "title": "Do birds shit on us out or malice or carelessness?",
+    "author": "https://nostalgia.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
+    "published": "2026-12-20T18:26Z"
+  },
+  {
+    "url": "https://hannahis.online/an-introduction-of-sorts/",
+    "title": "an introduction of sorts",
+    "author": "https://hannahis.online",
+    "toasts": 2,
+    "first_seen": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
+    "published": "2026-12-20T18:09Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/week-51-2026/",
+    "title": "week #51",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T19:00:51.339Z",
+    "published": "2026-12-20T15:05Z"
   }
 ]
