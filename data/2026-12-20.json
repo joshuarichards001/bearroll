@@ -21,9 +21,9 @@
     "url": "https://usamin.bearblog.dev/thoughts-on-xkcd/",
     "title": "A lot of people on here have what I'd call a \"Great Replacement\" view of \"social media\"",
     "author": "https://usamin.bearblog.dev",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-20T03:00:51.240Z",
-    "last_updated": "2026-12-20T11:00:51.331Z",
+    "last_updated": "2026-12-20T12:00:51.354Z",
     "published": "2026-12-20T01:37Z"
   },
   {
@@ -156,18 +156,18 @@
     "url": "https://kleinelaube.bearblog.dev/6286/",
     "title": "집구석",
     "author": "https://kleinelaube.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-20T10:00:51.207Z",
-    "last_updated": "2026-12-20T10:00:51.207Z",
+    "last_updated": "2026-12-20T12:00:51.354Z",
     "published": "2026-12-20T08:35Z"
   },
   {
     "url": "https://adriftingleaf.com/tao-te-ching-verse-1/",
     "title": "Tao Te Ching - Verse 1",
     "author": "https://adriftingleaf.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T10:00:51.207Z",
-    "last_updated": "2026-12-20T11:00:51.331Z",
+    "last_updated": "2026-12-20T12:00:51.354Z",
     "published": "2026-12-20T09:35Z"
   },
   {
@@ -205,5 +205,41 @@
     "first_seen": "2026-12-20T11:00:51.331Z",
     "last_updated": "2026-12-20T11:00:51.331Z",
     "published": "2026-12-20T04:56Z"
+  },
+  {
+    "url": "https://blog.fallible.net/revolutionary-fiction-late-2020s/",
+    "title": "Revolutionary Fiction in the Late 2020s",
+    "author": "https://blog.fallible.net",
+    "toasts": 3,
+    "first_seen": "2026-12-20T12:00:51.354Z",
+    "last_updated": "2026-12-20T12:00:51.354Z",
+    "published": "2026-12-20T11:01Z"
+  },
+  {
+    "url": "https://blog.ogremilkshake.com/feeding/",
+    "title": "Feeding",
+    "author": "https://blog.ogremilkshake.com",
+    "toasts": 2,
+    "first_seen": "2026-12-20T12:00:51.354Z",
+    "last_updated": "2026-12-20T12:00:51.354Z",
+    "published": "2026-12-20T11:49Z"
+  },
+  {
+    "url": "https://cult247.bearblog.dev/the-masturbators-heart-2023/",
+    "title": "The Masturbator’s Heart (2023)",
+    "author": "https://cult247.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T12:00:51.354Z",
+    "last_updated": "2026-12-20T12:00:51.354Z",
+    "published": "2026-12-20T10:49Z"
+  },
+  {
+    "url": "https://hescaide.me/tools-annoyances/",
+    "title": "From tools to annoyances",
+    "author": "https://hescaide.me",
+    "toasts": 2,
+    "first_seen": "2026-12-20T12:00:51.354Z",
+    "last_updated": "2026-12-20T12:00:51.354Z",
+    "published": "2026-12-20T06:16Z"
   }
 ]
