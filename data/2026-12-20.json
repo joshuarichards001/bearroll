@@ -21,9 +21,9 @@
     "url": "https://usamin.bearblog.dev/thoughts-on-xkcd/",
     "title": "A lot of people on here have what I'd call a \"Great Replacement\" view of \"social media\"",
     "author": "https://usamin.bearblog.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-20T03:00:51.240Z",
-    "last_updated": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
     "published": "2026-12-20T01:37Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://evergreengames.bearblog.dev/ttrpgs-as-debate/",
     "title": "TTRPGs as Debate",
     "author": "https://evergreengames.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-20T09:00:51.398Z",
-    "last_updated": "2026-12-20T11:00:51.331Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
     "published": "2026-12-20T08:09Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://itsme.bearblog.dev/what-does-llm-really-stand-for/",
     "title": "What does 'LLM' really stand for?",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-20T14:00:51.317Z",
-    "last_updated": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
     "published": "2026-12-20T12:41Z"
   },
   {
@@ -327,18 +327,63 @@
     "url": "https://tiramisu.bearblog.dev/blind-date/",
     "title": "from special it's not very far to Alone",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-20T15:00:51.323Z",
-    "last_updated": "2026-12-20T15:00:51.323Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
     "published": "2026-12-20T13:39Z"
   },
   {
     "url": "https://jamesandjess.uk/se-asia-part-3-chiang-mai/",
     "title": "SE Asia: Part 3 – Chiang Mai",
     "author": "https://jamesandjess.uk",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T15:00:51.323Z",
-    "last_updated": "2026-12-20T15:00:51.323Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
     "published": "2026-12-20T13:34Z"
+  },
+  {
+    "url": "https://jonathansimmons.ca/the-internet-was-somewhere-you-went/",
+    "title": "the internet was somewhere you went",
+    "author": "https://jonathansimmons.ca",
+    "toasts": 6,
+    "first_seen": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
+    "published": "2026-12-20T15:19Z"
+  },
+  {
+    "url": "https://robertbirming.com/tldr/",
+    "title": "TL;DR",
+    "author": "https://robertbirming.com",
+    "toasts": 2,
+    "first_seen": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
+    "published": "2026-12-20T15:24Z"
+  },
+  {
+    "url": "https://maythecliche.bearblog.dev/meditations-for-mortals-youll-never-have-it-all-figured-out/",
+    "title": "Meditations For Mortals: You'll Never Have It All Figured Out",
+    "author": "https://maythecliche.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
+    "published": "2026-12-20T15:17Z"
+  },
+  {
+    "url": "https://saturday.bearblog.dev/feeds/",
+    "title": "Feeds",
+    "author": "https://saturday.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
+    "published": "2026-12-20T14:52Z"
+  },
+  {
+    "url": "https://73pctgeek.com/weekly-links-26-51/",
+    "title": "Weekly Links 26-51",
+    "author": "https://73pctgeek.com",
+    "toasts": 2,
+    "first_seen": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T16:00:51.298Z",
+    "published": "2026-12-20T14:52Z"
   }
 ]
