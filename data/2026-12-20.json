@@ -48,9 +48,9 @@
     "url": "https://playpretend.fyi/reviews/doomsong/",
     "title": "Doomsong",
     "author": "https://playpretend.fyi",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T04:00:51.208Z",
-    "last_updated": "2026-12-20T04:00:51.208Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
     "published": "2026-12-20T03:13Z"
   },
   {
@@ -244,11 +244,11 @@
   },
   {
     "url": "https://blog.elleenpan.com/co-day-2-iowa-city-lincoln-ne/",
-    "title": "CO Day -2: Iowa City -> Lincoln, NE",
+    "title": "CO Day 2: Iowa City -> Lincoln, NE",
     "author": "https://blog.elleenpan.com",
     "toasts": 2,
     "first_seen": "2026-12-20T13:00:51.222Z",
-    "last_updated": "2026-12-20T13:00:51.222Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
     "published": "2026-12-20T03:22Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://itsme.bearblog.dev/what-does-llm-really-stand-for/",
     "title": "What does 'LLM' really stand for?",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-20T14:00:51.317Z",
-    "last_updated": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
     "published": "2026-12-20T12:41Z"
   },
   {
@@ -318,45 +318,45 @@
     "url": "https://freyncis.bearblog.dev/finished-games/",
     "title": "Finished Games",
     "author": "https://freyncis.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T15:00:51.323Z",
-    "last_updated": "2026-12-20T15:00:51.323Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
     "published": "2026-12-20T14:01Z"
   },
   {
     "url": "https://tiramisu.bearblog.dev/blind-date/",
     "title": "from special it's not very far to Alone",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-20T15:00:51.323Z",
-    "last_updated": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
     "published": "2026-12-20T13:39Z"
   },
   {
     "url": "https://jamesandjess.uk/se-asia-part-3-chiang-mai/",
     "title": "SE Asia: Part 3 – Chiang Mai",
     "author": "https://jamesandjess.uk",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T15:00:51.323Z",
-    "last_updated": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
     "published": "2026-12-20T13:34Z"
   },
   {
     "url": "https://jonathansimmons.ca/the-internet-was-somewhere-you-went/",
     "title": "the internet was somewhere you went",
     "author": "https://jonathansimmons.ca",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
     "published": "2026-12-20T15:19Z"
   },
   {
     "url": "https://robertbirming.com/tldr/",
     "title": "TL;DR",
     "author": "https://robertbirming.com",
-    "toasts": 2,
+    "toasts": 6,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T16:00:51.298Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
     "published": "2026-12-20T15:24Z"
   },
   {
@@ -385,5 +385,50 @@
     "first_seen": "2026-12-20T16:00:51.298Z",
     "last_updated": "2026-12-20T16:00:51.298Z",
     "published": "2026-12-20T14:52Z"
+  },
+  {
+    "url": "https://saigonsam.com/the-elephant-in-my-room/",
+    "title": "The Elephant in My Room",
+    "author": "https://saigonsam.com",
+    "toasts": 6,
+    "first_seen": "2026-12-20T17:00:51.514Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
+    "published": "2026-12-20T15:54Z"
+  },
+  {
+    "url": "https://aquestionmore.bearblog.dev/sisyphus-in-pieces-give-and-take/",
+    "title": "Sisyphus in Pieces—Give. And Take",
+    "author": "https://aquestionmore.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-20T17:00:51.514Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
+    "published": "2026-12-20T15:39Z"
+  },
+  {
+    "url": "https://coreyblogs.com/a-san-francisco-sunset-swap/",
+    "title": "...a San Francisco sunset swap!",
+    "author": "https://coreyblogs.com",
+    "toasts": 3,
+    "first_seen": "2026-12-20T17:00:51.514Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
+    "published": "2026-12-20T16:37Z"
+  },
+  {
+    "url": "https://rabbit-reading.bearblog.dev/day-59-etheridge-knight/",
+    "title": "Day 59: Etheridge Knight, Sigizmund Krzhizhanovsky, Andrew Katzenstein",
+    "author": "https://rabbit-reading.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T17:00:51.514Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
+    "published": "2026-12-20T16:22Z"
+  },
+  {
+    "url": "https://73pctgeek.com/steam-replay-2026/",
+    "title": "Steam Replay 2026",
+    "author": "https://73pctgeek.com",
+    "toasts": 2,
+    "first_seen": "2026-12-20T17:00:51.514Z",
+    "last_updated": "2026-12-20T17:00:51.514Z",
+    "published": "2026-12-20T15:42Z"
   }
 ]
