@@ -66,9 +66,9 @@
     "url": "https://kusai.bearblog.dev/2026-12-20/",
     "title": "形如麻枝准的地味",
     "author": "https://kusai.bearblog.dev",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-20T05:00:51.236Z",
-    "last_updated": "2026-12-20T05:00:51.236Z",
+    "last_updated": "2026-12-20T07:00:51.297Z",
     "published": "2026-12-20T00:00Z"
   },
   {
@@ -124,5 +124,14 @@
     "first_seen": "2026-12-20T06:00:51.320Z",
     "last_updated": "2026-12-20T06:00:51.320Z",
     "published": "2026-12-20T04:30Z"
+  },
+  {
+    "url": "https://dead-internet.bearblog.dev/its-always-the-little-things/",
+    "title": "It's always the little things",
+    "author": "https://dead-internet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T07:00:51.297Z",
+    "last_updated": "2026-12-20T07:00:51.297Z",
+    "published": "2026-12-20T01:38Z"
   }
 ]
