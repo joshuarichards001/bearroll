@@ -210,9 +210,9 @@
     "url": "https://blog.fallible.net/revolutionary-fiction-late-2020s/",
     "title": "Revolutionary Fiction in the Late 2020s",
     "author": "https://blog.fallible.net",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T12:00:51.354Z",
-    "last_updated": "2026-12-20T12:00:51.354Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T11:01Z"
   },
   {
@@ -255,18 +255,18 @@
     "url": "https://semdominio.bearblog.dev/chorona/",
     "title": "Chorona",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-20T13:00:51.222Z",
-    "last_updated": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T12:51Z"
   },
   {
     "url": "https://itsme.bearblog.dev/what-does-llm-really-stand-for/",
     "title": "What does 'LLM' really stand for?",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-20T14:00:51.317Z",
-    "last_updated": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T12:41Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://tiramisu.bearblog.dev/blind-date/",
     "title": "from special it's not very far to Alone",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-20T15:00:51.323Z",
-    "last_updated": "2026-12-20T18:00:51.492Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T13:39Z"
   },
   {
@@ -345,18 +345,18 @@
     "url": "https://jonathansimmons.ca/the-internet-was-somewhere-you-went/",
     "title": "the internet was somewhere you went",
     "author": "https://jonathansimmons.ca",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T15:19Z"
   },
   {
     "url": "https://robertbirming.com/tldr/",
     "title": "TL;DR",
     "author": "https://robertbirming.com",
-    "toasts": 17,
+    "toasts": 22,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T15:24Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://coreyblogs.com/a-san-francisco-sunset-swap/",
     "title": "...a San Francisco sunset swap!",
     "author": "https://coreyblogs.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-20T17:00:51.514Z",
-    "last_updated": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T16:37Z"
   },
   {
@@ -471,27 +471,27 @@
     "url": "https://achyutjoshi.blog/office-spaces/",
     "title": "The last day at Greendesk",
     "author": "https://achyutjoshi.blog",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T19:00:51.339Z",
-    "last_updated": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T18:35Z"
   },
   {
     "url": "https://nostalgia.bearblog.dev/bird-shit/",
-    "title": "Do birds shit on us out or malice or carelessness?",
+    "title": "Do birds shit on us out of carelessness or malice?",
     "author": "https://nostalgia.bearblog.dev",
     "toasts": 2,
     "first_seen": "2026-12-20T19:00:51.339Z",
-    "last_updated": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T18:26Z"
   },
   {
     "url": "https://hannahis.online/an-introduction-of-sorts/",
     "title": "an introduction of sorts",
     "author": "https://hannahis.online",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T19:00:51.339Z",
-    "last_updated": "2026-12-20T19:00:51.339Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T18:09Z"
   },
   {
@@ -502,5 +502,68 @@
     "first_seen": "2026-12-20T19:00:51.339Z",
     "last_updated": "2026-12-20T19:00:51.339Z",
     "published": "2026-12-20T15:05Z"
+  },
+  {
+    "url": "https://www.natemeyvis.com/fictional-software/",
+    "title": "Fictional software",
+    "author": "https://www.natemeyvis.com",
+    "toasts": 5,
+    "first_seen": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
+    "published": "2026-12-20T19:34Z"
+  },
+  {
+    "url": "https://mychair.bearblog.dev/silence-is-not-sexy/",
+    "title": "silence is not sexy",
+    "author": "https://mychair.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
+    "published": "2026-12-20T19:19Z"
+  },
+  {
+    "url": "https://betaveros.bearblog.dev/what-is-communication-a-vaguepost/",
+    "title": "What is communication? (a vaguepost)",
+    "author": "https://betaveros.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
+    "published": "2026-12-20T19:34Z"
+  },
+  {
+    "url": "https://mirroredworld.bearblog.dev/loose-ends/",
+    "title": "Loose Ends",
+    "author": "https://mirroredworld.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
+    "published": "2026-12-20T19:26Z"
+  },
+  {
+    "url": "https://carmina-etc.bearblog.dev/la-sniper-qui-se-revait-danseuse/",
+    "title": "La sniper qui se rêvait danseuse",
+    "author": "https://carmina-etc.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
+    "published": "2026-12-20T19:07Z"
+  },
+  {
+    "url": "https://mikahgosto.bearblog.dev/movimentos-de-fim-de-ano-parte-1/",
+    "title": "Movimentos de fim de ano parte 1",
+    "author": "https://mikahgosto.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
+    "published": "2026-12-20T18:56Z"
+  },
+  {
+    "url": "https://blogdoth.bearblog.dev/semana-natalina/",
+    "title": "Semana natalina",
+    "author": "https://blogdoth.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T20:00:51.316Z",
+    "published": "2026-12-20T16:50Z"
   }
 ]
