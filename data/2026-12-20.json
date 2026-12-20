@@ -354,9 +354,9 @@
     "url": "https://robertbirming.com/tldr/",
     "title": "TL;DR",
     "author": "https://robertbirming.com",
-    "toasts": 22,
+    "toasts": 23,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
     "published": "2026-12-20T15:24Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://coreyblogs.com/a-san-francisco-sunset-swap/",
     "title": "...a San Francisco sunset swap!",
     "author": "https://coreyblogs.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-20T17:00:51.514Z",
-    "last_updated": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
     "published": "2026-12-20T16:37Z"
   },
   {
@@ -480,18 +480,18 @@
     "url": "https://nostalgia.bearblog.dev/bird-shit/",
     "title": "Do birds shit on us out of carelessness or malice?",
     "author": "https://nostalgia.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T19:00:51.339Z",
-    "last_updated": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
     "published": "2026-12-20T18:26Z"
   },
   {
     "url": "https://hannahis.online/an-introduction-of-sorts/",
     "title": "an introduction of sorts",
     "author": "https://hannahis.online",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T19:00:51.339Z",
-    "last_updated": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
     "published": "2026-12-20T18:09Z"
   },
   {
@@ -552,9 +552,9 @@
     "url": "https://mikahgosto.bearblog.dev/movimentos-de-fim-de-ano-parte-1/",
     "title": "Movimentos de fim de ano parte 1",
     "author": "https://mikahgosto.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T20:00:51.316Z",
-    "last_updated": "2026-12-20T20:00:51.316Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
     "published": "2026-12-20T18:56Z"
   },
   {
@@ -565,5 +565,41 @@
     "first_seen": "2026-12-20T20:00:51.316Z",
     "last_updated": "2026-12-20T20:00:51.316Z",
     "published": "2026-12-20T16:50Z"
+  },
+  {
+    "url": "https://logs.bearblog.dev/refletindo/",
+    "title": "Refletindo",
+    "author": "https://logs.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-20T21:00:51.309Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
+    "published": "2026-12-20T15:43Z"
+  },
+  {
+    "url": "https://secondsteep.bearblog.dev/shape-of-the-same-thing/",
+    "title": "The Shape of the Same Thing",
+    "author": "https://secondsteep.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T21:00:51.309Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
+    "published": "2026-12-20T20:41Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/the-video-has-finally-arrived/",
+    "title": "The video has finally arrived",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 3,
+    "first_seen": "2026-12-20T21:00:51.309Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
+    "published": "2026-12-20T07:39Z"
+  },
+  {
+    "url": "https://mural.th.blog.br/2026-12-20-1659/",
+    "title": "2026-12-20 16:59 re: chorona",
+    "author": "https://mural.th.blog.br",
+    "toasts": 2,
+    "first_seen": "2026-12-20T21:00:51.309Z",
+    "last_updated": "2026-12-20T21:00:51.309Z",
+    "published": "2026-12-20T19:59Z"
   }
 ]
