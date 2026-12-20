@@ -21,9 +21,9 @@
     "url": "https://usamin.bearblog.dev/thoughts-on-xkcd/",
     "title": "A lot of people on here have what I'd call a \"Great Replacement\" view of \"social media\"",
     "author": "https://usamin.bearblog.dev",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-20T03:00:51.240Z",
-    "last_updated": "2026-12-20T05:00:51.236Z",
+    "last_updated": "2026-12-20T06:00:51.320Z",
     "published": "2026-12-20T01:37Z"
   },
   {
@@ -84,9 +84,9 @@
     "url": "https://eatcryfuck.bearblog.dev/keep-going/",
     "title": "keep going",
     "author": "https://eatcryfuck.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-20T05:00:51.236Z",
-    "last_updated": "2026-12-20T05:00:51.236Z",
+    "last_updated": "2026-12-20T06:00:51.320Z",
     "published": "2026-12-20T03:45Z"
   },
   {
@@ -106,5 +106,23 @@
     "first_seen": "2026-12-20T05:00:51.236Z",
     "last_updated": "2026-12-20T05:00:51.236Z",
     "published": "2026-12-20T02:00Z"
+  },
+  {
+    "url": "https://cats-musings.blog/0120-storm-before-the-storm/",
+    "title": "The Storm Before The Storm by Mike Duncan",
+    "author": "https://cats-musings.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-20T06:00:51.320Z",
+    "last_updated": "2026-12-20T06:00:51.320Z",
+    "published": "2026-12-20T05:18Z"
+  },
+  {
+    "url": "https://saeng.bearblog.dev/rokuhoudou/",
+    "title": "\"Rokuhoudou Colorful Days\" (Japanese series) [review]",
+    "author": "https://saeng.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T06:00:51.320Z",
+    "last_updated": "2026-12-20T06:00:51.320Z",
+    "published": "2026-12-20T04:30Z"
   }
 ]
