@@ -93,9 +93,9 @@
     "url": "https://sususol.bearblog.dev/am-i-selfish-for-wanting-to-share-my-art/",
     "title": "am i selfish for wanting to share my art?",
     "author": "https://sususol.bearblog.dev",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2026-12-19T07:00:51.212Z",
-    "last_updated": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-20T00:00:51.292Z",
     "published": "2026-12-19T05:37Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://abloggymess.com/solitary-confinement-with-212-baths/",
     "title": "Solitary Confinement with 2½ Baths",
     "author": "https://abloggymess.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-19T17:00:51.329Z",
-    "last_updated": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-20T00:00:51.292Z",
     "published": "2026-12-19T16:20Z"
   },
   {
@@ -741,9 +741,27 @@
     "url": "https://tiramisu.bearblog.dev/dumbphone2/",
     "title": "i got a dumbphone!",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-19T23:00:51.421Z",
-    "last_updated": "2026-12-19T23:00:51.421Z",
+    "last_updated": "2026-12-20T00:00:51.292Z",
     "published": "2026-12-19T21:04Z"
+  },
+  {
+    "url": "https://elliesunsettledmind.bearblog.dev/i-got-my-first-ai-agent-comment/",
+    "title": "I got my first... AI Agent Comment?",
+    "author": "https://elliesunsettledmind.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-20T00:00:51.292Z",
+    "last_updated": "2026-12-20T00:00:51.292Z",
+    "published": "2026-12-19T23:39Z"
+  },
+  {
+    "url": "https://halinu.bearblog.dev/feelings-ive-had-recently/",
+    "title": "Feelings I’ve had recently",
+    "author": "https://halinu.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-20T00:00:51.292Z",
+    "last_updated": "2026-12-20T00:00:51.292Z",
+    "published": "2026-12-19T23:01Z"
   }
 ]
