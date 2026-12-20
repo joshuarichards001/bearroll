@@ -21,9 +21,9 @@
     "url": "https://usamin.bearblog.dev/thoughts-on-xkcd/",
     "title": "A lot of people on here have what I'd call a \"Great Replacement\" view of \"social media\"",
     "author": "https://usamin.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-20T03:00:51.240Z",
-    "last_updated": "2026-12-20T06:00:51.320Z",
+    "last_updated": "2026-12-20T08:00:51.237Z",
     "published": "2026-12-20T01:37Z"
   },
   {
@@ -84,9 +84,9 @@
     "url": "https://eatcryfuck.bearblog.dev/keep-going/",
     "title": "keep going",
     "author": "https://eatcryfuck.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T05:00:51.236Z",
-    "last_updated": "2026-12-20T06:00:51.320Z",
+    "last_updated": "2026-12-20T08:00:51.237Z",
     "published": "2026-12-20T03:45Z"
   },
   {
@@ -133,5 +133,14 @@
     "first_seen": "2026-12-20T07:00:51.297Z",
     "last_updated": "2026-12-20T07:00:51.297Z",
     "published": "2026-12-20T01:38Z"
+  },
+  {
+    "url": "https://idraluna-archives.bearblog.dev/zurth-version-4/",
+    "title": "Zurth Version 4",
+    "author": "https://idraluna-archives.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-20T08:00:51.237Z",
+    "last_updated": "2026-12-20T08:00:51.237Z",
+    "published": "2026-12-20T07:11Z"
   }
 ]
