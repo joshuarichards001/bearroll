@@ -39,9 +39,9 @@
     "url": "https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/",
     "title": "When will we notice each other again!",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 20,
+    "toasts": 21,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T16:00:51.326Z",
+    "last_updated": "2026-12-21T17:00:51.330Z",
     "published": "2026-12-21T02:50Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://blog.lauramichet.com/what-should-be-a-video/",
     "title": "What should be a video?",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-21T09:00:51.322Z",
-    "last_updated": "2026-12-21T10:00:51.418Z",
+    "last_updated": "2026-12-21T17:00:51.330Z",
     "published": "2026-12-21T07:24Z"
   },
   {
@@ -309,18 +309,18 @@
     "url": "https://calogerobonasia.it/il-cliente-che-non-puo-morire/",
     "title": "Il cliente che non può morire",
     "author": "https://calogerobonasia.it",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-21T16:00:51.326Z",
-    "last_updated": "2026-12-21T16:00:51.326Z",
+    "last_updated": "2026-12-21T17:00:51.330Z",
     "published": "2026-12-21T15:25Z"
   },
   {
     "url": "https://atmosphericunderworld.com/on-maintaining-human-spaces/",
     "title": "On Maintaining Human Spaces",
     "author": "https://atmosphericunderworld.com",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-21T16:00:51.326Z",
-    "last_updated": "2026-12-21T16:00:51.326Z",
+    "last_updated": "2026-12-21T17:00:51.330Z",
     "published": "2026-12-21T14:38Z"
   },
   {
@@ -376,5 +376,41 @@
     "first_seen": "2026-12-21T16:00:51.326Z",
     "last_updated": "2026-12-21T16:00:51.326Z",
     "published": "2026-12-21T14:32Z"
+  },
+  {
+    "url": "https://blog.elleenpan.com/co-day-3-lincoln-ne-denver-co/",
+    "title": "CO Day 3: Lincoln, NE -> Denver, CO",
+    "author": "https://blog.elleenpan.com",
+    "toasts": 2,
+    "first_seen": "2026-12-21T17:00:51.330Z",
+    "last_updated": "2026-12-21T17:00:51.330Z",
+    "published": "2026-12-21T02:43Z"
+  },
+  {
+    "url": "https://saigonsam.com/the-christmas-doldrums/",
+    "title": "The Christmas Doldrums",
+    "author": "https://saigonsam.com",
+    "toasts": 2,
+    "first_seen": "2026-12-21T17:00:51.330Z",
+    "last_updated": "2026-12-21T17:00:51.330Z",
+    "published": "2026-12-21T16:23Z"
+  },
+  {
+    "url": "https://sivajisahoo.com/what-you-are-actually-paying-saas-for/",
+    "title": "What you are actually paying SaaS for",
+    "author": "https://sivajisahoo.com",
+    "toasts": 2,
+    "first_seen": "2026-12-21T17:00:51.330Z",
+    "last_updated": "2026-12-21T17:00:51.330Z",
+    "published": "2026-12-21T16:13Z"
+  },
+  {
+    "url": "https://ambivalentabout.bearblog.dev/obras-primas-que-assisti-recentemente/",
+    "title": "[🍿] Obras-primas que assisti recentemente",
+    "author": "https://ambivalentabout.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T17:00:51.330Z",
+    "last_updated": "2026-12-21T17:00:51.330Z",
+    "published": "2026-12-21T14:27Z"
   }
 ]
