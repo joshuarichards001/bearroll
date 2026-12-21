@@ -264,9 +264,9 @@
     "url": "https://itsme.bearblog.dev/what-does-llm-really-stand-for/",
     "title": "What does 'LLM' really stand for?",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-20T14:00:51.317Z",
-    "last_updated": "2026-12-20T23:00:51.202Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T12:41Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://absurdthoughts.bearblog.dev/waiting-for-life-to-happen-to-you/",
     "title": "waiting for life to happen to you",
     "author": "https://absurdthoughts.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T14:00:51.317Z",
-    "last_updated": "2026-12-20T18:00:51.492Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T12:51Z"
   },
   {
@@ -336,9 +336,9 @@
     "url": "https://jamesandjess.uk/se-asia-part-3-chiang-mai/",
     "title": "SE Asia: Part 3 – Chiang Mai",
     "author": "https://jamesandjess.uk",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-20T15:00:51.323Z",
-    "last_updated": "2026-12-20T17:00:51.514Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T13:34Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://robertbirming.com/tldr/",
     "title": "TL;DR",
     "author": "https://robertbirming.com",
-    "toasts": 27,
+    "toasts": 31,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T23:00:51.202Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T15:24Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://coreyblogs.com/a-san-francisco-sunset-swap/",
     "title": "...a San Francisco sunset swap.",
     "author": "https://coreyblogs.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-20T17:00:51.514Z",
-    "last_updated": "2026-12-20T23:00:51.202Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T16:37Z"
   },
   {
@@ -507,18 +507,18 @@
     "url": "https://www.natemeyvis.com/fictional-software/",
     "title": "Fictional software",
     "author": "https://www.natemeyvis.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-20T20:00:51.316Z",
-    "last_updated": "2026-12-20T23:00:51.202Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T19:34Z"
   },
   {
     "url": "https://mychair.bearblog.dev/silence-is-not-sexy/",
     "title": "silence is not sexy",
     "author": "https://mychair.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-20T20:00:51.316Z",
-    "last_updated": "2026-12-20T22:00:51.252Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T19:19Z"
   },
   {
@@ -561,9 +561,9 @@
     "url": "https://blogdoth.bearblog.dev/semana-natalina/",
     "title": "Semana natalina",
     "author": "https://blogdoth.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-20T20:00:51.316Z",
-    "last_updated": "2026-12-20T22:00:51.252Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T16:50Z"
   },
   {
@@ -700,5 +700,32 @@
     "first_seen": "2026-12-20T23:00:51.202Z",
     "last_updated": "2026-12-20T23:00:51.202Z",
     "published": "2026-12-20T21:46Z"
+  },
+  {
+    "url": "https://zwieblein.bearblog.dev/still-chasing-the-source-of-spookiness/",
+    "title": "Still Chasing the Source of Spookiness",
+    "author": "https://zwieblein.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-21T00:00:51.435Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
+    "published": "2026-12-20T22:45Z"
+  },
+  {
+    "url": "https://showgirls.bearblog.dev/0172/",
+    "title": "0172",
+    "author": "https://showgirls.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T00:00:51.435Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
+    "published": "2026-12-20T23:26Z"
+  },
+  {
+    "url": "https://tjommi.bearblog.dev/stripepennen/",
+    "title": "Stripepennen",
+    "author": "https://tjommi.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T00:00:51.435Z",
+    "last_updated": "2026-12-21T00:00:51.435Z",
+    "published": "2026-12-20T23:01Z"
   }
 ]
