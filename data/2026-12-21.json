@@ -39,9 +39,9 @@
     "url": "https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/",
     "title": "When will we notice each other again!",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 23,
+    "toasts": 25,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T19:00:51.388Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T02:50Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://sultansmusings.bearblog.dev/tfb-session-11/",
     "title": "TFB - Session 11",
     "author": "https://sultansmusings.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-21T10:00:51.418Z",
-    "last_updated": "2026-12-21T14:00:51.309Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T09:28Z"
   },
   {
@@ -336,9 +336,9 @@
     "url": "https://coreyblogs.com/snapshots-from-a-reset-weekend/",
     "title": "...snapshots from a reset weekend.",
     "author": "https://coreyblogs.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T16:00:51.326Z",
-    "last_updated": "2026-12-21T16:00:51.326Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T15:28Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://saigonsam.com/the-christmas-doldrums/",
     "title": "The Christmas Doldrums",
     "author": "https://saigonsam.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T17:00:51.330Z",
-    "last_updated": "2026-12-21T17:00:51.330Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T16:23Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://anani.io/teddy-ruxpin-ai/",
     "title": "Teddy Ruxpin: what the super-intelligent bear of the 1980s can teach us about AI today",
     "author": "https://anani.io",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-21T18:00:51.553Z",
-    "last_updated": "2026-12-21T18:00:51.553Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T17:03Z"
   },
   {
@@ -469,11 +469,11 @@
   },
   {
     "url": "https://murugappan.com/social-in-social-media/",
-    "title": "Is it even social media without the 'like' or 'upvote' counts?",
+    "title": "Is it even \"social\" media without the 'like' or 'upvote' counts?",
     "author": "https://murugappan.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-21T18:00:51.553Z",
-    "last_updated": "2026-12-21T19:00:51.388Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T17:46Z"
   },
   {
@@ -534,18 +534,18 @@
     "url": "https://freezeanddesist.bearblog.dev/book-thoughts-call-me-traitor-by-everina-maxwell/",
     "title": "Book Thoughts: Call Me Traitor by Everina Maxwell",
     "author": "https://freezeanddesist.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-21T19:00:51.388Z",
-    "last_updated": "2026-12-21T19:00:51.388Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T18:28Z"
   },
   {
     "url": "https://explicatingelle.bearblog.dev/i-have-more-thoughts-about-the-dune-movies/",
     "title": "I have more thoughts about the Dune movies",
     "author": "https://explicatingelle.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-21T19:00:51.388Z",
-    "last_updated": "2026-12-21T19:00:51.388Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T18:18Z"
   },
   {
@@ -570,9 +570,9 @@
     "url": "https://hannahis.online/re-sharing-art/",
     "title": "re: am i selfish for wanting to share my art?",
     "author": "https://hannahis.online",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T19:00:51.388Z",
-    "last_updated": "2026-12-21T19:00:51.388Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
     "published": "2026-12-21T18:25Z"
   },
   {
@@ -601,5 +601,14 @@
     "first_seen": "2026-12-21T19:00:51.388Z",
     "last_updated": "2026-12-21T19:00:51.388Z",
     "published": "2026-12-21T17:48Z"
+  },
+  {
+    "url": "https://jdtorian.com/im-getting-monetized-on-spotify-bitches/",
+    "title": "I'm Getting Monetized on Spotify Bitches!",
+    "author": "https://jdtorian.com",
+    "toasts": 2,
+    "first_seen": "2026-12-21T20:00:51.470Z",
+    "last_updated": "2026-12-21T20:00:51.470Z",
+    "published": "2026-12-21T17:23Z"
   }
 ]
