@@ -39,9 +39,9 @@
     "url": "https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/",
     "title": "When will we notice each other again!",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T11:00:51.323Z",
+    "last_updated": "2026-12-21T13:00:51.261Z",
     "published": "2026-12-21T02:50Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://yesterday.bearblog.dev/62-winter/",
     "title": "#62 | winter",
     "author": "https://yesterday.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T08:00:51.322Z",
-    "last_updated": "2026-12-21T08:00:51.322Z",
+    "last_updated": "2026-12-21T13:00:51.261Z",
     "published": "2026-12-21T07:46Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://balancedbean.bearblog.dev/story-the-inventory/",
     "title": "Story: The Inventory",
     "author": "https://balancedbean.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-21T10:00:51.418Z",
-    "last_updated": "2026-12-21T11:00:51.323Z",
+    "last_updated": "2026-12-21T13:00:51.261Z",
     "published": "2026-12-21T08:58Z"
   },
   {
@@ -223,5 +223,23 @@
     "first_seen": "2026-12-21T12:00:51.339Z",
     "last_updated": "2026-12-21T12:00:51.339Z",
     "published": "2026-12-21T10:51Z"
+  },
+  {
+    "url": "https://suarane.id/masa-depan-komunikasi/",
+    "title": "Masa Depan yang Lebih dari Sekadar “Mau Jadi Apa?”",
+    "author": "https://suarane.id",
+    "toasts": 2,
+    "first_seen": "2026-12-21T13:00:51.261Z",
+    "last_updated": "2026-12-21T13:00:51.261Z",
+    "published": "2026-12-21T11:58Z"
+  },
+  {
+    "url": "https://andyhawthorne.me/the-crash/",
+    "title": "The Crash",
+    "author": "https://andyhawthorne.me",
+    "toasts": 2,
+    "first_seen": "2026-12-21T13:00:51.261Z",
+    "last_updated": "2026-12-21T13:00:51.261Z",
+    "published": "2026-12-21T09:18Z"
   }
 ]
