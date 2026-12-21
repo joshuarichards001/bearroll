@@ -39,18 +39,18 @@
     "url": "https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/",
     "title": "When will we notice each other again!",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T07:00:51.265Z",
+    "last_updated": "2026-12-21T08:00:51.322Z",
     "published": "2026-12-21T02:50Z"
   },
   {
     "url": "https://authornette.com/12weeks/",
     "title": "Why I Plan My Life 12 Weeks at a Time",
     "author": "https://authornette.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T03:00:51.214Z",
+    "last_updated": "2026-12-21T08:00:51.322Z",
     "published": "2026-12-21T02:28Z"
   },
   {
@@ -93,9 +93,45 @@
     "url": "https://zhongvie.bearblog.dev/2026-12-21/",
     "title": "My Journaling from 2023 to 2026 + You Do Not Pretty Pages to Journal",
     "author": "https://zhongvie.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T07:00:51.265Z",
-    "last_updated": "2026-12-21T07:00:51.265Z",
+    "last_updated": "2026-12-21T08:00:51.322Z",
     "published": "2026-12-21T05:42Z"
+  },
+  {
+    "url": "https://dead-internet.bearblog.dev/drinking-poison-is-addicting/",
+    "title": "Drinking poison is addicting",
+    "author": "https://dead-internet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T08:00:51.322Z",
+    "last_updated": "2026-12-21T08:00:51.322Z",
+    "published": "2026-12-21T00:06Z"
+  },
+  {
+    "url": "https://blog.dessy.me/rage/",
+    "title": "🤬 Rage",
+    "author": "https://blog.dessy.me",
+    "toasts": 3,
+    "first_seen": "2026-12-21T08:00:51.322Z",
+    "last_updated": "2026-12-21T08:00:51.322Z",
+    "published": "2026-12-21T07:14Z"
+  },
+  {
+    "url": "https://yesterday.bearblog.dev/62-winter/",
+    "title": "#62 | winter",
+    "author": "https://yesterday.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T08:00:51.322Z",
+    "last_updated": "2026-12-21T08:00:51.322Z",
+    "published": "2026-12-21T07:46Z"
+  },
+  {
+    "url": "https://noise2signal.bearblog.dev/craziest-thing-ive-ever-seen/",
+    "title": "Craziest thing I’ve ever seen",
+    "author": "https://noise2signal.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T08:00:51.322Z",
+    "last_updated": "2026-12-21T08:00:51.322Z",
+    "published": "2026-12-21T07:19Z"
   }
 ]
