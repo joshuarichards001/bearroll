@@ -39,9 +39,9 @@
     "url": "https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/",
     "title": "When will we notice each other again!",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T10:00:51.418Z",
+    "last_updated": "2026-12-21T11:00:51.323Z",
     "published": "2026-12-21T02:50Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://davidegallesi.com/currently-inked/",
     "title": "Pens, inks and paper, my writing system",
     "author": "https://davidegallesi.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T09:00:51.322Z",
-    "last_updated": "2026-12-21T09:00:51.322Z",
+    "last_updated": "2026-12-21T11:00:51.323Z",
     "published": "2026-12-21T07:46Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://balancedbean.bearblog.dev/story-the-inventory/",
     "title": "Story: The Inventory",
     "author": "https://balancedbean.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-21T10:00:51.418Z",
-    "last_updated": "2026-12-21T10:00:51.418Z",
+    "last_updated": "2026-12-21T11:00:51.323Z",
     "published": "2026-12-21T08:58Z"
   },
   {
@@ -187,5 +187,14 @@
     "first_seen": "2026-12-21T10:00:51.418Z",
     "last_updated": "2026-12-21T10:00:51.418Z",
     "published": "2026-12-21T09:28Z"
+  },
+  {
+    "url": "https://o4fs.bearblog.dev/no-favourite-christmas-films/",
+    "title": "no favourite christmas films",
+    "author": "https://o4fs.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T11:00:51.323Z",
+    "last_updated": "2026-12-21T11:00:51.323Z",
+    "published": "2026-12-21T10:04Z"
   }
 ]
