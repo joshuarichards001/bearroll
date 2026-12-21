@@ -12,9 +12,9 @@
     "url": "https://jonathansimmons.ca/the-politics-of-video-games/",
     "title": "the politics of video games",
     "author": "https://jonathansimmons.ca",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-21T02:00:51.426Z",
-    "last_updated": "2026-12-21T04:00:51.306Z",
+    "last_updated": "2026-12-21T12:00:51.339Z",
     "published": "2026-12-21T01:10Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://weatherlinguist.bearblog.dev/is-the-amoc-weakening-faster-than-expected/",
     "title": "Is the AMOC weakening faster than expected?",
     "author": "https://weatherlinguist.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-21T07:00:51.265Z",
-    "last_updated": "2026-12-21T07:00:51.265Z",
+    "last_updated": "2026-12-21T12:00:51.339Z",
     "published": "2026-12-21T06:03Z"
   },
   {
@@ -192,9 +192,36 @@
     "url": "https://o4fs.bearblog.dev/no-favourite-christmas-films/",
     "title": "no favourite christmas films",
     "author": "https://o4fs.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T11:00:51.323Z",
-    "last_updated": "2026-12-21T11:00:51.323Z",
+    "last_updated": "2026-12-21T12:00:51.339Z",
     "published": "2026-12-21T10:04Z"
+  },
+  {
+    "url": "https://folkflora.co/yule-and-the-return-of-the-light/",
+    "title": "Yule and the return of the Light",
+    "author": "https://folkflora.co",
+    "toasts": 2,
+    "first_seen": "2026-12-21T12:00:51.339Z",
+    "last_updated": "2026-12-21T12:00:51.339Z",
+    "published": "2026-12-21T11:11Z"
+  },
+  {
+    "url": "https://curadoria.bearblog.dev/youtube-parte-i-inicio-ate-os-anos-2010/",
+    "title": "YouTube - PARTE I - Início até os anos 2010",
+    "author": "https://curadoria.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T12:00:51.339Z",
+    "last_updated": "2026-12-21T12:00:51.339Z",
+    "published": "2026-12-21T11:00Z"
+  },
+  {
+    "url": "https://showgirls.bearblog.dev/0173/",
+    "title": "0173",
+    "author": "https://showgirls.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T12:00:51.339Z",
+    "last_updated": "2026-12-21T12:00:51.339Z",
+    "published": "2026-12-21T10:51Z"
   }
 ]
