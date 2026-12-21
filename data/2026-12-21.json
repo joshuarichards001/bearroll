@@ -39,18 +39,18 @@
     "url": "https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/",
     "title": "When will we notice each other again!",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T08:00:51.322Z",
+    "last_updated": "2026-12-21T09:00:51.322Z",
     "published": "2026-12-21T02:50Z"
   },
   {
     "url": "https://authornette.com/12weeks/",
     "title": "Why I Plan My Life 12 Weeks at a Time",
     "author": "https://authornette.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T08:00:51.322Z",
+    "last_updated": "2026-12-21T09:00:51.322Z",
     "published": "2026-12-21T02:28Z"
   },
   {
@@ -133,5 +133,41 @@
     "first_seen": "2026-12-21T08:00:51.322Z",
     "last_updated": "2026-12-21T08:00:51.322Z",
     "published": "2026-12-21T07:19Z"
+  },
+  {
+    "url": "https://robsrules.blog/rule-rules-for-my-children/",
+    "title": "RULE: Rules for My Children",
+    "author": "https://robsrules.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-21T09:00:51.322Z",
+    "last_updated": "2026-12-21T09:00:51.322Z",
+    "published": "2026-12-21T08:28Z"
+  },
+  {
+    "url": "https://kelsey.bearblog.dev/cant-sleep/",
+    "title": "can’t sleep",
+    "author": "https://kelsey.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T09:00:51.322Z",
+    "last_updated": "2026-12-21T09:00:51.322Z",
+    "published": "2026-12-21T08:14Z"
+  },
+  {
+    "url": "https://davidegallesi.com/currently-inked/",
+    "title": "Pens, inks and paper, my writing system",
+    "author": "https://davidegallesi.com",
+    "toasts": 2,
+    "first_seen": "2026-12-21T09:00:51.322Z",
+    "last_updated": "2026-12-21T09:00:51.322Z",
+    "published": "2026-12-21T07:46Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/what-should-be-a-video/",
+    "title": "What should be a video?",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 2,
+    "first_seen": "2026-12-21T09:00:51.322Z",
+    "last_updated": "2026-12-21T09:00:51.322Z",
+    "published": "2026-12-21T07:24Z"
   }
 ]
