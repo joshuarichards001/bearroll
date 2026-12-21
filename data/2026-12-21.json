@@ -156,9 +156,9 @@
     "url": "https://davidegallesi.com/currently-inked/",
     "title": "Pens, inks and paper, my writing system",
     "author": "https://davidegallesi.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-21T09:00:51.322Z",
-    "last_updated": "2026-12-21T11:00:51.323Z",
+    "last_updated": "2026-12-21T14:00:51.309Z",
     "published": "2026-12-21T07:46Z"
   },
   {
@@ -174,18 +174,18 @@
     "url": "https://balancedbean.bearblog.dev/story-the-inventory/",
     "title": "Story: The Inventory",
     "author": "https://balancedbean.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-21T10:00:51.418Z",
-    "last_updated": "2026-12-21T13:00:51.261Z",
+    "last_updated": "2026-12-21T14:00:51.309Z",
     "published": "2026-12-21T08:58Z"
   },
   {
     "url": "https://sultansmusings.bearblog.dev/tfb-session-11/",
     "title": "TFB - Session 11",
     "author": "https://sultansmusings.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T10:00:51.418Z",
-    "last_updated": "2026-12-21T10:00:51.418Z",
+    "last_updated": "2026-12-21T14:00:51.309Z",
     "published": "2026-12-21T09:28Z"
   },
   {
@@ -241,5 +241,41 @@
     "first_seen": "2026-12-21T13:00:51.261Z",
     "last_updated": "2026-12-21T13:00:51.261Z",
     "published": "2026-12-21T09:18Z"
+  },
+  {
+    "url": "https://blog.ogremilkshake.com/out-of-time/",
+    "title": "Out of Time",
+    "author": "https://blog.ogremilkshake.com",
+    "toasts": 3,
+    "first_seen": "2026-12-21T14:00:51.309Z",
+    "last_updated": "2026-12-21T14:00:51.309Z",
+    "published": "2026-12-21T13:07Z"
+  },
+  {
+    "url": "https://hwhblog.bearblog.dev/skin/",
+    "title": "手皮",
+    "author": "https://hwhblog.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T14:00:51.309Z",
+    "last_updated": "2026-12-21T14:00:51.309Z",
+    "published": "2026-12-21T13:44Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/semmy-awards-2026-indicados-na-categoria-album-do-ano/",
+    "title": "Semmy Awards 2026: indicados na categoria “Álbum do ano”",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T14:00:51.309Z",
+    "last_updated": "2026-12-21T14:00:51.309Z",
+    "published": "2026-12-21T13:26Z"
+  },
+  {
+    "url": "https://afterstan.bearblog.dev/weekly-pizza/",
+    "title": "Weekly pizza",
+    "author": "https://afterstan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T14:00:51.309Z",
+    "last_updated": "2026-12-21T14:00:51.309Z",
+    "published": "2026-12-21T13:17Z"
   }
 ]
