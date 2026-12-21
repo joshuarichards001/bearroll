@@ -138,9 +138,9 @@
     "url": "https://idraluna-archives.bearblog.dev/zurth-version-4/",
     "title": "Zurth Version 4",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-20T08:00:51.237Z",
-    "last_updated": "2026-12-20T14:00:51.317Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
     "published": "2026-12-20T07:11Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://itsme.bearblog.dev/what-does-llm-really-stand-for/",
     "title": "What does 'LLM' really stand for?",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-20T14:00:51.317Z",
-    "last_updated": "2026-12-21T00:00:51.435Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
     "published": "2026-12-20T12:41Z"
   },
   {
@@ -345,18 +345,18 @@
     "url": "https://jonathansimmons.ca/the-internet-was-somewhere-you-went/",
     "title": "the internet was somewhere you went",
     "author": "https://jonathansimmons.ca",
-    "toasts": 15,
+    "toasts": 17,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-20T23:00:51.202Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
     "published": "2026-12-20T15:19Z"
   },
   {
     "url": "https://robertbirming.com/tldr/",
     "title": "TL;DR",
     "author": "https://robertbirming.com",
-    "toasts": 31,
+    "toasts": 32,
     "first_seen": "2026-12-20T16:00:51.298Z",
-    "last_updated": "2026-12-21T00:00:51.435Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
     "published": "2026-12-20T15:24Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://saigonsam.com/the-elephant-in-my-room/",
     "title": "The Elephant in My Room",
     "author": "https://saigonsam.com",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-20T17:00:51.514Z",
-    "last_updated": "2026-12-20T23:00:51.202Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
     "published": "2026-12-20T15:54Z"
   },
   {
@@ -478,11 +478,11 @@
   },
   {
     "url": "https://nostalgia.bearblog.dev/bird-shit/",
-    "title": "Do birds shit on us out of carelessness or malice?",
+    "title": "Do birds shit on people out of carelessness or malice?",
     "author": "https://nostalgia.bearblog.dev",
     "toasts": 3,
     "first_seen": "2026-12-20T19:00:51.339Z",
-    "last_updated": "2026-12-20T21:00:51.309Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
     "published": "2026-12-20T18:26Z"
   },
   {
@@ -727,5 +727,32 @@
     "first_seen": "2026-12-21T00:00:51.435Z",
     "last_updated": "2026-12-21T00:00:51.435Z",
     "published": "2026-12-20T23:01Z"
+  },
+  {
+    "url": "https://www.calliope.prof/gothiclibrary-monklewis/",
+    "title": "Gothic Library: The Monk",
+    "author": "https://www.calliope.prof",
+    "toasts": 5,
+    "first_seen": "2026-12-21T01:00:51.224Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
+    "published": "2026-12-20T23:44Z"
+  },
+  {
+    "url": "https://www.calliope.prof/gothiclibrary-vathek/",
+    "title": "Gothic Library: Vathek",
+    "author": "https://www.calliope.prof",
+    "toasts": 5,
+    "first_seen": "2026-12-21T01:00:51.224Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
+    "published": "2026-12-20T23:39Z"
+  },
+  {
+    "url": "https://kelsey.bearblog.dev/girls-just-want-to-have-functionally-codependent-relationships-with-one-another/",
+    "title": "girls just want to have fun(ctionally codependent relationships with one another)",
+    "author": "https://kelsey.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T01:00:51.224Z",
+    "last_updated": "2026-12-21T01:00:51.224Z",
+    "published": "2026-12-20T23:44Z"
   }
 ]
