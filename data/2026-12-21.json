@@ -39,9 +39,9 @@
     "url": "https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/",
     "title": "When will we notice each other again!",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 12,
+    "toasts": 17,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-21T13:00:51.261Z",
+    "last_updated": "2026-12-21T15:00:51.224Z",
     "published": "2026-12-21T02:50Z"
   },
   {
@@ -264,18 +264,45 @@
     "url": "https://semdominio.bearblog.dev/semmy-awards-2026-indicados-na-categoria-album-do-ano/",
     "title": "Semmy Awards 2026: indicados na categoria “Álbum do ano”",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T14:00:51.309Z",
-    "last_updated": "2026-12-21T14:00:51.309Z",
+    "last_updated": "2026-12-21T15:00:51.224Z",
     "published": "2026-12-21T13:26Z"
   },
   {
     "url": "https://afterstan.bearblog.dev/weekly-pizza/",
     "title": "Weekly pizza",
     "author": "https://afterstan.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T14:00:51.309Z",
-    "last_updated": "2026-12-21T14:00:51.309Z",
+    "last_updated": "2026-12-21T15:00:51.224Z",
     "published": "2026-12-21T13:17Z"
+  },
+  {
+    "url": "https://lelelife.bearblog.dev/2610/",
+    "title": "樂樂的獎盃",
+    "author": "https://lelelife.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-21T15:00:51.224Z",
+    "last_updated": "2026-12-21T15:00:51.224Z",
+    "published": "2026-12-21T14:18Z"
+  },
+  {
+    "url": "https://bullmoose.bearblog.dev/ignorance-mystique/",
+    "title": "Ignorance ≠ Mystique",
+    "author": "https://bullmoose.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-21T15:00:51.224Z",
+    "last_updated": "2026-12-21T15:00:51.224Z",
+    "published": "2026-12-21T14:13Z"
+  },
+  {
+    "url": "https://ivikrant.net/backup-over-holidays/",
+    "title": "Backup over Holidays",
+    "author": "https://ivikrant.net",
+    "toasts": 2,
+    "first_seen": "2026-12-21T15:00:51.224Z",
+    "last_updated": "2026-12-21T15:00:51.224Z",
+    "published": "2026-12-21T10:53Z"
   }
 ]
