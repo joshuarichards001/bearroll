@@ -12,9 +12,9 @@
     "url": "https://jonathansimmons.ca/the-politics-of-video-games/",
     "title": "the politics of video games",
     "author": "https://jonathansimmons.ca",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-21T02:00:51.426Z",
-    "last_updated": "2026-12-21T12:00:51.339Z",
+    "last_updated": "2026-12-22T23:00:51.460Z",
     "published": "2026-12-21T01:10Z"
   },
   {
@@ -660,9 +660,9 @@
     "url": "https://joshgriffiths.site/i-have-a-new-job-and-i-think-its-hilarious/",
     "title": "I Have a New Job, and I Think It’s Hilarious",
     "author": "https://joshgriffiths.site",
-    "toasts": 18,
+    "toasts": 19,
     "first_seen": "2026-12-21T21:00:51.983Z",
-    "last_updated": "2026-12-22T20:00:51.256Z",
+    "last_updated": "2026-12-22T23:00:51.460Z",
     "published": "2026-12-21T20:54Z"
   },
   {
@@ -696,9 +696,9 @@
     "url": "https://asmallelsewhere.com/on-normalcy-horror/",
     "title": "On Normalcy Horror",
     "author": "https://asmallelsewhere.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-21T23:00:51.330Z",
-    "last_updated": "2026-12-22T20:00:51.256Z",
+    "last_updated": "2026-12-22T23:00:51.460Z",
     "published": "2026-12-21T21:51Z"
   },
   {
@@ -741,9 +741,9 @@
     "url": "https://blog.avas.space/reply-notice-eachother/",
     "title": "re: when will we notice each other again?",
     "author": "https://blog.avas.space",
-    "toasts": 25,
+    "toasts": 28,
     "first_seen": "2026-12-22T00:00:51.317Z",
-    "last_updated": "2026-12-22T20:00:51.256Z",
+    "last_updated": "2026-12-22T23:00:51.460Z",
     "published": "2026-12-21T23:16Z"
   },
   {
@@ -826,5 +826,14 @@
     "first_seen": "2026-12-22T18:00:51.350Z",
     "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-21T23:29Z"
+  },
+  {
+    "url": "https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/",
+    "title": "Mental frameworks I’ve given up",
+    "author": "https://mossnotes.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-22T23:00:51.460Z",
+    "last_updated": "2026-12-22T23:00:51.460Z",
+    "published": "2026-12-21T23:16Z"
   }
 ]
