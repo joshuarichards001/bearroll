@@ -39,9 +39,9 @@
     "url": "https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/",
     "title": "When will we notice each other again!",
     "author": "https://alieniloquy.bearblog.dev",
-    "toasts": 31,
+    "toasts": 34,
     "first_seen": "2026-12-21T03:00:51.214Z",
-    "last_updated": "2026-12-22T00:00:51.317Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T02:50Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://balancedbean.bearblog.dev/story-the-inventory/",
     "title": "Story: The Inventory",
     "author": "https://balancedbean.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-21T10:00:51.418Z",
-    "last_updated": "2026-12-21T21:00:51.983Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T08:58Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://saigonsam.com/the-christmas-doldrums/",
     "title": "The Christmas Doldrums",
     "author": "https://saigonsam.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-21T17:00:51.330Z",
-    "last_updated": "2026-12-21T20:00:51.470Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T16:23Z"
   },
   {
@@ -570,9 +570,9 @@
     "url": "https://hannahis.online/re-sharing-art/",
     "title": "re: am i selfish for wanting to share my art?",
     "author": "https://hannahis.online",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-21T19:00:51.388Z",
-    "last_updated": "2026-12-22T00:00:51.317Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T18:25Z"
   },
   {
@@ -651,27 +651,27 @@
     "url": "https://lesflamingos.bearblog.dev/agora-eu-sou-mãe/",
     "title": "agora eu sou mãe",
     "author": "https://lesflamingos.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-21T21:00:51.983Z",
-    "last_updated": "2026-12-21T22:00:51.479Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T19:03Z"
   },
   {
     "url": "https://joshgriffiths.site/i-have-a-new-job-and-i-think-its-hilarious/",
     "title": "I Have a New Job, and I Think It’s Hilarious",
     "author": "https://joshgriffiths.site",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-21T21:00:51.983Z",
-    "last_updated": "2026-12-22T00:00:51.317Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T20:54Z"
   },
   {
     "url": "https://pensamais.bearblog.dev/meu-diario-comprometedor/",
     "title": "Meu diário comprometedor",
     "author": "https://pensamais.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-21T21:00:51.983Z",
-    "last_updated": "2026-12-21T21:00:51.983Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T18:40Z"
   },
   {
@@ -741,9 +741,9 @@
     "url": "https://blog.avas.space/reply-notice-eachother/",
     "title": "re: when will we notice each other again?",
     "author": "https://blog.avas.space",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-22T00:00:51.317Z",
-    "last_updated": "2026-12-22T00:00:51.317Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T23:16Z"
   },
   {
@@ -759,9 +759,27 @@
     "url": "https://blog.avas.space/fridgle/",
     "title": "[poetry] my fridgle creations",
     "author": "https://blog.avas.space",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-22T00:00:51.317Z",
-    "last_updated": "2026-12-22T00:00:51.317Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
     "published": "2026-12-21T22:31Z"
+  },
+  {
+    "url": "https://jpreu.com/theres-no-ai-in-dune-dummies/",
+    "title": "There's No AI in Dune, Dummies",
+    "author": "https://jpreu.com",
+    "toasts": 2,
+    "first_seen": "2026-12-22T01:00:51.627Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
+    "published": "2026-12-21T23:40Z"
+  },
+  {
+    "url": "https://www.vaudevillegho.st/ocarina-of-time-2026/",
+    "title": "ocarina of time (2026)",
+    "author": "https://www.vaudevillegho.st",
+    "toasts": 2,
+    "first_seen": "2026-12-22T01:00:51.627Z",
+    "last_updated": "2026-12-22T01:00:51.627Z",
+    "published": "2026-12-21T23:34Z"
   }
 ]
