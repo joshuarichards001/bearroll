@@ -39,18 +39,18 @@
     "url": "https://nflatrea.bearblog.dev/thoughts-on-dirty-wrap/",
     "title": "Thoughts on Dirty Wrap",
     "author": "https://nflatrea.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-22T04:00:51.260Z",
-    "last_updated": "2026-12-22T04:00:51.260Z",
+    "last_updated": "2026-12-22T07:00:51.407Z",
     "published": "2026-12-22T02:49Z"
   },
   {
     "url": "https://nickafter60.bearblog.dev/reflecting-on-2026/",
     "title": "Reflecting on 2026",
     "author": "https://nickafter60.bearblog.dev",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-22T04:00:51.260Z",
-    "last_updated": "2026-12-22T05:00:51.687Z",
+    "last_updated": "2026-12-22T07:00:51.407Z",
     "published": "2026-12-22T02:54Z"
   },
   {
@@ -66,9 +66,9 @@
     "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
     "title": "Melbourne, One Tram Stop at a Time",
     "author": "https://teddyaryono.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-22T05:00:51.687Z",
-    "last_updated": "2026-12-22T06:00:52.219Z",
+    "last_updated": "2026-12-22T07:00:51.407Z",
     "published": "2026-12-22T04:04Z"
   },
   {
@@ -102,18 +102,18 @@
     "url": "https://eatcryfuck.bearblog.dev/these-are-my-repercussions/",
     "title": "These are my repercussions...",
     "author": "https://eatcryfuck.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-22T05:00:51.687Z",
-    "last_updated": "2026-12-22T05:00:51.687Z",
+    "last_updated": "2026-12-22T07:00:51.407Z",
     "published": "2026-12-22T02:27Z"
   },
   {
     "url": "https://jetgirl.art/ursa-netbook-update/",
     "title": "Ursa Netbook - Update",
     "author": "https://jetgirl.art",
-    "toasts": 3,
+    "toasts": 7,
     "first_seen": "2026-12-22T06:00:52.219Z",
-    "last_updated": "2026-12-22T06:00:52.219Z",
+    "last_updated": "2026-12-22T07:00:51.407Z",
     "published": "2026-12-22T04:02Z"
   },
   {
@@ -124,5 +124,14 @@
     "first_seen": "2026-12-22T06:00:52.219Z",
     "last_updated": "2026-12-22T06:00:52.219Z",
     "published": "2026-12-22T05:22Z"
+  },
+  {
+    "url": "https://crimsonietta.net/hello-again-world-were-back/",
+    "title": "Hello (again) World... We're Back!!",
+    "author": "https://crimsonietta.net",
+    "toasts": 2,
+    "first_seen": "2026-12-22T07:00:51.407Z",
+    "last_updated": "2026-12-22T07:00:51.407Z",
+    "published": "2026-12-22T03:22Z"
   }
 ]
