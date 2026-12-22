@@ -66,9 +66,9 @@
     "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
     "title": "Melbourne, One Tram Stop at a Time",
     "author": "https://teddyaryono.dev",
-    "toasts": 13,
+    "toasts": 15,
     "first_seen": "2026-12-22T05:00:51.687Z",
-    "last_updated": "2026-12-22T12:00:51.281Z",
+    "last_updated": "2026-12-22T13:00:51.364Z",
     "published": "2026-12-22T04:04Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://jetgirl.art/ursa-netbook-update/",
     "title": "Ursa Netbook - Update",
     "author": "https://jetgirl.art",
-    "toasts": 13,
+    "toasts": 16,
     "first_seen": "2026-12-22T06:00:52.219Z",
-    "last_updated": "2026-12-22T12:00:51.281Z",
+    "last_updated": "2026-12-22T13:00:51.364Z",
     "published": "2026-12-22T04:02Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/favorite-movies-i-saw-in-2026/",
     "title": "Favorite movies I saw in 2026",
     "author": "https://blog.lauramichet.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-22T08:00:51.283Z",
-    "last_updated": "2026-12-22T12:00:51.281Z",
+    "last_updated": "2026-12-22T13:00:51.364Z",
     "published": "2026-12-22T05:16Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://em-online.bearblog.dev/2026/",
     "title": "(20)26!",
     "author": "https://em-online.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-22T11:00:51.327Z",
-    "last_updated": "2026-12-22T11:00:51.327Z",
+    "last_updated": "2026-12-22T13:00:51.364Z",
     "published": "2026-12-22T10:14Z"
   },
   {
@@ -264,9 +264,27 @@
     "url": "https://blog.dessy.me/if-something-feels-off/",
     "title": "🌑  If something feels off, it probably is",
     "author": "https://blog.dessy.me",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-22T12:00:51.281Z",
-    "last_updated": "2026-12-22T12:00:51.281Z",
+    "last_updated": "2026-12-22T13:00:51.364Z",
     "published": "2026-12-22T11:38Z"
+  },
+  {
+    "url": "https://dans-huang.bearblog.dev/the-entertainment-of-health-tips/",
+    "title": "養生的娛樂性",
+    "author": "https://dans-huang.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T13:00:51.364Z",
+    "last_updated": "2026-12-22T13:00:51.364Z",
+    "published": "2026-12-22T12:15Z"
+  },
+  {
+    "url": "https://patientspider.org/damn/",
+    "title": "damn",
+    "author": "https://patientspider.org",
+    "toasts": 2,
+    "first_seen": "2026-12-22T13:00:51.364Z",
+    "last_updated": "2026-12-22T13:00:51.364Z",
+    "published": "2026-12-22T12:10Z"
   }
 ]
