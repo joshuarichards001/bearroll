@@ -48,9 +48,9 @@
     "url": "https://nickafter60.bearblog.dev/reflecting-on-2026/",
     "title": "Reflecting on 2026",
     "author": "https://nickafter60.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-22T04:00:51.260Z",
-    "last_updated": "2026-12-22T04:00:51.260Z",
+    "last_updated": "2026-12-22T05:00:51.687Z",
     "published": "2026-12-22T02:54Z"
   },
   {
@@ -61,5 +61,50 @@
     "first_seen": "2026-12-22T04:00:51.260Z",
     "last_updated": "2026-12-22T04:00:51.260Z",
     "published": "2026-12-22T02:24Z"
+  },
+  {
+    "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
+    "title": "Melbourne, One Tram Stop at a Time",
+    "author": "https://teddyaryono.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-22T05:00:51.687Z",
+    "last_updated": "2026-12-22T05:00:51.687Z",
+    "published": "2026-12-22T04:04Z"
+  },
+  {
+    "url": "https://crimsonietta.net/2026-reading-challenge-recap/",
+    "title": "2026 Reading Challenge Recap",
+    "author": "https://crimsonietta.net",
+    "toasts": 2,
+    "first_seen": "2026-12-22T05:00:51.687Z",
+    "last_updated": "2026-12-22T05:00:51.687Z",
+    "published": "2026-12-22T03:46Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/the-apple-store-experience/",
+    "title": "The Apple Store Experience",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T05:00:51.687Z",
+    "last_updated": "2026-12-22T05:00:51.687Z",
+    "published": "2026-12-22T02:47Z"
+  },
+  {
+    "url": "https://authornette.com/debtless/",
+    "title": "The Debtless Manifesto before The Deathless Manifesto",
+    "author": "https://authornette.com",
+    "toasts": 2,
+    "first_seen": "2026-12-22T05:00:51.687Z",
+    "last_updated": "2026-12-22T05:00:51.687Z",
+    "published": "2026-12-22T02:28Z"
+  },
+  {
+    "url": "https://eatcryfuck.bearblog.dev/these-are-my-repercussions/",
+    "title": "These are my repercussions...",
+    "author": "https://eatcryfuck.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T05:00:51.687Z",
+    "last_updated": "2026-12-22T05:00:51.687Z",
+    "published": "2026-12-22T02:27Z"
   }
 ]
