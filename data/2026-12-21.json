@@ -570,9 +570,9 @@
     "url": "https://hannahis.online/re-sharing-art/",
     "title": "re: am i selfish for wanting to share my art?",
     "author": "https://hannahis.online",
-    "toasts": 24,
+    "toasts": 25,
     "first_seen": "2026-12-21T19:00:51.388Z",
-    "last_updated": "2026-12-22T17:00:51.342Z",
+    "last_updated": "2026-12-22T18:00:51.350Z",
     "published": "2026-12-21T18:25Z"
   },
   {
@@ -741,27 +741,27 @@
     "url": "https://blog.avas.space/reply-notice-eachother/",
     "title": "re: when will we notice each other again?",
     "author": "https://blog.avas.space",
-    "toasts": 20,
+    "toasts": 22,
     "first_seen": "2026-12-22T00:00:51.317Z",
-    "last_updated": "2026-12-22T16:00:51.264Z",
+    "last_updated": "2026-12-22T18:00:51.350Z",
     "published": "2026-12-21T23:16Z"
   },
   {
     "url": "https://oldskolgmr.bearblog.dev/2026-a-year-in-gaming/",
     "title": "2026, a year in gaming",
     "author": "https://oldskolgmr.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-22T00:00:51.317Z",
-    "last_updated": "2026-12-22T06:00:52.219Z",
+    "last_updated": "2026-12-22T18:00:51.350Z",
     "published": "2026-12-21T22:33Z"
   },
   {
     "url": "https://blog.avas.space/fridgle/",
     "title": "[poetry] my fridgle creations",
     "author": "https://blog.avas.space",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-22T00:00:51.317Z",
-    "last_updated": "2026-12-22T04:00:51.260Z",
+    "last_updated": "2026-12-22T18:00:51.350Z",
     "published": "2026-12-21T22:31Z"
   },
   {
@@ -817,5 +817,14 @@
     "first_seen": "2026-12-22T12:00:51.281Z",
     "last_updated": "2026-12-22T12:00:51.281Z",
     "published": "2026-12-21T14:19Z"
+  },
+  {
+    "url": "https://inhindsight.bearblog.dev/400pm-things-change/",
+    "title": "4:00PM - Things change.",
+    "author": "https://inhindsight.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T18:00:51.350Z",
+    "last_updated": "2026-12-22T18:00:51.350Z",
+    "published": "2026-12-21T23:29Z"
   }
 ]
