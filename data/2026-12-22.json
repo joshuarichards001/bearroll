@@ -66,9 +66,9 @@
     "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
     "title": "Melbourne, One Tram Stop at a Time",
     "author": "https://teddyaryono.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-22T05:00:51.687Z",
-    "last_updated": "2026-12-22T05:00:51.687Z",
+    "last_updated": "2026-12-22T06:00:52.219Z",
     "published": "2026-12-22T04:04Z"
   },
   {
@@ -106,5 +106,23 @@
     "first_seen": "2026-12-22T05:00:51.687Z",
     "last_updated": "2026-12-22T05:00:51.687Z",
     "published": "2026-12-22T02:27Z"
+  },
+  {
+    "url": "https://jetgirl.art/ursa-netbook-update/",
+    "title": "Ursa Netbook - Update",
+    "author": "https://jetgirl.art",
+    "toasts": 3,
+    "first_seen": "2026-12-22T06:00:52.219Z",
+    "last_updated": "2026-12-22T06:00:52.219Z",
+    "published": "2026-12-22T04:02Z"
+  },
+  {
+    "url": "https://gentlesunday.com/seventh-anniversary/",
+    "title": "Anniversary Dinner, Over Steak and Financial Weather",
+    "author": "https://gentlesunday.com",
+    "toasts": 2,
+    "first_seen": "2026-12-22T06:00:52.219Z",
+    "last_updated": "2026-12-22T06:00:52.219Z",
+    "published": "2026-12-22T05:22Z"
   }
 ]
