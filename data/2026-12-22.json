@@ -66,9 +66,9 @@
     "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
     "title": "Melbourne, One Tram Stop at a Time",
     "author": "https://teddyaryono.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-22T05:00:51.687Z",
-    "last_updated": "2026-12-22T13:00:51.364Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-22T04:04Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://jetgirl.art/ursa-netbook-update/",
     "title": "Ursa Netbook - Update",
     "author": "https://jetgirl.art",
-    "toasts": 29,
+    "toasts": 32,
     "first_seen": "2026-12-22T06:00:52.219Z",
-    "last_updated": "2026-12-22T19:00:51.430Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-22T04:02Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://blog.dessy.me/if-something-feels-off/",
     "title": "🌑  If something feels off, it probably is",
     "author": "https://blog.dessy.me",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-22T12:00:51.281Z",
-    "last_updated": "2026-12-22T19:00:51.430Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-22T11:38Z"
   },
   {
@@ -282,18 +282,18 @@
     "url": "https://patientspider.org/damn/",
     "title": "damn hard writing",
     "author": "https://patientspider.org",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-22T13:00:51.364Z",
-    "last_updated": "2026-12-22T17:00:51.342Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-22T12:10Z"
   },
   {
     "url": "https://lapracot.bearblog.dev/20261222/",
     "title": "結晶構造 飲酒の深層",
     "author": "https://lapracot.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-22T14:00:51.341Z",
-    "last_updated": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-22T13:10Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://itsme.bearblog.dev/dead-mans-e-mails/",
     "title": "Dead man's e-mails",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-22T14:00:51.341Z",
-    "last_updated": "2026-12-22T19:00:51.430Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-22T12:57Z"
   },
   {
@@ -453,18 +453,18 @@
     "url": "https://s0ykaf.bearblog.dev/updates-i-kept-putting-off/",
     "title": "updates i kept putting off",
     "author": "https://s0ykaf.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-22T18:00:51.350Z",
-    "last_updated": "2026-12-22T19:00:51.430Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-22T17:12Z"
   },
   {
     "url": "https://lordtoots.bearblog.dev/its-annoying-that-i-cant-just-blog-all-the-time/",
     "title": "it's annoying that I can't just blog all the time",
     "author": "https://lordtoots.bearblog.dev",
-    "toasts": 2,
+    "toasts": 7,
     "first_seen": "2026-12-22T18:00:51.350Z",
-    "last_updated": "2026-12-22T18:00:51.350Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
     "published": "2026-12-22T16:11Z"
   },
   {
@@ -520,5 +520,50 @@
     "first_seen": "2026-12-22T19:00:51.430Z",
     "last_updated": "2026-12-22T19:00:51.430Z",
     "published": "2026-12-22T15:02Z"
+  },
+  {
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "title": "I do not consent to be governed by AI corporations",
+    "author": "https://humanparadox.org",
+    "toasts": 3,
+    "first_seen": "2026-12-22T20:00:51.256Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
+    "published": "2026-12-22T19:27Z"
+  },
+  {
+    "url": "https://viridianvoid.bearblog.dev/what-are-our-options-for-three-tiers-of-success/",
+    "title": "What are our options for three tiers of success?",
+    "author": "https://viridianvoid.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T20:00:51.256Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
+    "published": "2026-12-22T19:53Z"
+  },
+  {
+    "url": "https://saigonsam.com/what-does-this-button-do/",
+    "title": "What Does This Button Do?",
+    "author": "https://saigonsam.com",
+    "toasts": 2,
+    "first_seen": "2026-12-22T20:00:51.256Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
+    "published": "2026-12-22T19:45Z"
+  },
+  {
+    "url": "https://blog.perpetualdraft.com/december-madness/",
+    "title": "December madness",
+    "author": "https://blog.perpetualdraft.com",
+    "toasts": 2,
+    "first_seen": "2026-12-22T20:00:51.256Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
+    "published": "2026-12-22T19:42Z"
+  },
+  {
+    "url": "https://iyerarnav.bearblog.dev/home-robot-manipulation-lab/",
+    "title": "Home Robot Manipulation Lab",
+    "author": "https://iyerarnav.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T20:00:51.256Z",
+    "last_updated": "2026-12-22T20:00:51.256Z",
+    "published": "2026-12-22T19:10Z"
   }
 ]
