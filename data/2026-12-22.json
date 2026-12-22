@@ -111,9 +111,9 @@
     "url": "https://jetgirl.art/ursa-netbook-update/",
     "title": "Ursa Netbook - Update",
     "author": "https://jetgirl.art",
-    "toasts": 16,
+    "toasts": 17,
     "first_seen": "2026-12-22T06:00:52.219Z",
-    "last_updated": "2026-12-22T13:00:51.364Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
     "published": "2026-12-22T04:02Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://burakbozan.com/rocinante/",
     "title": "Rocinante: a small photoblog generator",
     "author": "https://burakbozan.com",
-    "toasts": 5,
+    "toasts": 11,
     "first_seen": "2026-12-22T09:00:51.329Z",
-    "last_updated": "2026-12-22T10:00:51.282Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
     "published": "2026-12-22T08:18Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://blog.dessy.me/if-something-feels-off/",
     "title": "🌑  If something feels off, it probably is",
     "author": "https://blog.dessy.me",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-22T12:00:51.281Z",
-    "last_updated": "2026-12-22T13:00:51.364Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
     "published": "2026-12-22T11:38Z"
   },
   {
@@ -286,5 +286,77 @@
     "first_seen": "2026-12-22T13:00:51.364Z",
     "last_updated": "2026-12-22T13:00:51.364Z",
     "published": "2026-12-22T12:10Z"
+  },
+  {
+    "url": "https://lapracot.bearblog.dev/20261222/",
+    "title": "結晶構造 飲酒の深層",
+    "author": "https://lapracot.bearblog.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
+    "published": "2026-12-22T13:10Z"
+  },
+  {
+    "url": "https://hendrvx.bearblog.dev/fingerprinting-the-encoder/",
+    "title": "Fingerprinting the Encoder",
+    "author": "https://hendrvx.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
+    "published": "2026-12-22T12:51Z"
+  },
+  {
+    "url": "https://serinkaya.fyi/stickers-lots-of-stickers/",
+    "title": "Stickers, Lots of Stickers!",
+    "author": "https://serinkaya.fyi",
+    "toasts": 3,
+    "first_seen": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
+    "published": "2026-12-22T13:33Z"
+  },
+  {
+    "url": "https://saeng.bearblog.dev/my-dad-is-a-heel-wrestler/",
+    "title": "\"My Dad is a Heel Wrestler\" (Japanese movie) [review]",
+    "author": "https://saeng.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
+    "published": "2026-12-22T13:30Z"
+  },
+  {
+    "url": "https://shed90.me.uk/reflections-after-nearly-six-months/",
+    "title": "Reflections after nearly six months",
+    "author": "https://shed90.me.uk",
+    "toasts": 2,
+    "first_seen": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
+    "published": "2026-12-22T13:15Z"
+  },
+  {
+    "url": "https://milog.bearblog.dev/a-little-duck-drama/",
+    "title": "A Little Duck Drama",
+    "author": "https://milog.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
+    "published": "2026-12-22T13:09Z"
+  },
+  {
+    "url": "https://itsme.bearblog.dev/dead-mans-e-mails/",
+    "title": "Dead man's e-mails",
+    "author": "https://itsme.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
+    "published": "2026-12-22T12:57Z"
+  },
+  {
+    "url": "https://etan.bearblog.dev/a-sure-thing-is-just-a-tail-risk-that-nobody-is-charging-for/",
+    "title": "\"A sure thing is just a tail risk that nobody is charging for.\"",
+    "author": "https://etan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T14:00:51.341Z",
+    "published": "2026-12-22T12:30Z"
   }
 ]
