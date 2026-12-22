@@ -66,9 +66,9 @@
     "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
     "title": "Melbourne, One Tram Stop at a Time",
     "author": "https://teddyaryono.dev",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2026-12-22T05:00:51.687Z",
-    "last_updated": "2026-12-22T11:00:51.327Z",
+    "last_updated": "2026-12-22T12:00:51.281Z",
     "published": "2026-12-22T04:04Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://jetgirl.art/ursa-netbook-update/",
     "title": "Ursa Netbook - Update",
     "author": "https://jetgirl.art",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2026-12-22T06:00:52.219Z",
-    "last_updated": "2026-12-22T10:00:51.282Z",
+    "last_updated": "2026-12-22T12:00:51.281Z",
     "published": "2026-12-22T04:02Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/favorite-movies-i-saw-in-2026/",
     "title": "Favorite movies I saw in 2026",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-22T08:00:51.283Z",
-    "last_updated": "2026-12-22T09:00:51.329Z",
+    "last_updated": "2026-12-22T12:00:51.281Z",
     "published": "2026-12-22T05:16Z"
   },
   {
@@ -259,5 +259,14 @@
     "first_seen": "2026-12-22T11:00:51.327Z",
     "last_updated": "2026-12-22T11:00:51.327Z",
     "published": "2026-12-22T09:35Z"
+  },
+  {
+    "url": "https://blog.dessy.me/if-something-feels-off/",
+    "title": "🌑  If something feels off, it probably is",
+    "author": "https://blog.dessy.me",
+    "toasts": 3,
+    "first_seen": "2026-12-22T12:00:51.281Z",
+    "last_updated": "2026-12-22T12:00:51.281Z",
+    "published": "2026-12-22T11:38Z"
   }
 ]
