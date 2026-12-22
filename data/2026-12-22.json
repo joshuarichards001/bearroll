@@ -111,9 +111,9 @@
     "url": "https://jetgirl.art/ursa-netbook-update/",
     "title": "Ursa Netbook - Update",
     "author": "https://jetgirl.art",
-    "toasts": 21,
+    "toasts": 22,
     "first_seen": "2026-12-22T06:00:52.219Z",
-    "last_updated": "2026-12-22T15:00:51.623Z",
+    "last_updated": "2026-12-22T16:00:51.264Z",
     "published": "2026-12-22T04:02Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://em-online.bearblog.dev/2026/",
     "title": "(20)26!",
     "author": "https://em-online.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-22T11:00:51.327Z",
-    "last_updated": "2026-12-22T13:00:51.364Z",
+    "last_updated": "2026-12-22T16:00:51.264Z",
     "published": "2026-12-22T10:14Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://blog.dessy.me/if-something-feels-off/",
     "title": "🌑  If something feels off, it probably is",
     "author": "https://blog.dessy.me",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-22T12:00:51.281Z",
-    "last_updated": "2026-12-22T15:00:51.623Z",
+    "last_updated": "2026-12-22T16:00:51.264Z",
     "published": "2026-12-22T11:38Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://hendrvx.bearblog.dev/fingerprinting-the-encoder/",
     "title": "Fingerprinting the Encoder",
     "author": "https://hendrvx.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-22T14:00:51.341Z",
-    "last_updated": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T16:00:51.264Z",
     "published": "2026-12-22T12:51Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://itsme.bearblog.dev/dead-mans-e-mails/",
     "title": "Dead man's e-mails",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-22T14:00:51.341Z",
-    "last_updated": "2026-12-22T14:00:51.341Z",
+    "last_updated": "2026-12-22T16:00:51.264Z",
     "published": "2026-12-22T12:57Z"
   },
   {
@@ -367,5 +367,14 @@
     "first_seen": "2026-12-22T15:00:51.623Z",
     "last_updated": "2026-12-22T15:00:51.623Z",
     "published": "2026-12-22T13:47Z"
+  },
+  {
+    "url": "https://500externalhumanerror.bearblog.dev/2026-12-22-sharpe-ratio-and-losing-years/",
+    "title": "シャープレシオ0.6の戦略は何年に1回負けるのか",
+    "author": "https://500externalhumanerror.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-22T16:00:51.264Z",
+    "last_updated": "2026-12-22T16:00:51.264Z",
+    "published": "2026-12-22T14:34Z"
   }
 ]
