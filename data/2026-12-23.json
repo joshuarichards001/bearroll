@@ -120,9 +120,9 @@
     "url": "https://robertbirming.com/letter-hesitant-blogger/",
     "title": "Letter to a hesitant blogger",
     "author": "https://robertbirming.com",
-    "toasts": 37,
+    "toasts": 38,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-23T20:00:51.439Z",
+    "last_updated": "2026-12-23T22:00:51.327Z",
     "published": "2026-12-23T06:06Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://saigonsam.com/storm-dreams/",
     "title": "Storm Dreams",
     "author": "https://saigonsam.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-23T16:00:51.269Z",
-    "last_updated": "2026-12-23T20:00:51.439Z",
+    "last_updated": "2026-12-23T22:00:51.327Z",
     "published": "2026-12-23T15:07Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://www.samuelblack.fr/le-pluralisme-et-la-tolerance/",
     "title": "LE PLURALISME ET LA TOLÉRANCE",
     "author": "https://www.samuelblack.fr",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-23T19:00:51.378Z",
-    "last_updated": "2026-12-23T21:00:51.432Z",
+    "last_updated": "2026-12-23T22:00:51.327Z",
     "published": "2026-12-23T18:57Z"
   },
   {
@@ -624,9 +624,9 @@
     "url": "https://heatherundermoonlight.bearblog.dev/paladin/",
     "title": "PALADIN",
     "author": "https://heatherundermoonlight.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-23T21:00:51.432Z",
-    "last_updated": "2026-12-23T21:00:51.432Z",
+    "last_updated": "2026-12-23T22:00:51.327Z",
     "published": "2026-12-23T20:42Z"
   },
   {
@@ -655,5 +655,14 @@
     "first_seen": "2026-12-23T21:00:51.432Z",
     "last_updated": "2026-12-23T21:00:51.432Z",
     "published": "2026-12-23T15:52Z"
+  },
+  {
+    "url": "https://moussacoree.bearblog.dev/9067/",
+    "title": "방송통신대 무크지 원고 아카이빙",
+    "author": "https://moussacoree.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-23T22:00:51.327Z",
+    "last_updated": "2026-12-23T22:00:51.327Z",
+    "published": "2026-12-23T21:52Z"
   }
 ]
