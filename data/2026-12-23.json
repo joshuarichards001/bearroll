@@ -120,9 +120,9 @@
     "url": "https://robertbirming.com/letter-hesitant-blogger/",
     "title": "Letter to a hesitant blogger",
     "author": "https://robertbirming.com",
-    "toasts": 4,
+    "toasts": 7,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-23T08:00:51.336Z",
+    "last_updated": "2026-12-23T09:00:51.257Z",
     "published": "2026-12-23T06:06Z"
   },
   {
@@ -142,5 +142,41 @@
     "first_seen": "2026-12-23T08:00:51.336Z",
     "last_updated": "2026-12-23T08:00:51.336Z",
     "published": "2026-12-23T07:04Z"
+  },
+  {
+    "url": "https://andyhawthorne.me/in-transit/",
+    "title": "In Transit",
+    "author": "https://andyhawthorne.me",
+    "toasts": 5,
+    "first_seen": "2026-12-23T09:00:51.257Z",
+    "last_updated": "2026-12-23T09:00:51.257Z",
+    "published": "2026-12-23T08:58Z"
+  },
+  {
+    "url": "https://blog.elleenpan.com/co-day-5-denver-co-the-mountains/",
+    "title": "CO Day 5: Denver, CO -> the mountains!!!",
+    "author": "https://blog.elleenpan.com",
+    "toasts": 2,
+    "first_seen": "2026-12-23T09:00:51.257Z",
+    "last_updated": "2026-12-23T09:00:51.257Z",
+    "published": "2026-12-23T04:05Z"
+  },
+  {
+    "url": "https://thereisnosleep.bearblog.dev/the-best-non-2026-games-i-played-in-2026/",
+    "title": "Every Non-2026 Game I Played in 2026, ranked!",
+    "author": "https://thereisnosleep.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-23T09:00:51.257Z",
+    "last_updated": "2026-12-23T09:00:51.257Z",
+    "published": "2026-12-23T08:35Z"
+  },
+  {
+    "url": "https://vikramtech.cc/i-donated-blood/",
+    "title": "i-donated-blood",
+    "author": "https://vikramtech.cc",
+    "toasts": 2,
+    "first_seen": "2026-12-23T09:00:51.257Z",
+    "last_updated": "2026-12-23T09:00:51.257Z",
+    "published": "2026-12-23T07:57Z"
   }
 ]
