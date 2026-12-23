@@ -84,9 +84,9 @@
     "url": "https://cultnorthwest.com/northwest-watch-3/",
     "title": "Northwest Watch #3",
     "author": "https://cultnorthwest.com",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-23T06:00:51.259Z",
-    "last_updated": "2026-12-23T06:00:51.259Z",
+    "last_updated": "2026-12-23T08:00:51.336Z",
     "published": "2026-12-23T06:00Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://robertbirming.com/letter-hesitant-blogger/",
     "title": "Letter to a hesitant blogger",
     "author": "https://robertbirming.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-23T07:00:51.229Z",
+    "last_updated": "2026-12-23T08:00:51.336Z",
     "published": "2026-12-23T06:06Z"
   },
   {
@@ -133,5 +133,14 @@
     "first_seen": "2026-12-23T07:00:51.229Z",
     "last_updated": "2026-12-23T07:00:51.229Z",
     "published": "2026-12-23T04:21Z"
+  },
+  {
+    "url": "https://cats-musings.blog/0121-koth-xmas/",
+    "title": "Personally Ranking The King of the Hill Christmas Episodes",
+    "author": "https://cats-musings.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-23T08:00:51.336Z",
+    "last_updated": "2026-12-23T08:00:51.336Z",
+    "published": "2026-12-23T07:04Z"
   }
 ]
