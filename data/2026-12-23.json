@@ -120,9 +120,9 @@
     "url": "https://robertbirming.com/letter-hesitant-blogger/",
     "title": "Letter to a hesitant blogger",
     "author": "https://robertbirming.com",
-    "toasts": 16,
+    "toasts": 22,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-23T12:00:51.237Z",
+    "last_updated": "2026-12-23T13:00:51.281Z",
     "published": "2026-12-23T06:06Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://vikramtech.cc/i-donated-blood/",
     "title": "i-donated-blood",
     "author": "https://vikramtech.cc",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-23T09:00:51.257Z",
-    "last_updated": "2026-12-23T09:00:51.257Z",
+    "last_updated": "2026-12-23T13:00:51.281Z",
     "published": "2026-12-23T07:57Z"
   },
   {
@@ -246,9 +246,9 @@
     "url": "https://mychair.bearblog.dev/the-measuring-on-bearblog/",
     "title": "the measuring on bearblog",
     "author": "https://mychair.bearblog.dev",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-23T11:00:51.278Z",
-    "last_updated": "2026-12-23T12:00:51.237Z",
+    "last_updated": "2026-12-23T13:00:51.281Z",
     "published": "2026-12-23T09:35Z"
   },
   {
@@ -291,9 +291,27 @@
     "url": "https://idraluna-archives.bearblog.dev/2026-recapitulated/",
     "title": "2026 Recapitulated",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-23T12:00:51.237Z",
-    "last_updated": "2026-12-23T12:00:51.237Z",
+    "last_updated": "2026-12-23T13:00:51.281Z",
     "published": "2026-12-23T06:13Z"
+  },
+  {
+    "url": "https://theprivacydad.com/interview-with-herman-of-bear-blog/",
+    "title": "Have a Goodie: An Interview with Herman from Bear Blog",
+    "author": "https://theprivacydad.com",
+    "toasts": 13,
+    "first_seen": "2026-12-23T13:00:51.281Z",
+    "last_updated": "2026-12-23T13:00:51.281Z",
+    "published": "2026-12-23T12:16Z"
+  },
+  {
+    "url": "https://markwoodhall.com/finding-my-place/",
+    "title": "Finding my place",
+    "author": "https://markwoodhall.com",
+    "toasts": 2,
+    "first_seen": "2026-12-23T13:00:51.281Z",
+    "last_updated": "2026-12-23T13:00:51.281Z",
+    "published": "2026-12-23T12:10Z"
   }
 ]
