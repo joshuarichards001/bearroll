@@ -354,9 +354,9 @@
     "url": "https://futureperfect.bearblog.dev/i-thought-i-saw-my-dead-dad/",
     "title": "I thought I saw my dead dad",
     "author": "https://futureperfect.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-23T14:00:51.418Z",
-    "last_updated": "2026-12-23T19:00:51.378Z",
+    "last_updated": "2026-12-23T21:00:51.432Z",
     "published": "2026-12-23T13:27Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://www.samuelblack.fr/le-pluralisme-et-la-tolerance/",
     "title": "LE PLURALISME ET LA TOLÉRANCE",
     "author": "https://www.samuelblack.fr",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-23T19:00:51.378Z",
-    "last_updated": "2026-12-23T19:00:51.378Z",
+    "last_updated": "2026-12-23T21:00:51.432Z",
     "published": "2026-12-23T18:57Z"
   },
   {
@@ -552,9 +552,9 @@
     "url": "https://manateeswake.bearblog.dev/show-me-the-color-of-your-heart/",
     "title": "\"show me the color of your heart\"",
     "author": "https://manateeswake.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-23T19:00:51.378Z",
-    "last_updated": "2026-12-23T20:00:51.439Z",
+    "last_updated": "2026-12-23T21:00:51.432Z",
     "published": "2026-12-23T18:25Z"
   },
   {
@@ -615,9 +615,45 @@
     "url": "https://atlefren.bearblog.dev/julestemning/",
     "title": "Julestemning",
     "author": "https://atlefren.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-23T20:00:51.439Z",
-    "last_updated": "2026-12-23T20:00:51.439Z",
+    "last_updated": "2026-12-23T21:00:51.432Z",
     "published": "2026-12-23T18:45Z"
+  },
+  {
+    "url": "https://heatherundermoonlight.bearblog.dev/paladin/",
+    "title": "PALADIN",
+    "author": "https://heatherundermoonlight.bearblog.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-23T21:00:51.432Z",
+    "last_updated": "2026-12-23T21:00:51.432Z",
+    "published": "2026-12-23T20:42Z"
+  },
+  {
+    "url": "https://maremortis.bearblog.dev/black-kremlin/statement/",
+    "title": "От автора",
+    "author": "https://maremortis.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-23T21:00:51.432Z",
+    "last_updated": "2026-12-23T21:00:51.432Z",
+    "published": "2026-12-23T20:43Z"
+  },
+  {
+    "url": "https://mrmr.bearblog.dev/advent-our-christmas-decorations/",
+    "title": "advent day 23 ⚹ christmas decorations",
+    "author": "https://mrmr.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-23T21:00:51.432Z",
+    "last_updated": "2026-12-23T21:00:51.432Z",
+    "published": "2026-12-23T19:00Z"
+  },
+  {
+    "url": "https://qwyn.me/roll-18-kodak-ultramax/",
+    "title": "Roll #18 - Kodak Ultramax",
+    "author": "https://qwyn.me",
+    "toasts": 3,
+    "first_seen": "2026-12-23T21:00:51.432Z",
+    "last_updated": "2026-12-23T21:00:51.432Z",
+    "published": "2026-12-23T15:52Z"
   }
 ]
