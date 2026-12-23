@@ -120,18 +120,18 @@
     "url": "https://robertbirming.com/letter-hesitant-blogger/",
     "title": "Letter to a hesitant blogger",
     "author": "https://robertbirming.com",
-    "toasts": 22,
+    "toasts": 23,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-23T13:00:51.281Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
     "published": "2026-12-23T06:06Z"
   },
   {
     "url": "https://nealsfeels.com/fall-and-winter/",
     "title": "Fall and Winter",
     "author": "https://nealsfeels.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-23T07:00:51.229Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
     "published": "2026-12-23T04:21Z"
   },
   {
@@ -246,9 +246,9 @@
     "url": "https://mychair.bearblog.dev/the-measuring-on-bearblog/",
     "title": "the measuring on bearblog",
     "author": "https://mychair.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-23T11:00:51.278Z",
-    "last_updated": "2026-12-23T13:00:51.281Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
     "published": "2026-12-23T09:35Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://theprivacydad.com/interview-with-herman-of-bear-blog/",
     "title": "Have a Goodie: An Interview with Herman from Bear Blog",
     "author": "https://theprivacydad.com",
-    "toasts": 13,
+    "toasts": 16,
     "first_seen": "2026-12-23T13:00:51.281Z",
-    "last_updated": "2026-12-23T13:00:51.281Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
     "published": "2026-12-23T12:16Z"
   },
   {
@@ -313,5 +313,59 @@
     "first_seen": "2026-12-23T13:00:51.281Z",
     "last_updated": "2026-12-23T13:00:51.281Z",
     "published": "2026-12-23T12:10Z"
+  },
+  {
+    "url": "https://sylphide-a-bicyclette.bearblog.dev/reves_de_tempete/",
+    "title": "Rêves de tempête",
+    "author": "https://sylphide-a-bicyclette.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-23T14:00:51.418Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
+    "published": "2026-12-23T12:54Z"
+  },
+  {
+    "url": "https://semdominio.bearblog.dev/semmy-awards-2026-indicados-na-categoria-livro-do-ano/",
+    "title": "Semmy Awards 2026: indicados na categoria “Livro do ano”",
+    "author": "https://semdominio.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-23T14:00:51.418Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
+    "published": "2026-12-23T13:54Z"
+  },
+  {
+    "url": "https://inhindsight.bearblog.dev/638am-main-character-and-npc/",
+    "title": "6:38AM: Main Character and NPC",
+    "author": "https://inhindsight.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-23T14:00:51.418Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
+    "published": "2026-12-23T13:42Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261223/",
+    "title": "救场的代价",
+    "author": "https://blog.solazy.me",
+    "toasts": 2,
+    "first_seen": "2026-12-23T14:00:51.418Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
+    "published": "2026-12-23T13:30Z"
+  },
+  {
+    "url": "https://futureperfect.bearblog.dev/i-thought-i-saw-my-dead-dad/",
+    "title": "I thought I saw my dead dad",
+    "author": "https://futureperfect.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-23T14:00:51.418Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
+    "published": "2026-12-23T13:27Z"
+  },
+  {
+    "url": "https://th.blog.br/musicas-da-marceline/",
+    "title": "músicas da marceline",
+    "author": "https://th.blog.br",
+    "toasts": 2,
+    "first_seen": "2026-12-23T14:00:51.418Z",
+    "last_updated": "2026-12-23T14:00:51.418Z",
+    "published": "2026-12-23T12:50Z"
   }
 ]
