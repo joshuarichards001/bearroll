@@ -120,9 +120,9 @@
     "url": "https://robertbirming.com/letter-hesitant-blogger/",
     "title": "Letter to a hesitant blogger",
     "author": "https://robertbirming.com",
-    "toasts": 13,
+    "toasts": 15,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-23T10:00:51.704Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
     "published": "2026-12-23T06:06Z"
   },
   {
@@ -147,9 +147,9 @@
     "url": "https://andyhawthorne.me/in-transit/",
     "title": "In Transit",
     "author": "https://andyhawthorne.me",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-23T09:00:51.257Z",
-    "last_updated": "2026-12-23T09:00:51.257Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
     "published": "2026-12-23T08:58Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://wundeblume.bearblog.dev/ein-kobaltblauer-streifen-uber-den-hausern/",
     "title": "ein kobaltblauer Streifen über den Häusern",
     "author": "https://wundeblume.bearblog.dev",
-    "toasts": 2,
+    "toasts": 7,
     "first_seen": "2026-12-23T10:00:51.704Z",
-    "last_updated": "2026-12-23T10:00:51.704Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
     "published": "2026-12-23T09:33Z"
   },
   {
@@ -205,5 +205,59 @@
     "first_seen": "2026-12-23T10:00:51.704Z",
     "last_updated": "2026-12-23T10:00:51.704Z",
     "published": "2026-12-23T06:52Z"
+  },
+  {
+    "url": "https://ttalkings.bearblog.dev/4080/",
+    "title": "Фикция и Физика. Давайте учиться.",
+    "author": "https://ttalkings.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-23T11:00:51.278Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
+    "published": "2026-12-23T09:55Z"
+  },
+  {
+    "url": "https://anelementalshift.com/the-windshield-solution/",
+    "title": "The Windshield Solution",
+    "author": "https://anelementalshift.com",
+    "toasts": 2,
+    "first_seen": "2026-12-23T11:00:51.278Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
+    "published": "2026-12-23T10:24Z"
+  },
+  {
+    "url": "https://www.eremosuk.com/pondering-25th-and-penultimate-day-of-advent/",
+    "title": "pondering - 25th and penultimate day of advent",
+    "author": "https://www.eremosuk.com",
+    "toasts": 2,
+    "first_seen": "2026-12-23T11:00:51.278Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
+    "published": "2026-12-23T10:21Z"
+  },
+  {
+    "url": "https://xoxoebv.bearblog.dev/the-things-im-leaving-behind/",
+    "title": "The Things I’m Leaving Behind",
+    "author": "https://xoxoebv.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-23T11:00:51.278Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
+    "published": "2026-12-23T10:02Z"
+  },
+  {
+    "url": "https://mychair.bearblog.dev/the-measuring-on-bearblog/",
+    "title": "the measuring on bearblog",
+    "author": "https://mychair.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-23T11:00:51.278Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
+    "published": "2026-12-23T09:35Z"
+  },
+  {
+    "url": "https://blog.jimwei.ca/building-a-home-gym/",
+    "title": "Building a home gym",
+    "author": "https://blog.jimwei.ca",
+    "toasts": 2,
+    "first_seen": "2026-12-23T11:00:51.278Z",
+    "last_updated": "2026-12-23T11:00:51.278Z",
+    "published": "2026-12-23T09:32Z"
   }
 ]
