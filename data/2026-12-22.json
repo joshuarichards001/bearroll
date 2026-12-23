@@ -183,9 +183,9 @@
     "url": "https://burakbozan.com/rocinante/",
     "title": "Rocinante: a small photoblog generator",
     "author": "https://burakbozan.com",
-    "toasts": 16,
+    "toasts": 17,
     "first_seen": "2026-12-22T09:00:51.329Z",
-    "last_updated": "2026-12-23T00:00:51.279Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
     "published": "2026-12-22T08:18Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://blog.dessy.me/if-something-feels-off/",
     "title": "🌑  If something feels off, it probably is",
     "author": "https://blog.dessy.me",
-    "toasts": 32,
+    "toasts": 34,
     "first_seen": "2026-12-22T12:00:51.281Z",
-    "last_updated": "2026-12-23T03:00:51.180Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
     "published": "2026-12-22T11:38Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://itsme.bearblog.dev/dead-mans-e-mails/",
     "title": "Dead man's e-mails",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-22T14:00:51.341Z",
-    "last_updated": "2026-12-23T00:00:51.279Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
     "published": "2026-12-22T12:57Z"
   },
   {
@@ -525,9 +525,9 @@
     "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
     "title": "I do not consent to be governed by AI corporations",
     "author": "https://humanparadox.org",
-    "toasts": 44,
+    "toasts": 47,
     "first_seen": "2026-12-22T20:00:51.256Z",
-    "last_updated": "2026-12-23T03:00:51.180Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
     "published": "2026-12-22T19:27Z"
   },
   {
@@ -606,9 +606,9 @@
     "url": "https://blog.ogremilkshake.com/more-or-less/",
     "title": "More or Less",
     "author": "https://blog.ogremilkshake.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-22T21:00:51.283Z",
-    "last_updated": "2026-12-22T21:00:51.283Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
     "published": "2026-12-22T20:15Z"
   },
   {
@@ -633,9 +633,9 @@
     "url": "https://www.natemeyvis.com/on-getting-better-now/",
     "title": "On getting better now",
     "author": "https://www.natemeyvis.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-22T21:00:51.283Z",
-    "last_updated": "2026-12-22T22:00:51.438Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
     "published": "2026-12-22T19:43Z"
   },
   {
@@ -669,9 +669,9 @@
     "url": "https://smallerrecords.bearblog.dev/field-notes-from-grad-school/",
     "title": "Field Notes from Grad School",
     "author": "https://smallerrecords.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-22T22:00:51.438Z",
-    "last_updated": "2026-12-22T23:00:51.460Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
     "published": "2026-12-22T21:23Z"
   },
   {
@@ -732,9 +732,9 @@
     "url": "https://countersight.bearblog.dev/2026-12-20-w3c-breach/",
     "title": "W3C breach",
     "author": "https://countersight.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-23T00:00:51.279Z",
-    "last_updated": "2026-12-23T03:00:51.180Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
     "published": "2026-12-22T22:39Z"
   },
   {
@@ -754,5 +754,23 @@
     "first_seen": "2026-12-23T01:00:51.489Z",
     "last_updated": "2026-12-23T02:00:51.366Z",
     "published": "2026-12-22T23:01Z"
+  },
+  {
+    "url": "https://lelelife.bearblog.dev/three/",
+    "title": "三年後的咪魯",
+    "author": "https://lelelife.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-23T04:00:51.250Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
+    "published": "2026-12-22T15:02Z"
+  },
+  {
+    "url": "https://yoon.club/8229/",
+    "title": "要不要選擇做一件事的思路",
+    "author": "https://yoon.club",
+    "toasts": 3,
+    "first_seen": "2026-12-23T04:00:51.250Z",
+    "last_updated": "2026-12-23T04:00:51.250Z",
+    "published": "2026-12-22T14:38Z"
   }
 ]
