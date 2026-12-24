@@ -30,9 +30,9 @@
     "url": "https://twtwaw.com/disney/",
     "title": "Disney",
     "author": "https://twtwaw.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T02:00:51.243Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T09:00:51.399Z",
     "published": "2026-12-24T01:04Z"
   },
   {
@@ -57,9 +57,9 @@
     "url": "https://habibi.bearblog.dev/starting-to-write-more-and-share-it/",
     "title": "Starting to write more and share it",
     "author": "https://habibi.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-24T03:00:51.390Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T09:00:51.399Z",
     "published": "2026-12-24T01:49Z"
   },
   {
@@ -93,9 +93,9 @@
     "url": "https://dans-huang.bearblog.dev/routines-and-control/",
     "title": "規律是對現實的支配",
     "author": "https://dans-huang.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T04:00:51.308Z",
-    "last_updated": "2026-12-24T04:00:51.308Z",
+    "last_updated": "2026-12-24T09:00:51.399Z",
     "published": "2026-12-24T04:00Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://piimyon.bearblog.dev/i-found-a-job/",
     "title": "I found a job.",
     "author": "https://piimyon.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-24T05:00:51.285Z",
-    "last_updated": "2026-12-24T05:00:51.285Z",
+    "last_updated": "2026-12-24T09:00:51.399Z",
     "published": "2026-12-24T04:11Z"
   },
   {
@@ -205,5 +205,32 @@
     "first_seen": "2026-12-24T08:00:51.300Z",
     "last_updated": "2026-12-24T08:00:51.300Z",
     "published": "2026-12-24T07:29Z"
+  },
+  {
+    "url": "https://markwoodhall.com/remote-working-dog/",
+    "title": "My remote working dog",
+    "author": "https://markwoodhall.com",
+    "toasts": 4,
+    "first_seen": "2026-12-24T09:00:51.399Z",
+    "last_updated": "2026-12-24T09:00:51.399Z",
+    "published": "2026-12-24T08:33Z"
+  },
+  {
+    "url": "https://psi-vamp.bearblog.dev/why-do-i-practice-energy-vampirism/",
+    "title": "Why do I practice energy vampirism?",
+    "author": "https://psi-vamp.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T09:00:51.399Z",
+    "last_updated": "2026-12-24T09:00:51.399Z",
+    "published": "2026-12-24T02:29Z"
+  },
+  {
+    "url": "https://catand.bearblog.dev/marx-and-capitalists-right-to-profit/",
+    "title": "Marx and Capitalist's Right to Profit",
+    "author": "https://catand.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T09:00:51.399Z",
+    "last_updated": "2026-12-24T09:00:51.399Z",
+    "published": "2026-12-24T08:44Z"
   }
 ]
