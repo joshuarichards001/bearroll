@@ -21,9 +21,9 @@
     "url": "https://evanora.bearblog.dev/growing-pains/",
     "title": "growing pains",
     "author": "https://evanora.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-24T02:00:51.243Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-24T01:55Z"
   },
   {
@@ -39,9 +39,45 @@
     "url": "https://chadeschman.com/audible-creator-developtment-program-la-2026/",
     "title": "Audible Creator Developtment Program - LA 2026",
     "author": "https://chadeschman.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T02:00:51.243Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-24T00:16Z"
+  },
+  {
+    "url": "https://sofisht.ink/bad-tools/",
+    "title": "Designing Bad Tools",
+    "author": "https://sofisht.ink",
+    "toasts": 5,
+    "first_seen": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
+    "published": "2026-12-24T02:00Z"
+  },
+  {
+    "url": "https://habibi.bearblog.dev/starting-to-write-more-and-share-it/",
+    "title": "Starting to write more and share it",
+    "author": "https://habibi.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
+    "published": "2026-12-24T01:49Z"
+  },
+  {
+    "url": "https://ordinarykuma.bearblog.dev/winter-breaks/",
+    "title": "放寒假了！我要來抱怨我的室友和其他閒聊",
+    "author": "https://ordinarykuma.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
+    "published": "2026-12-24T02:28Z"
+  },
+  {
+    "url": "https://livingkindfully.bearblog.dev/i-think-i-am-suffering-from-holiday-anxiety/",
+    "title": "I Think I am Suffering from Holiday Anxiety",
+    "author": "https://livingkindfully.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
+    "published": "2026-12-24T02:01Z"
   }
 ]

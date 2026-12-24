@@ -120,9 +120,9 @@
     "url": "https://robertbirming.com/letter-hesitant-blogger/",
     "title": "Letter to a hesitant blogger",
     "author": "https://robertbirming.com",
-    "toasts": 39,
+    "toasts": 40,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T06:06Z"
   },
   {
@@ -246,9 +246,9 @@
     "url": "https://mychair.bearblog.dev/the-measuring-on-bearblog/",
     "title": "the measuring on bearblog",
     "author": "https://mychair.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-23T11:00:51.278Z",
-    "last_updated": "2026-12-24T00:00:51.361Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T09:35Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://theprivacydad.com/interview-with-herman-of-bear-blog/",
     "title": "Have a Goodie: An Interview with Herman from Bear Blog",
     "author": "https://theprivacydad.com",
-    "toasts": 26,
+    "toasts": 27,
     "first_seen": "2026-12-23T13:00:51.281Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T12:16Z"
   },
   {
@@ -345,18 +345,18 @@
     "url": "https://blog.solazy.me/20261223/",
     "title": "救场的代价",
     "author": "https://blog.solazy.me",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-23T14:00:51.418Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T13:30Z"
   },
   {
     "url": "https://futureperfect.bearblog.dev/i-thought-i-saw-my-dead-dad/",
     "title": "I thought I saw my dead dad",
     "author": "https://futureperfect.bearblog.dev",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2026-12-23T14:00:51.418Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T13:27Z"
   },
   {
@@ -669,27 +669,27 @@
     "url": "https://coreyblogs.com/a-surprising-nugget-of-holiday-movie-trivia/",
     "title": "...a surprising nugget of holiday movie trivia.",
     "author": "https://coreyblogs.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T01:00:51.526Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T23:01Z"
   },
   {
     "url": "https://yesbut.blog/re-i-do-not-consent-to-be-governed-by-ai-corporations/",
     "title": "RE: I do not consent to be governed by AI corporations",
     "author": "https://yesbut.blog",
-    "toasts": 10,
+    "toasts": 14,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T22:46Z"
   },
   {
     "url": "https://skuka.online/how-to-tell-your-relationship-is-over/",
     "title": "how to tell your relationship is over",
     "author": "https://skuka.online",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T01:00:51.526Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T21:27Z"
   },
   {
@@ -772,5 +772,14 @@
     "first_seen": "2026-12-24T01:00:51.526Z",
     "last_updated": "2026-12-24T01:00:51.526Z",
     "published": "2026-12-23T23:15Z"
+  },
+  {
+    "url": "https://deerbones.bearblog.dev/world-building-2/",
+    "title": "Foundation, Geography, and Demographics of Xid",
+    "author": "https://deerbones.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T03:00:51.390Z",
+    "published": "2026-12-23T21:02Z"
   }
 ]
