@@ -66,9 +66,9 @@
     "url": "https://ordinarykuma.bearblog.dev/winter-breaks/",
     "title": "放寒假了！我要來抱怨我的室友和其他閒聊",
     "author": "https://ordinarykuma.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-24T03:00:51.390Z",
-    "last_updated": "2026-12-24T05:00:51.285Z",
+    "last_updated": "2026-12-24T18:00:51.487Z",
     "published": "2026-12-24T02:28Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://piimyon.bearblog.dev/i-found-a-job/",
     "title": "I found a job.",
     "author": "https://piimyon.bearblog.dev",
-    "toasts": 11,
+    "toasts": 14,
     "first_seen": "2026-12-24T05:00:51.285Z",
-    "last_updated": "2026-12-24T17:00:51.253Z",
+    "last_updated": "2026-12-24T18:00:51.487Z",
     "published": "2026-12-24T04:11Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://itsme.bearblog.dev/why-i-never-win-arguments/",
     "title": "Why I never win arguments",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-24T14:00:51.322Z",
-    "last_updated": "2026-12-24T17:00:51.253Z",
+    "last_updated": "2026-12-24T18:00:51.487Z",
     "published": "2026-12-24T13:28Z"
   },
   {
@@ -480,9 +480,9 @@
     "url": "https://yesbut.blog/re-50-things-you-should-do-on-your-website/",
     "title": "RE: 50 things you should do on your website",
     "author": "https://yesbut.blog",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-24T17:00:51.253Z",
-    "last_updated": "2026-12-24T17:00:51.253Z",
+    "last_updated": "2026-12-24T18:00:51.487Z",
     "published": "2026-12-24T16:28Z"
   },
   {
@@ -498,9 +498,36 @@
     "url": "https://saigonsam.com/its-christmas-eve-and-i-dont-care/",
     "title": "It’s Christmas Eve and I Don’t Care",
     "author": "https://saigonsam.com",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-24T17:00:51.253Z",
-    "last_updated": "2026-12-24T17:00:51.253Z",
+    "last_updated": "2026-12-24T18:00:51.487Z",
     "published": "2026-12-24T16:07Z"
+  },
+  {
+    "url": "https://neutrinobathing.com/my-christmas-story/",
+    "title": "My Christmas Story",
+    "author": "https://neutrinobathing.com",
+    "toasts": 6,
+    "first_seen": "2026-12-24T18:00:51.487Z",
+    "last_updated": "2026-12-24T18:00:51.487Z",
+    "published": "2026-12-24T16:58Z"
+  },
+  {
+    "url": "https://raccooness.bearblog.dev/we-dont-talk-anymore/",
+    "title": "我们不再说话了",
+    "author": "https://raccooness.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T18:00:51.487Z",
+    "last_updated": "2026-12-24T18:00:51.487Z",
+    "published": "2026-12-24T16:52Z"
+  },
+  {
+    "url": "https://jeanlucdurand.fr/starship/",
+    "title": "Starship",
+    "author": "https://jeanlucdurand.fr",
+    "toasts": 2,
+    "first_seen": "2026-12-24T18:00:51.487Z",
+    "last_updated": "2026-12-24T18:00:51.487Z",
+    "published": "2026-12-24T16:52Z"
   }
 ]
