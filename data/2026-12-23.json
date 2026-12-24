@@ -345,9 +345,9 @@
     "url": "https://blog.solazy.me/20261223/",
     "title": "救场的代价",
     "author": "https://blog.solazy.me",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-23T14:00:51.418Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T04:00:51.308Z",
     "published": "2026-12-23T13:30Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://yenthinks.bearblog.dev/mcu-is-now-officially-doctor-doom/",
     "title": "MCU Is Now Officially Doctor Doom",
     "author": "https://yenthinks.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-23T16:00:51.269Z",
-    "last_updated": "2026-12-23T18:00:51.292Z",
+    "last_updated": "2026-12-24T04:00:51.308Z",
     "published": "2026-12-23T15:28Z"
   },
   {
@@ -669,18 +669,18 @@
     "url": "https://coreyblogs.com/a-surprising-nugget-of-holiday-movie-trivia/",
     "title": "...a surprising nugget of holiday movie trivia.",
     "author": "https://coreyblogs.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T04:00:51.308Z",
     "published": "2026-12-23T23:01Z"
   },
   {
     "url": "https://yesbut.blog/re-i-do-not-consent-to-be-governed-by-ai-corporations/",
     "title": "RE: I do not consent to be governed by AI corporations",
     "author": "https://yesbut.blog",
-    "toasts": 14,
+    "toasts": 16,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T04:00:51.308Z",
     "published": "2026-12-23T22:46Z"
   },
   {
@@ -781,5 +781,14 @@
     "first_seen": "2026-12-24T03:00:51.390Z",
     "last_updated": "2026-12-24T03:00:51.390Z",
     "published": "2026-12-23T21:02Z"
+  },
+  {
+    "url": "https://lesflamingos.bearblog.dev/natal-em-new-york/",
+    "title": "natal em new york",
+    "author": "https://lesflamingos.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T04:00:51.308Z",
+    "last_updated": "2026-12-24T04:00:51.308Z",
+    "published": "2026-12-23T20:49Z"
   }
 ]
