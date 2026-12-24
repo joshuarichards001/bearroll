@@ -102,9 +102,9 @@
     "url": "https://afarshadblog.bearblog.dev/clint-eastwood-and-grandpa/",
     "title": "Clint Eastwood and Grandpa",
     "author": "https://afarshadblog.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T04:00:51.308Z",
-    "last_updated": "2026-12-24T04:00:51.308Z",
+    "last_updated": "2026-12-24T06:00:51.384Z",
     "published": "2026-12-24T03:47Z"
   },
   {
@@ -133,5 +133,23 @@
     "first_seen": "2026-12-24T05:00:51.285Z",
     "last_updated": "2026-12-24T05:00:51.285Z",
     "published": "2026-12-24T04:11Z"
+  },
+  {
+    "url": "https://caproven.bearblog.dev/response-to-all-code-is-slop-except-mine/",
+    "title": "Response to \"All Code Is Slop (Except Mine)\"",
+    "author": "https://caproven.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T06:00:51.384Z",
+    "last_updated": "2026-12-24T06:00:51.384Z",
+    "published": "2026-12-24T05:34Z"
+  },
+  {
+    "url": "https://deepspacespines.bearblog.dev/033-star-trek-iv-voyage-home/",
+    "title": "#033: STAR TREK IV: THE VOYAGE HOME",
+    "author": "https://deepspacespines.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T06:00:51.384Z",
+    "last_updated": "2026-12-24T06:00:51.384Z",
+    "published": "2026-12-24T05:06Z"
   }
 ]
