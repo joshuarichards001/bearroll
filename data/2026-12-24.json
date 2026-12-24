@@ -129,9 +129,9 @@
     "url": "https://piimyon.bearblog.dev/i-found-a-job/",
     "title": "I found a job.",
     "author": "https://piimyon.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-24T05:00:51.285Z",
-    "last_updated": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T12:00:51.241Z",
     "published": "2026-12-24T04:11Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://markwoodhall.com/remote-working-dog/",
     "title": "My remote working dog",
     "author": "https://markwoodhall.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-24T09:00:51.399Z",
-    "last_updated": "2026-12-24T09:00:51.399Z",
+    "last_updated": "2026-12-24T12:00:51.241Z",
     "published": "2026-12-24T08:33Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://kelsey.bearblog.dev/art-and-nostalgia/",
     "title": "art and nostalgia",
     "author": "https://kelsey.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-24T11:00:51.278Z",
-    "last_updated": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T12:00:51.241Z",
     "published": "2026-12-24T10:47Z"
   },
   {
@@ -291,9 +291,9 @@
     "url": "https://andyhawthorne.me/a-stub-of-a-pencil/",
     "title": "A Stub of a Pencil",
     "author": "https://andyhawthorne.me",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T11:00:51.278Z",
-    "last_updated": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T12:00:51.241Z",
     "published": "2026-12-24T10:04Z"
   },
   {
@@ -304,5 +304,23 @@
     "first_seen": "2026-12-24T11:00:51.278Z",
     "last_updated": "2026-12-24T11:00:51.278Z",
     "published": "2026-12-24T10:02Z"
+  },
+  {
+    "url": "https://adriftingleaf.com/tao-te-ching-verse-2/",
+    "title": "Tao Te Ching - Verse 2",
+    "author": "https://adriftingleaf.com",
+    "toasts": 3,
+    "first_seen": "2026-12-24T12:00:51.241Z",
+    "last_updated": "2026-12-24T12:00:51.241Z",
+    "published": "2026-12-24T11:23Z"
+  },
+  {
+    "url": "https://deerhoof.website/things-bad-begun-make-strong-themselves-by-ill/",
+    "title": "things bad begun make strong themselves by ill",
+    "author": "https://deerhoof.website",
+    "toasts": 2,
+    "first_seen": "2026-12-24T12:00:51.241Z",
+    "last_updated": "2026-12-24T12:00:51.241Z",
+    "published": "2026-12-24T10:46Z"
   }
 ]
