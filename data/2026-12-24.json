@@ -57,9 +57,9 @@
     "url": "https://habibi.bearblog.dev/starting-to-write-more-and-share-it/",
     "title": "Starting to write more and share it",
     "author": "https://habibi.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-24T03:00:51.390Z",
-    "last_updated": "2026-12-24T10:00:51.409Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
     "published": "2026-12-24T01:49Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://livingkindfully.bearblog.dev/i-think-i-am-suffering-from-holiday-anxiety/",
     "title": "I Think I am Suffering from Holiday Anxiety",
     "author": "https://livingkindfully.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T03:00:51.390Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
     "published": "2026-12-24T02:01Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://piimyon.bearblog.dev/i-found-a-job/",
     "title": "I found a job.",
     "author": "https://piimyon.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-24T05:00:51.285Z",
-    "last_updated": "2026-12-24T09:00:51.399Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
     "published": "2026-12-24T04:11Z"
   },
   {
@@ -241,5 +241,68 @@
     "first_seen": "2026-12-24T10:00:51.409Z",
     "last_updated": "2026-12-24T10:00:51.409Z",
     "published": "2026-12-24T02:08Z"
+  },
+  {
+    "url": "https://blog.andy-hu.com/signature_right/",
+    "title": "創作者的署名權",
+    "author": "https://blog.andy-hu.com",
+    "toasts": 4,
+    "first_seen": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
+    "published": "2026-12-24T10:14Z"
+  },
+  {
+    "url": "https://kelsey.bearblog.dev/art-and-nostalgia/",
+    "title": "art and nostalgia",
+    "author": "https://kelsey.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
+    "published": "2026-12-24T10:47Z"
+  },
+  {
+    "url": "https://unturnedhovel.bearblog.dev/the-kindly-emperors-scoop/",
+    "title": "The Kindly Emperor's Scoop",
+    "author": "https://unturnedhovel.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
+    "published": "2026-12-24T05:19Z"
+  },
+  {
+    "url": "https://www.eremosuk.com/make-room-26th-and-final-day-of-advent/",
+    "title": "make room - 26th and final day of advent",
+    "author": "https://www.eremosuk.com",
+    "toasts": 2,
+    "first_seen": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
+    "published": "2026-12-24T10:18Z"
+  },
+  {
+    "url": "https://inleminati.com/regarding-fan-made-work/",
+    "title": "2차 창작에 관하여",
+    "author": "https://inleminati.com",
+    "toasts": 2,
+    "first_seen": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
+    "published": "2026-12-24T10:16Z"
+  },
+  {
+    "url": "https://andyhawthorne.me/a-stub-of-a-pencil/",
+    "title": "A Stub of a Pencil",
+    "author": "https://andyhawthorne.me",
+    "toasts": 2,
+    "first_seen": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
+    "published": "2026-12-24T10:04Z"
+  },
+  {
+    "url": "https://nostalgia.bearblog.dev/imposter-syndrome/",
+    "title": "我将永远无法理解冒名顶替综合症",
+    "author": "https://nostalgia.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T11:00:51.278Z",
+    "published": "2026-12-24T10:02Z"
   }
 ]
