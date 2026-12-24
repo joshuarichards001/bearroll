@@ -102,9 +102,9 @@
     "url": "https://afarshadblog.bearblog.dev/clint-eastwood-and-grandpa/",
     "title": "Clint Eastwood and Grandpa",
     "author": "https://afarshadblog.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-24T04:00:51.308Z",
-    "last_updated": "2026-12-24T06:00:51.384Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
     "published": "2026-12-24T03:47Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://piimyon.bearblog.dev/i-found-a-job/",
     "title": "I found a job.",
     "author": "https://piimyon.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-24T05:00:51.285Z",
-    "last_updated": "2026-12-24T15:00:51.283Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
     "published": "2026-12-24T04:11Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://markwoodhall.com/remote-working-dog/",
     "title": "My remote working dog",
     "author": "https://markwoodhall.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-24T09:00:51.399Z",
-    "last_updated": "2026-12-24T15:00:51.283Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
     "published": "2026-12-24T08:33Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://itsme.bearblog.dev/why-i-never-win-arguments/",
     "title": "Why I never win arguments",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T14:00:51.322Z",
-    "last_updated": "2026-12-24T14:00:51.322Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
     "published": "2026-12-24T13:28Z"
   },
   {
@@ -408,9 +408,9 @@
     "url": "https://mgx.bearblog.dev/microsprite-couldnt-wait-till-christmas-morning/",
     "title": "Microsprite couldn't wait till Christmas morning",
     "author": "https://mgx.bearblog.dev",
-    "toasts": 2,
+    "toasts": 6,
     "first_seen": "2026-12-24T15:00:51.283Z",
-    "last_updated": "2026-12-24T15:00:51.283Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
     "published": "2026-12-24T14:41Z"
   },
   {
@@ -421,5 +421,41 @@
     "first_seen": "2026-12-24T15:00:51.283Z",
     "last_updated": "2026-12-24T15:00:51.283Z",
     "published": "2026-12-24T13:59Z"
+  },
+  {
+    "url": "https://500externalhumanerror.bearblog.dev/2026-12-24-stock-treasury-correlation/",
+    "title": "株が下がれば国債が上がる？",
+    "author": "https://500externalhumanerror.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-24T16:00:51.244Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
+    "published": "2026-12-24T14:55Z"
+  },
+  {
+    "url": "https://rishma.com/reading/",
+    "title": "Reading",
+    "author": "https://rishma.com",
+    "toasts": 3,
+    "first_seen": "2026-12-24T16:00:51.244Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
+    "published": "2026-12-24T15:11Z"
+  },
+  {
+    "url": "https://markwoodhall.com/waiting-is-the-reason/",
+    "title": "Waiting is the reason",
+    "author": "https://markwoodhall.com",
+    "toasts": 2,
+    "first_seen": "2026-12-24T16:00:51.244Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
+    "published": "2026-12-24T15:48Z"
+  },
+  {
+    "url": "https://blog.soundcirclet.net/dantify-wrapped-2026/",
+    "title": "dantify wrapped 2026 (My Favourite Music of 2026)",
+    "author": "https://blog.soundcirclet.net",
+    "toasts": 2,
+    "first_seen": "2026-12-24T16:00:51.244Z",
+    "last_updated": "2026-12-24T16:00:51.244Z",
+    "published": "2026-12-24T16:00Z"
   }
 ]
