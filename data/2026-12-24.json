@@ -363,9 +363,9 @@
     "url": "https://semdominio.bearblog.dev/7-meses-de-blog-rumo-a-2027/",
     "title": "7 meses de blog: rumo a 2027!",
     "author": "https://semdominio.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-24T13:00:51.290Z",
-    "last_updated": "2026-12-24T17:00:51.253Z",
+    "last_updated": "2026-12-24T21:00:51.327Z",
     "published": "2026-12-24T12:04Z"
   },
   {
@@ -480,9 +480,9 @@
     "url": "https://yesbut.blog/re-50-things-you-should-do-on-your-website/",
     "title": "RE: 50 things you should do on your website",
     "author": "https://yesbut.blog",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-24T17:00:51.253Z",
-    "last_updated": "2026-12-24T20:00:51.249Z",
+    "last_updated": "2026-12-24T21:00:51.327Z",
     "published": "2026-12-24T16:28Z"
   },
   {
@@ -498,9 +498,9 @@
     "url": "https://saigonsam.com/its-christmas-eve-and-i-dont-care/",
     "title": "It’s Christmas Eve and I Don’t Care",
     "author": "https://saigonsam.com",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-24T17:00:51.253Z",
-    "last_updated": "2026-12-24T20:00:51.249Z",
+    "last_updated": "2026-12-24T21:00:51.327Z",
     "published": "2026-12-24T16:07Z"
   },
   {
@@ -610,5 +610,50 @@
     "first_seen": "2026-12-24T19:00:51.283Z",
     "last_updated": "2026-12-24T19:00:51.283Z",
     "published": "2026-12-24T17:41Z"
+  },
+  {
+    "url": "https://whenyougetasecond.bearblog.dev/vol-13/",
+    "title": "Vol. 13",
+    "author": "https://whenyougetasecond.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-24T21:00:51.327Z",
+    "last_updated": "2026-12-24T21:00:51.327Z",
+    "published": "2026-12-24T20:10Z"
+  },
+  {
+    "url": "https://imperfect.bearblog.dev/how-i-journal/",
+    "title": "how i journal",
+    "author": "https://imperfect.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T21:00:51.327Z",
+    "last_updated": "2026-12-24T21:00:51.327Z",
+    "published": "2026-12-24T20:30Z"
+  },
+  {
+    "url": "https://www.handwrittenhomebrew.com/dm-vs-playing/",
+    "title": "DM vs Playing",
+    "author": "https://www.handwrittenhomebrew.com",
+    "toasts": 2,
+    "first_seen": "2026-12-24T21:00:51.327Z",
+    "last_updated": "2026-12-24T21:00:51.327Z",
+    "published": "2026-12-24T20:23Z"
+  },
+  {
+    "url": "https://deepspacespines.bearblog.dev/034-chain-of-attack/",
+    "title": "#034: CHAIN OF ATTACK",
+    "author": "https://deepspacespines.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T21:00:51.327Z",
+    "last_updated": "2026-12-24T21:00:51.327Z",
+    "published": "2026-12-24T19:55Z"
+  },
+  {
+    "url": "https://nonentity.bearblog.dev/a-f-year-in-the-service/",
+    "title": "A f year in the service.",
+    "author": "https://nonentity.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T21:00:51.327Z",
+    "last_updated": "2026-12-24T21:00:51.327Z",
+    "published": "2026-12-24T18:03Z"
   }
 ]
