@@ -21,9 +21,9 @@
     "url": "https://evanora.bearblog.dev/growing-pains/",
     "title": "growing pains",
     "author": "https://evanora.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-24T02:00:51.243Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
     "published": "2026-12-24T01:55Z"
   },
   {
@@ -66,9 +66,9 @@
     "url": "https://ordinarykuma.bearblog.dev/winter-breaks/",
     "title": "放寒假了！我要來抱怨我的室友和其他閒聊",
     "author": "https://ordinarykuma.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T03:00:51.390Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
     "published": "2026-12-24T02:28Z"
   },
   {
@@ -106,5 +106,32 @@
     "first_seen": "2026-12-24T04:00:51.308Z",
     "last_updated": "2026-12-24T04:00:51.308Z",
     "published": "2026-12-24T03:47Z"
+  },
+  {
+    "url": "https://afterstan.bearblog.dev/kunming-notes/",
+    "title": "Notes from a few days in Kunming, China, December 2026",
+    "author": "https://afterstan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T05:00:51.285Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
+    "published": "2026-12-24T04:43Z"
+  },
+  {
+    "url": "https://deepspacespines.bearblog.dev/032-battlestations/",
+    "title": "#032: BATTLESTATIONS!",
+    "author": "https://deepspacespines.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T05:00:51.285Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
+    "published": "2026-12-24T04:28Z"
+  },
+  {
+    "url": "https://piimyon.bearblog.dev/i-found-a-job/",
+    "title": "I found a job.",
+    "author": "https://piimyon.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T05:00:51.285Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
+    "published": "2026-12-24T04:11Z"
   }
 ]

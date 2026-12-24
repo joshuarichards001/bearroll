@@ -120,9 +120,9 @@
     "url": "https://robertbirming.com/letter-hesitant-blogger/",
     "title": "Letter to a hesitant blogger",
     "author": "https://robertbirming.com",
-    "toasts": 40,
+    "toasts": 42,
     "first_seen": "2026-12-23T07:00:51.229Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
     "published": "2026-12-23T06:06Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://theprivacydad.com/interview-with-herman-of-bear-blog/",
     "title": "Have a Goodie: An Interview with Herman from Bear Blog",
     "author": "https://theprivacydad.com",
-    "toasts": 27,
+    "toasts": 28,
     "first_seen": "2026-12-23T13:00:51.281Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
     "published": "2026-12-23T12:16Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://tofukat-poetrypile.bearblog.dev/mandarin-oranges-canned/",
     "title": "mandarin oranges in light syrup, canned",
     "author": "https://tofukat-poetrypile.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-23T20:00:51.439Z",
-    "last_updated": "2026-12-24T01:00:51.526Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
     "published": "2026-12-23T19:33Z"
   },
   {
@@ -678,9 +678,9 @@
     "url": "https://yesbut.blog/re-i-do-not-consent-to-be-governed-by-ai-corporations/",
     "title": "RE: I do not consent to be governed by AI corporations",
     "author": "https://yesbut.blog",
-    "toasts": 16,
+    "toasts": 20,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T04:00:51.308Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
     "published": "2026-12-23T22:46Z"
   },
   {
@@ -790,5 +790,32 @@
     "first_seen": "2026-12-24T04:00:51.308Z",
     "last_updated": "2026-12-24T04:00:51.308Z",
     "published": "2026-12-23T20:49Z"
+  },
+  {
+    "url": "https://coreyblogs.com/a-quick-favor-will-you-help-me-test-native-comments-please/",
+    "title": "...a quick favor: will you help me test native comments, please?",
+    "author": "https://coreyblogs.com",
+    "toasts": 5,
+    "first_seen": "2026-12-24T05:00:51.285Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
+    "published": "2026-12-23T16:55Z"
+  },
+  {
+    "url": "https://techdemo.com.br/status49/",
+    "title": "🍓 #49",
+    "author": "https://techdemo.com.br",
+    "toasts": 3,
+    "first_seen": "2026-12-24T05:00:51.285Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
+    "published": "2026-12-23T23:28Z"
+  },
+  {
+    "url": "https://againstthecultofthecommodity.bearblog.dev/notes-towards-a-dsa-1-retroclone/",
+    "title": "Notes towards a DSA 1 Retroclone",
+    "author": "https://againstthecultofthecommodity.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T05:00:51.285Z",
+    "last_updated": "2026-12-24T05:00:51.285Z",
+    "published": "2026-12-23T15:19Z"
   }
 ]
