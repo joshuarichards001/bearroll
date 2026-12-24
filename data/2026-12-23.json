@@ -354,9 +354,9 @@
     "url": "https://futureperfect.bearblog.dev/i-thought-i-saw-my-dead-dad/",
     "title": "I thought I saw my dead dad",
     "author": "https://futureperfect.bearblog.dev",
-    "toasts": 13,
+    "toasts": 15,
     "first_seen": "2026-12-23T14:00:51.418Z",
-    "last_updated": "2026-12-24T03:00:51.390Z",
+    "last_updated": "2026-12-24T08:00:51.300Z",
     "published": "2026-12-23T13:27Z"
   },
   {
@@ -552,9 +552,9 @@
     "url": "https://manateeswake.bearblog.dev/show-me-the-color-of-your-heart/",
     "title": "\"show me the color of your heart\"",
     "author": "https://manateeswake.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-23T19:00:51.378Z",
-    "last_updated": "2026-12-24T06:00:51.384Z",
+    "last_updated": "2026-12-24T08:00:51.300Z",
     "published": "2026-12-23T18:25Z"
   },
   {
@@ -687,18 +687,18 @@
     "url": "https://skuka.online/how-to-tell-your-relationship-is-over/",
     "title": "how to tell your relationship is over",
     "author": "https://skuka.online",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T07:00:51.320Z",
+    "last_updated": "2026-12-24T08:00:51.300Z",
     "published": "2026-12-23T21:27Z"
   },
   {
     "url": "https://dead-internet.bearblog.dev/living-in-the-post-credits/",
     "title": "Living in the Post-credits",
     "author": "https://dead-internet.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T00:00:51.361Z",
+    "last_updated": "2026-12-24T08:00:51.300Z",
     "published": "2026-12-23T14:01Z"
   },
   {
@@ -795,9 +795,9 @@
     "url": "https://coreyblogs.com/a-quick-favor-will-you-help-me-test-native-comments-please/",
     "title": "...a quick favor: will you help me test native comments, please?",
     "author": "https://coreyblogs.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-24T05:00:51.285Z",
-    "last_updated": "2026-12-24T06:00:51.384Z",
+    "last_updated": "2026-12-24T08:00:51.300Z",
     "published": "2026-12-23T16:55Z"
   },
   {
@@ -817,5 +817,14 @@
     "first_seen": "2026-12-24T05:00:51.285Z",
     "last_updated": "2026-12-24T05:00:51.285Z",
     "published": "2026-12-23T15:19Z"
+  },
+  {
+    "url": "https://tugbakibar.pro/like-a-feather/",
+    "title": "like a feather",
+    "author": "https://tugbakibar.pro",
+    "toasts": 3,
+    "first_seen": "2026-12-24T08:00:51.300Z",
+    "last_updated": "2026-12-24T08:00:51.300Z",
+    "published": "2026-12-23T22:41Z"
   }
 ]
