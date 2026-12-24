@@ -3,9 +3,9 @@
     "url": "https://meowsoleum.bearblog.dev/joy-is-a-snail-with-a-little-turnip-blanket/",
     "title": "joy is a snail with a little turnip blanket",
     "author": "https://meowsoleum.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-24T01:00:51.526Z",
-    "last_updated": "2026-12-24T02:00:51.243Z",
+    "last_updated": "2026-12-24T15:00:51.283Z",
     "published": "2026-12-24T00:53Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://piimyon.bearblog.dev/i-found-a-job/",
     "title": "I found a job.",
     "author": "https://piimyon.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-24T05:00:51.285Z",
-    "last_updated": "2026-12-24T14:00:51.322Z",
+    "last_updated": "2026-12-24T15:00:51.283Z",
     "published": "2026-12-24T04:11Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://markwoodhall.com/remote-working-dog/",
     "title": "My remote working dog",
     "author": "https://markwoodhall.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-24T09:00:51.399Z",
-    "last_updated": "2026-12-24T12:00:51.241Z",
+    "last_updated": "2026-12-24T15:00:51.283Z",
     "published": "2026-12-24T08:33Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://inleminati.com/regarding-fan-made-work/",
     "title": "2차 창작에 관하여",
     "author": "https://inleminati.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-24T11:00:51.278Z",
-    "last_updated": "2026-12-24T11:00:51.278Z",
+    "last_updated": "2026-12-24T15:00:51.283Z",
     "published": "2026-12-24T10:16Z"
   },
   {
@@ -381,9 +381,9 @@
     "url": "https://unturnedhovel.bearblog.dev/butchers-thumb-tfb-weapon/",
     "title": "Butcher's Thumb (TFB Weapon)",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-24T14:00:51.322Z",
-    "last_updated": "2026-12-24T14:00:51.322Z",
+    "last_updated": "2026-12-24T15:00:51.283Z",
     "published": "2026-12-24T13:45Z"
   },
   {
@@ -394,5 +394,32 @@
     "first_seen": "2026-12-24T14:00:51.322Z",
     "last_updated": "2026-12-24T14:00:51.322Z",
     "published": "2026-12-24T13:28Z"
+  },
+  {
+    "url": "https://mattiverse.online/between-a-rock-and-an-art-world/",
+    "title": "between a rock and an art world",
+    "author": "https://mattiverse.online",
+    "toasts": 3,
+    "first_seen": "2026-12-24T15:00:51.283Z",
+    "last_updated": "2026-12-24T15:00:51.283Z",
+    "published": "2026-12-24T11:49Z"
+  },
+  {
+    "url": "https://mgx.bearblog.dev/microsprite-couldnt-wait-till-christmas-morning/",
+    "title": "Microsprite couldn't wait till Christmas morning",
+    "author": "https://mgx.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T15:00:51.283Z",
+    "last_updated": "2026-12-24T15:00:51.283Z",
+    "published": "2026-12-24T14:41Z"
+  },
+  {
+    "url": "https://loveisverbing.bearblog.dev/relating-like-water/",
+    "title": "response to how to tell if your relationship is over",
+    "author": "https://loveisverbing.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-24T15:00:51.283Z",
+    "last_updated": "2026-12-24T15:00:51.283Z",
+    "published": "2026-12-24T13:59Z"
   }
 ]
