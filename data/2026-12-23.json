@@ -588,9 +588,9 @@
     "url": "https://tofukat-poetrypile.bearblog.dev/mandarin-oranges-canned/",
     "title": "mandarin oranges in light syrup, canned",
     "author": "https://tofukat-poetrypile.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-23T20:00:51.439Z",
-    "last_updated": "2026-12-23T20:00:51.439Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
     "published": "2026-12-23T19:33Z"
   },
   {
@@ -669,27 +669,27 @@
     "url": "https://coreyblogs.com/a-surprising-nugget-of-holiday-movie-trivia/",
     "title": "...a surprising nugget of holiday movie trivia.",
     "author": "https://coreyblogs.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T00:00:51.361Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
     "published": "2026-12-23T23:01Z"
   },
   {
     "url": "https://yesbut.blog/re-i-do-not-consent-to-be-governed-by-ai-corporations/",
     "title": "RE: I do not consent to be governed by AI corporations",
     "author": "https://yesbut.blog",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T00:00:51.361Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
     "published": "2026-12-23T22:46Z"
   },
   {
     "url": "https://skuka.online/how-to-tell-your-relationship-is-over/",
     "title": "how to tell your relationship is over",
     "author": "https://skuka.online",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T00:00:51.361Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
     "published": "2026-12-23T21:27Z"
   },
   {
@@ -705,9 +705,9 @@
     "url": "https://justkeeptyping.bearblog.dev/safety/",
     "title": "Safety",
     "author": "https://justkeeptyping.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T00:00:51.361Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
     "published": "2026-12-23T23:30Z"
   },
   {
@@ -741,9 +741,36 @@
     "url": "https://andyhawthorne.me/leave-the-box-blank/",
     "title": "Leave The Box Blank",
     "author": "https://andyhawthorne.me",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-24T00:00:51.361Z",
-    "last_updated": "2026-12-24T00:00:51.361Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
     "published": "2026-12-23T22:24Z"
+  },
+  {
+    "url": "https://beachcomber.bearblog.dev/0155/",
+    "title": "0155",
+    "author": "https://beachcomber.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T01:00:51.526Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
+    "published": "2026-12-23T23:37Z"
+  },
+  {
+    "url": "https://joeb.bearblog.dev/troika-tuesday-keeping-up-with-hobbies/",
+    "title": "troika tuesday: Keeping up with Hobbies",
+    "author": "https://joeb.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-24T01:00:51.526Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
+    "published": "2026-12-23T23:37Z"
+  },
+  {
+    "url": "https://praises.blog/2027-inout/",
+    "title": "# 2027 in/out",
+    "author": "https://praises.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-24T01:00:51.526Z",
+    "last_updated": "2026-12-24T01:00:51.526Z",
+    "published": "2026-12-23T23:15Z"
   }
 ]
