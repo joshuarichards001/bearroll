@@ -237,9 +237,9 @@
     "url": "https://life.drsh.io/real-big-sky/",
     "title": "real big sky",
     "author": "https://life.drsh.io",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-25T13:00:51.300Z",
-    "last_updated": "2026-12-25T13:00:51.300Z",
+    "last_updated": "2026-12-25T15:00:51.339Z",
     "published": "2026-12-25T12:14Z"
   },
   {
@@ -264,27 +264,36 @@
     "url": "https://noise2signal.bearblog.dev/remember-when-the-ai-got-married/",
     "title": "Remember when the AI got married",
     "author": "https://noise2signal.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-25T14:00:51.315Z",
-    "last_updated": "2026-12-25T14:00:51.315Z",
+    "last_updated": "2026-12-25T15:00:51.339Z",
     "published": "2026-12-25T13:16Z"
   },
   {
     "url": "https://jpj.bearblog.dev/santa-and-me/",
     "title": "Santa and Me",
     "author": "https://jpj.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-25T14:00:51.315Z",
-    "last_updated": "2026-12-25T14:00:51.315Z",
+    "last_updated": "2026-12-25T15:00:51.339Z",
     "published": "2026-12-25T13:56Z"
   },
   {
     "url": "https://unturnedhovel.bearblog.dev/alcor-vizetic-fatality-prevention-insights/",
     "title": "Alcor Vizetic Fatality Prevention Insights",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-25T14:00:51.315Z",
-    "last_updated": "2026-12-25T14:00:51.315Z",
+    "last_updated": "2026-12-25T15:00:51.339Z",
     "published": "2026-12-25T13:29Z"
+  },
+  {
+    "url": "https://streamunconsciousness.com/writings/checkin-it-twice-thrice/",
+    "title": "Checkin’ It Twice, Thrice",
+    "author": "https://streamunconsciousness.com",
+    "toasts": 2,
+    "first_seen": "2026-12-25T15:00:51.339Z",
+    "last_updated": "2026-12-25T15:00:51.339Z",
+    "published": "2026-12-25T14:20Z"
   }
 ]
