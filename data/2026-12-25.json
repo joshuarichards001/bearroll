@@ -210,9 +210,9 @@
     "url": "https://pinewind.bearblog.dev/my-wish-for-christmas-a-cosy-reading-corner/",
     "title": "my wish for Christmas: a cosy reading corner",
     "author": "https://pinewind.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-25T12:00:51.249Z",
-    "last_updated": "2026-12-25T18:00:51.239Z",
+    "last_updated": "2026-12-25T21:00:51.278Z",
     "published": "2026-12-25T11:00Z"
   },
   {
@@ -253,11 +253,11 @@
   },
   {
     "url": "https://shreckoner.bearblog.dev/1/",
-    "title": "广州游记1: 色彩的“巧合”",
+    "title": "广州游记1: 色彩的“巧合”VS市政的“心机”",
     "author": "https://shreckoner.bearblog.dev",
     "toasts": 2,
     "first_seen": "2026-12-25T13:00:51.300Z",
-    "last_updated": "2026-12-25T13:00:51.300Z",
+    "last_updated": "2026-12-25T21:00:51.278Z",
     "published": "2026-12-25T12:50Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://athylbene.bearblog.dev/another-stressful-and-lonely-christmas/",
     "title": "Another Stressful (And Lonely) Christmas",
     "author": "https://athylbene.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-25T18:00:51.239Z",
-    "last_updated": "2026-12-25T18:00:51.239Z",
+    "last_updated": "2026-12-25T21:00:51.278Z",
     "published": "2026-12-25T17:26Z"
   },
   {
@@ -417,18 +417,18 @@
     "url": "https://saigonsam.com/im-glad-its-over/",
     "title": "I'm Glad It's Over",
     "author": "https://saigonsam.com",
-    "toasts": 12,
+    "toasts": 16,
     "first_seen": "2026-12-25T19:00:51.229Z",
-    "last_updated": "2026-12-25T20:00:51.207Z",
+    "last_updated": "2026-12-25T21:00:51.278Z",
     "published": "2026-12-25T18:04Z"
   },
   {
     "url": "https://jonathansimmons.ca/tolkien-and-beer/",
     "title": "tolkien and beer",
     "author": "https://jonathansimmons.ca",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-25T19:00:51.229Z",
-    "last_updated": "2026-12-25T19:00:51.229Z",
+    "last_updated": "2026-12-25T21:00:51.278Z",
     "published": "2026-12-25T17:54Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://notes.jeddacp.com/the-saddest-version-of-myself/",
     "title": "The Saddest Version of Myself",
     "author": "https://notes.jeddacp.com",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-25T20:00:51.207Z",
-    "last_updated": "2026-12-25T20:00:51.207Z",
+    "last_updated": "2026-12-25T21:00:51.278Z",
     "published": "2026-12-25T18:59Z"
   },
   {
@@ -475,5 +475,23 @@
     "first_seen": "2026-12-25T20:00:51.207Z",
     "last_updated": "2026-12-25T20:00:51.207Z",
     "published": "2026-12-25T18:04Z"
+  },
+  {
+    "url": "https://imperfect.bearblog.dev/ilands-email-embargo/",
+    "title": "ilands email embargo",
+    "author": "https://imperfect.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T21:00:51.278Z",
+    "last_updated": "2026-12-25T21:00:51.278Z",
+    "published": "2026-12-25T20:30Z"
+  },
+  {
+    "url": "https://ardens-asides.bearblog.dev/christmas-2026-reflection/",
+    "title": "christmas 2026 reflection",
+    "author": "https://ardens-asides.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T21:00:51.278Z",
+    "last_updated": "2026-12-25T21:00:51.278Z",
+    "published": "2026-12-25T20:05Z"
   }
 ]
