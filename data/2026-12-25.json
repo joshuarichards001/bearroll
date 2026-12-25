@@ -138,9 +138,9 @@
     "url": "https://calogerobonasia.it/the-twelve-meter-ceiling/",
     "title": "The Twelve-Meter Ceiling",
     "author": "https://calogerobonasia.it",
-    "toasts": 2,
+    "toasts": 6,
     "first_seen": "2026-12-25T08:00:51.345Z",
-    "last_updated": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T09:00:51.300Z",
     "published": "2026-12-25T07:40Z"
   },
   {
@@ -169,5 +169,14 @@
     "first_seen": "2026-12-25T08:00:51.345Z",
     "last_updated": "2026-12-25T08:00:51.345Z",
     "published": "2026-12-25T03:11Z"
+  },
+  {
+    "url": "https://consequest.bearblog.dev/markov-lab-part-01/",
+    "title": "Markov Lab, Part 1: Another Alice Under a Wayward Sky",
+    "author": "https://consequest.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T09:00:51.300Z",
+    "last_updated": "2026-12-25T09:00:51.300Z",
+    "published": "2026-12-25T08:02Z"
   }
 ]
