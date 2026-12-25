@@ -84,9 +84,9 @@
     "url": "https://edmonddantes.ca/christmas-without-word-salad/",
     "title": "Christmas without word salad",
     "author": "https://edmonddantes.ca",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-25T06:00:51.292Z",
-    "last_updated": "2026-12-25T13:00:51.300Z",
+    "last_updated": "2026-12-25T14:00:51.315Z",
     "published": "2026-12-25T05:10Z"
   },
   {
@@ -228,9 +228,9 @@
     "url": "https://danielducharme.net/noel-une-fete-au-cur-de-lenfance/",
     "title": "Noël, une fête au cœur de l'enfance",
     "author": "https://danielducharme.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-25T12:00:51.249Z",
-    "last_updated": "2026-12-25T12:00:51.249Z",
+    "last_updated": "2026-12-25T14:00:51.315Z",
     "published": "2026-12-25T11:00Z"
   },
   {
@@ -259,5 +259,32 @@
     "first_seen": "2026-12-25T13:00:51.300Z",
     "last_updated": "2026-12-25T13:00:51.300Z",
     "published": "2026-12-25T12:50Z"
+  },
+  {
+    "url": "https://noise2signal.bearblog.dev/remember-when-the-ai-got-married/",
+    "title": "Remember when the AI got married",
+    "author": "https://noise2signal.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-25T14:00:51.315Z",
+    "last_updated": "2026-12-25T14:00:51.315Z",
+    "published": "2026-12-25T13:16Z"
+  },
+  {
+    "url": "https://jpj.bearblog.dev/santa-and-me/",
+    "title": "Santa and Me",
+    "author": "https://jpj.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T14:00:51.315Z",
+    "last_updated": "2026-12-25T14:00:51.315Z",
+    "published": "2026-12-25T13:56Z"
+  },
+  {
+    "url": "https://unturnedhovel.bearblog.dev/alcor-vizetic-fatality-prevention-insights/",
+    "title": "Alcor Vizetic Fatality Prevention Insights",
+    "author": "https://unturnedhovel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T14:00:51.315Z",
+    "last_updated": "2026-12-25T14:00:51.315Z",
+    "published": "2026-12-25T13:29Z"
   }
 ]
