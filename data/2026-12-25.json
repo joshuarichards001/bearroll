@@ -210,9 +210,9 @@
     "url": "https://pinewind.bearblog.dev/my-wish-for-christmas-a-cosy-reading-corner/",
     "title": "my wish for Christmas: a cosy reading corner",
     "author": "https://pinewind.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-25T12:00:51.249Z",
-    "last_updated": "2026-12-25T21:00:51.278Z",
+    "last_updated": "2026-12-25T22:00:51.341Z",
     "published": "2026-12-25T11:00Z"
   },
   {
@@ -318,9 +318,9 @@
     "url": "https://cultnorthwest.com/katierine-timmerman/",
     "title": "The Case of Katherine Marie Timmerman & the Failure of Accountability",
     "author": "https://cultnorthwest.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-25T17:00:51.251Z",
-    "last_updated": "2026-12-25T17:00:51.251Z",
+    "last_updated": "2026-12-25T22:00:51.341Z",
     "published": "2026-12-25T16:36Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://saigonsam.com/im-glad-its-over/",
     "title": "I'm Glad It's Over",
     "author": "https://saigonsam.com",
-    "toasts": 16,
+    "toasts": 19,
     "first_seen": "2026-12-25T19:00:51.229Z",
-    "last_updated": "2026-12-25T21:00:51.278Z",
+    "last_updated": "2026-12-25T22:00:51.341Z",
     "published": "2026-12-25T18:04Z"
   },
   {
@@ -462,9 +462,9 @@
     "url": "https://inhindsight.bearblog.dev/1125am-confessions-of-a-indie-christian/",
     "title": "11:25AM - Confessions of a Indie-Christian.",
     "author": "https://inhindsight.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-25T20:00:51.207Z",
-    "last_updated": "2026-12-25T20:00:51.207Z",
+    "last_updated": "2026-12-25T22:00:51.341Z",
     "published": "2026-12-25T18:55Z"
   },
   {
@@ -493,5 +493,41 @@
     "first_seen": "2026-12-25T21:00:51.278Z",
     "last_updated": "2026-12-25T21:00:51.278Z",
     "published": "2026-12-25T20:05Z"
+  },
+  {
+    "url": "https://niaocollective.bearblog.dev/the-weight-of-words/",
+    "title": "The Weight of Words",
+    "author": "https://niaocollective.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-25T22:00:51.341Z",
+    "last_updated": "2026-12-25T22:00:51.341Z",
+    "published": "2026-12-25T20:38Z"
+  },
+  {
+    "url": "https://markwoodhall.com/when-time-stands-still/",
+    "title": "When time stands still",
+    "author": "https://markwoodhall.com",
+    "toasts": 3,
+    "first_seen": "2026-12-25T22:00:51.341Z",
+    "last_updated": "2026-12-25T22:00:51.341Z",
+    "published": "2026-12-25T21:24Z"
+  },
+  {
+    "url": "https://deepspacespines.bearblog.dev/037-strangers-sky/",
+    "title": "#037: STRANGERS FROM THE SKY",
+    "author": "https://deepspacespines.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T22:00:51.341Z",
+    "last_updated": "2026-12-25T22:00:51.341Z",
+    "published": "2026-12-25T21:33Z"
+  },
+  {
+    "url": "https://yesbut.blog/re-your-favorite-substacker/",
+    "title": "RE: Your Favorite Substacker",
+    "author": "https://yesbut.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-25T22:00:51.341Z",
+    "last_updated": "2026-12-25T22:00:51.341Z",
+    "published": "2026-12-25T21:06Z"
   }
 ]
