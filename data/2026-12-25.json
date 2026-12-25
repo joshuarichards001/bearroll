@@ -57,9 +57,9 @@
     "url": "https://mirroredworld.bearblog.dev/random-tab-is-awesome/",
     "title": "Random Tab is Awesome",
     "author": "https://mirroredworld.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-25T05:00:51.260Z",
-    "last_updated": "2026-12-25T12:00:51.249Z",
+    "last_updated": "2026-12-25T13:00:51.300Z",
     "published": "2026-12-25T04:45Z"
   },
   {
@@ -84,9 +84,9 @@
     "url": "https://edmonddantes.ca/christmas-without-word-salad/",
     "title": "Christmas without word salad",
     "author": "https://edmonddantes.ca",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-25T06:00:51.292Z",
-    "last_updated": "2026-12-25T11:00:51.308Z",
+    "last_updated": "2026-12-25T13:00:51.300Z",
     "published": "2026-12-25T05:10Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://donthave2sting.bearblog.dev/a-christmas-card-for-you/",
     "title": "a christmas card, for you :)",
     "author": "https://donthave2sting.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-25T08:00:51.345Z",
-    "last_updated": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T13:00:51.300Z",
     "published": "2026-12-25T05:04Z"
   },
   {
@@ -210,9 +210,9 @@
     "url": "https://pinewind.bearblog.dev/my-wish-for-christmas-a-cosy-reading-corner/",
     "title": "my wish for Christmas: a cosy reading corner",
     "author": "https://pinewind.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-25T12:00:51.249Z",
-    "last_updated": "2026-12-25T12:00:51.249Z",
+    "last_updated": "2026-12-25T13:00:51.300Z",
     "published": "2026-12-25T11:00Z"
   },
   {
@@ -232,5 +232,32 @@
     "first_seen": "2026-12-25T12:00:51.249Z",
     "last_updated": "2026-12-25T12:00:51.249Z",
     "published": "2026-12-25T11:00Z"
+  },
+  {
+    "url": "https://life.drsh.io/real-big-sky/",
+    "title": "real big sky",
+    "author": "https://life.drsh.io",
+    "toasts": 5,
+    "first_seen": "2026-12-25T13:00:51.300Z",
+    "last_updated": "2026-12-25T13:00:51.300Z",
+    "published": "2026-12-25T12:14Z"
+  },
+  {
+    "url": "https://jamesbaker.uk/christmas-morning-in-laos/",
+    "title": "🎅 Christmas Morning In Laos",
+    "author": "https://jamesbaker.uk",
+    "toasts": 3,
+    "first_seen": "2026-12-25T13:00:51.300Z",
+    "last_updated": "2026-12-25T13:00:51.300Z",
+    "published": "2026-12-25T10:50Z"
+  },
+  {
+    "url": "https://shreckoner.bearblog.dev/1/",
+    "title": "广州游记1: 色彩的“巧合”",
+    "author": "https://shreckoner.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T13:00:51.300Z",
+    "last_updated": "2026-12-25T13:00:51.300Z",
+    "published": "2026-12-25T12:50Z"
   }
 ]
