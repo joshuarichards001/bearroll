@@ -327,9 +327,9 @@
     "url": "https://andrii-en.bearblog.dev/i-dont-want-to-share-my-knowledge-with-a-soulless-ai-machine/",
     "title": "I don’t want to share my knowledge with a soulless AI machine!",
     "author": "https://andrii-en.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-24T13:00:51.290Z",
-    "last_updated": "2026-12-24T23:00:51.405Z",
+    "last_updated": "2026-12-25T01:00:51.253Z",
     "published": "2026-12-24T12:43Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://itsme.bearblog.dev/why-i-never-win-arguments/",
     "title": "Why I never win arguments",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-24T14:00:51.322Z",
-    "last_updated": "2026-12-24T23:00:51.405Z",
+    "last_updated": "2026-12-25T01:00:51.253Z",
     "published": "2026-12-24T13:28Z"
   },
   {
@@ -480,9 +480,9 @@
     "url": "https://yesbut.blog/re-50-things-you-should-do-on-your-website/",
     "title": "RE: 50 things you should do on your website",
     "author": "https://yesbut.blog",
-    "toasts": 21,
+    "toasts": 25,
     "first_seen": "2026-12-24T17:00:51.253Z",
-    "last_updated": "2026-12-25T00:00:51.271Z",
+    "last_updated": "2026-12-25T01:00:51.253Z",
     "published": "2026-12-24T16:28Z"
   },
   {
@@ -700,5 +700,14 @@
     "first_seen": "2026-12-25T00:00:51.271Z",
     "last_updated": "2026-12-25T00:00:51.271Z",
     "published": "2026-12-24T23:21Z"
+  },
+  {
+    "url": "https://deepspacespines.bearblog.dev/035-deep-domain/",
+    "title": "#035: DEEP DOMAIN",
+    "author": "https://deepspacespines.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T01:00:51.253Z",
+    "last_updated": "2026-12-25T01:00:51.253Z",
+    "published": "2026-12-24T23:43Z"
   }
 ]
