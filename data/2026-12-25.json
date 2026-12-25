@@ -57,9 +57,9 @@
     "url": "https://mirroredworld.bearblog.dev/random-tab-is-awesome/",
     "title": "Random Tab is Awesome",
     "author": "https://mirroredworld.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-25T05:00:51.260Z",
-    "last_updated": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T12:00:51.249Z",
     "published": "2026-12-25T04:45Z"
   },
   {
@@ -205,5 +205,32 @@
     "first_seen": "2026-12-25T11:00:51.308Z",
     "last_updated": "2026-12-25T11:00:51.308Z",
     "published": "2026-12-25T05:00Z"
+  },
+  {
+    "url": "https://pinewind.bearblog.dev/my-wish-for-christmas-a-cosy-reading-corner/",
+    "title": "my wish for Christmas: a cosy reading corner",
+    "author": "https://pinewind.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-25T12:00:51.249Z",
+    "last_updated": "2026-12-25T12:00:51.249Z",
+    "published": "2026-12-25T11:00Z"
+  },
+  {
+    "url": "https://lire-thierry-noiret.bearblog.dev/generations/",
+    "title": "Joyeuses fêtes",
+    "author": "https://lire-thierry-noiret.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T12:00:51.249Z",
+    "last_updated": "2026-12-25T12:00:51.249Z",
+    "published": "2026-12-25T11:01Z"
+  },
+  {
+    "url": "https://danielducharme.net/noel-une-fete-au-cur-de-lenfance/",
+    "title": "Noël, une fête au cœur de l'enfance",
+    "author": "https://danielducharme.net",
+    "toasts": 2,
+    "first_seen": "2026-12-25T12:00:51.249Z",
+    "last_updated": "2026-12-25T12:00:51.249Z",
+    "published": "2026-12-25T11:00Z"
   }
 ]
