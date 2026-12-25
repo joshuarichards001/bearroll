@@ -39,9 +39,9 @@
     "url": "https://tiramisu.bearblog.dev/xmas-eve-2026/",
     "title": "the only living boy in new york",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-25T02:00:51.301Z",
-    "last_updated": "2026-12-25T04:00:51.236Z",
+    "last_updated": "2026-12-25T16:00:51.236Z",
     "published": "2026-12-25T01:19Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://life.drsh.io/real-big-sky/",
     "title": "real big sky",
     "author": "https://life.drsh.io",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-25T13:00:51.300Z",
-    "last_updated": "2026-12-25T15:00:51.339Z",
+    "last_updated": "2026-12-25T16:00:51.236Z",
     "published": "2026-12-25T12:14Z"
   },
   {
@@ -295,5 +295,14 @@
     "first_seen": "2026-12-25T15:00:51.339Z",
     "last_updated": "2026-12-25T15:00:51.339Z",
     "published": "2026-12-25T14:20Z"
+  },
+  {
+    "url": "https://widdershins.verja.net/joyous-season-to-all/",
+    "title": "Joyous Season to All",
+    "author": "https://widdershins.verja.net",
+    "toasts": 2,
+    "first_seen": "2026-12-25T16:00:51.236Z",
+    "last_updated": "2026-12-25T16:00:51.236Z",
+    "published": "2026-12-25T15:18Z"
   }
 ]
