@@ -390,9 +390,9 @@
     "url": "https://itsme.bearblog.dev/why-i-never-win-arguments/",
     "title": "Why I never win arguments",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-24T14:00:51.322Z",
-    "last_updated": "2026-12-25T04:00:51.236Z",
+    "last_updated": "2026-12-25T05:00:51.260Z",
     "published": "2026-12-24T13:28Z"
   },
   {
@@ -471,18 +471,18 @@
     "url": "https://forsomeone.bearblog.dev/im-not-sure-when-or-if-ill-celebrate-christmas-again/",
     "title": "I'm not sure when or if i'll celebrate Christmas again",
     "author": "https://forsomeone.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-24T17:00:51.253Z",
-    "last_updated": "2026-12-25T03:00:51.253Z",
+    "last_updated": "2026-12-25T05:00:51.260Z",
     "published": "2026-12-24T16:12Z"
   },
   {
     "url": "https://yesbut.blog/re-50-things-you-should-do-on-your-website/",
     "title": "RE: 50 things you should do on your website",
     "author": "https://yesbut.blog",
-    "toasts": 31,
+    "toasts": 36,
     "first_seen": "2026-12-24T17:00:51.253Z",
-    "last_updated": "2026-12-25T04:00:51.236Z",
+    "last_updated": "2026-12-25T05:00:51.260Z",
     "published": "2026-12-24T16:28Z"
   },
   {
@@ -498,27 +498,27 @@
     "url": "https://saigonsam.com/its-christmas-eve-and-i-dont-care/",
     "title": "It’s Christmas Eve and I Don’t Care",
     "author": "https://saigonsam.com",
-    "toasts": 14,
+    "toasts": 16,
     "first_seen": "2026-12-24T17:00:51.253Z",
-    "last_updated": "2026-12-25T00:00:51.271Z",
+    "last_updated": "2026-12-25T05:00:51.260Z",
     "published": "2026-12-24T16:07Z"
   },
   {
     "url": "https://neutrinobathing.com/my-christmas-story/",
     "title": "My Christmas Story",
     "author": "https://neutrinobathing.com",
-    "toasts": 9,
+    "toasts": 11,
     "first_seen": "2026-12-24T18:00:51.487Z",
-    "last_updated": "2026-12-25T03:00:51.253Z",
+    "last_updated": "2026-12-25T05:00:51.260Z",
     "published": "2026-12-24T16:58Z"
   },
   {
     "url": "https://raccooness.bearblog.dev/we-dont-talk-anymore/",
     "title": "我们不再说话了",
     "author": "https://raccooness.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-24T18:00:51.487Z",
-    "last_updated": "2026-12-24T22:00:51.441Z",
+    "last_updated": "2026-12-25T05:00:51.260Z",
     "published": "2026-12-24T16:52Z"
   },
   {
@@ -543,9 +543,9 @@
     "url": "https://coreyblogs.com/the-best-thing-about-lunch-at-a-tech-giant/",
     "title": "...the best thing about lunch at a tech giant.",
     "author": "https://coreyblogs.com",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-24T19:00:51.283Z",
-    "last_updated": "2026-12-25T00:00:51.271Z",
+    "last_updated": "2026-12-25T05:00:51.260Z",
     "published": "2026-12-24T17:58Z"
   },
   {
@@ -727,5 +727,14 @@
     "first_seen": "2026-12-25T03:00:51.253Z",
     "last_updated": "2026-12-25T03:00:51.253Z",
     "published": "2026-12-24T21:08Z"
+  },
+  {
+    "url": "https://kinspeaking.bearblog.dev/verbing-explained/",
+    "title": "bear-kin well wishing",
+    "author": "https://kinspeaking.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T05:00:51.260Z",
+    "last_updated": "2026-12-25T05:00:51.260Z",
+    "published": "2026-12-24T23:00Z"
   }
 ]
