@@ -228,9 +228,9 @@
     "url": "https://danielducharme.net/noel-une-fete-au-cur-de-lenfance/",
     "title": "Noël, une fête au cœur de l'enfance",
     "author": "https://danielducharme.net",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-25T12:00:51.249Z",
-    "last_updated": "2026-12-25T18:00:51.239Z",
+    "last_updated": "2026-12-25T19:00:51.229Z",
     "published": "2026-12-25T11:00Z"
   },
   {
@@ -345,9 +345,9 @@
     "url": "https://kaos.bearblog.dev/i-went-to-the-midnight-mass-this-year-but-the-midnight-mass-didnt-come-to-me/",
     "title": "I went to the midnight mass this year but the midnight mass didn't come to me...",
     "author": "https://kaos.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-25T18:00:51.239Z",
-    "last_updated": "2026-12-25T18:00:51.239Z",
+    "last_updated": "2026-12-25T19:00:51.229Z",
     "published": "2026-12-25T16:48Z"
   },
   {
@@ -412,5 +412,41 @@
     "first_seen": "2026-12-25T18:00:51.239Z",
     "last_updated": "2026-12-25T18:00:51.239Z",
     "published": "2026-12-25T16:46Z"
+  },
+  {
+    "url": "https://saigonsam.com/im-glad-its-over/",
+    "title": "I'm Glad It's Over",
+    "author": "https://saigonsam.com",
+    "toasts": 7,
+    "first_seen": "2026-12-25T19:00:51.229Z",
+    "last_updated": "2026-12-25T19:00:51.229Z",
+    "published": "2026-12-25T18:04Z"
+  },
+  {
+    "url": "https://jonathansimmons.ca/tolkien-and-beer/",
+    "title": "tolkien and beer",
+    "author": "https://jonathansimmons.ca",
+    "toasts": 5,
+    "first_seen": "2026-12-25T19:00:51.229Z",
+    "last_updated": "2026-12-25T19:00:51.229Z",
+    "published": "2026-12-25T17:54Z"
+  },
+  {
+    "url": "https://onlyonpaper.bearblog.dev/d12-mu-stocking-stuffers/",
+    "title": "d12 Stocking Stuffers for the Magic-User in Your Life",
+    "author": "https://onlyonpaper.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-25T19:00:51.229Z",
+    "last_updated": "2026-12-25T19:00:51.229Z",
+    "published": "2026-12-25T17:46Z"
+  },
+  {
+    "url": "https://hootos.bearblog.dev/you-can-see-some-things-or-the-misanthropy-of-fraud/",
+    "title": "You Can See Some Things; or, the Misanthropy of Fraud",
+    "author": "https://hootos.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T19:00:51.229Z",
+    "last_updated": "2026-12-25T19:00:51.229Z",
+    "published": "2026-12-25T18:20Z"
   }
 ]
