@@ -237,9 +237,9 @@
     "url": "https://life.drsh.io/real-big-sky/",
     "title": "real big sky",
     "author": "https://life.drsh.io",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-25T13:00:51.300Z",
-    "last_updated": "2026-12-25T18:00:51.239Z",
+    "last_updated": "2026-12-25T20:00:51.207Z",
     "published": "2026-12-25T12:14Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://saigonsam.com/im-glad-its-over/",
     "title": "I'm Glad It's Over",
     "author": "https://saigonsam.com",
-    "toasts": 7,
+    "toasts": 12,
     "first_seen": "2026-12-25T19:00:51.229Z",
-    "last_updated": "2026-12-25T19:00:51.229Z",
+    "last_updated": "2026-12-25T20:00:51.207Z",
     "published": "2026-12-25T18:04Z"
   },
   {
@@ -448,5 +448,32 @@
     "first_seen": "2026-12-25T19:00:51.229Z",
     "last_updated": "2026-12-25T19:00:51.229Z",
     "published": "2026-12-25T18:20Z"
+  },
+  {
+    "url": "https://notes.jeddacp.com/the-saddest-version-of-myself/",
+    "title": "The Saddest Version of Myself",
+    "author": "https://notes.jeddacp.com",
+    "toasts": 6,
+    "first_seen": "2026-12-25T20:00:51.207Z",
+    "last_updated": "2026-12-25T20:00:51.207Z",
+    "published": "2026-12-25T18:59Z"
+  },
+  {
+    "url": "https://inhindsight.bearblog.dev/1125am-confessions-of-a-indie-christian/",
+    "title": "11:25AM - Confessions of a Indie-Christian.",
+    "author": "https://inhindsight.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T20:00:51.207Z",
+    "last_updated": "2026-12-25T20:00:51.207Z",
+    "published": "2026-12-25T18:55Z"
+  },
+  {
+    "url": "https://ya.bearblog.dev/ivan-illichs-deschooling/",
+    "title": "Ivan Illich's Deschooling",
+    "author": "https://ya.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T20:00:51.207Z",
+    "last_updated": "2026-12-25T20:00:51.207Z",
+    "published": "2026-12-25T18:04Z"
   }
 ]
