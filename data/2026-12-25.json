@@ -30,9 +30,9 @@
     "url": "https://basic.bearblog.dev/picking-up-a-new-domain/",
     "title": "Picking up a new domain",
     "author": "https://basic.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-25T02:00:51.301Z",
-    "last_updated": "2026-12-25T05:00:51.260Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
     "published": "2026-12-25T01:35Z"
   },
   {
@@ -57,27 +57,27 @@
     "url": "https://mirroredworld.bearblog.dev/random-tab-is-awesome/",
     "title": "Random Tab is Awesome",
     "author": "https://mirroredworld.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-25T05:00:51.260Z",
-    "last_updated": "2026-12-25T06:00:51.292Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
     "published": "2026-12-25T04:45Z"
   },
   {
     "url": "https://blog.mitatefeunal.com/can-an-e-reader-make-you-read-more/",
     "title": "Can an E-Reader make you read more?",
     "author": "https://blog.mitatefeunal.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-25T05:00:51.260Z",
-    "last_updated": "2026-12-25T06:00:51.292Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
     "published": "2026-12-25T04:35Z"
   },
   {
     "url": "https://gueejla.bearblog.dev/uh-oh-ai-kinda-good-am-i-good/",
     "title": "uh oh ai kinda good; am i a good nonai?",
     "author": "https://gueejla.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-25T05:00:51.260Z",
-    "last_updated": "2026-12-25T05:00:51.260Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
     "published": "2026-12-25T04:33Z"
   },
   {
@@ -115,5 +115,59 @@
     "first_seen": "2026-12-25T07:00:51.305Z",
     "last_updated": "2026-12-25T07:00:51.305Z",
     "published": "2026-12-25T05:48Z"
+  },
+  {
+    "url": "https://randomideas.io/what-your-photographs-reveal/",
+    "title": "What Your Photographs Reveal",
+    "author": "https://randomideas.io",
+    "toasts": 3,
+    "first_seen": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
+    "published": "2026-12-25T07:14Z"
+  },
+  {
+    "url": "https://donthave2sting.bearblog.dev/a-christmas-card-for-you/",
+    "title": "a christmas card, for you :)",
+    "author": "https://donthave2sting.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
+    "published": "2026-12-25T05:04Z"
+  },
+  {
+    "url": "https://calogerobonasia.it/the-twelve-meter-ceiling/",
+    "title": "The Twelve-Meter Ceiling",
+    "author": "https://calogerobonasia.it",
+    "toasts": 2,
+    "first_seen": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
+    "published": "2026-12-25T07:40Z"
+  },
+  {
+    "url": "https://hellomatrina.com/merry-chirstmas/",
+    "title": "merry chirstmas",
+    "author": "https://hellomatrina.com",
+    "toasts": 2,
+    "first_seen": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
+    "published": "2026-12-25T04:36Z"
+  },
+  {
+    "url": "https://anarchaeopteryx.bearblog.dev/2026-12-24-smtvv/",
+    "title": "Shin Megami Tensei V: Vengeance - Umayabashi 184h12",
+    "author": "https://anarchaeopteryx.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
+    "published": "2026-12-25T03:14Z"
+  },
+  {
+    "url": "https://yappanese.bearblog.dev/current-dreams/",
+    "title": "current dreams",
+    "author": "https://yappanese.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-25T08:00:51.345Z",
+    "published": "2026-12-25T03:11Z"
   }
 ]
