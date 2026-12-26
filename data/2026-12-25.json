@@ -111,9 +111,9 @@
     "url": "https://toska.bearblog.dev/the-holidays-are-both-nothing-and-something/",
     "title": "The holidays are both nothing and something",
     "author": "https://toska.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-25T07:00:51.305Z",
-    "last_updated": "2026-12-25T18:00:51.239Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
     "published": "2026-12-25T05:48Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://yappanese.bearblog.dev/current-dreams/",
     "title": "current dreams",
     "author": "https://yappanese.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-25T08:00:51.345Z",
-    "last_updated": "2026-12-25T08:00:51.345Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
     "published": "2026-12-25T03:11Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://chrisschlarb.com/you-want-a-surprise/",
     "title": "You Want A Surprise?",
     "author": "https://chrisschlarb.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-25T18:00:51.239Z",
-    "last_updated": "2026-12-25T23:00:51.386Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
     "published": "2026-12-25T17:00Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://notes.jeddacp.com/the-saddest-version-of-myself/",
     "title": "The Saddest Version of Myself",
     "author": "https://notes.jeddacp.com",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-25T20:00:51.207Z",
-    "last_updated": "2026-12-25T21:00:51.278Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
     "published": "2026-12-25T18:59Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://deepspacespines.bearblog.dev/038-romulan-way/",
     "title": "#038: THE ROMULAN WAY",
     "author": "https://deepspacespines.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-25T23:00:51.386Z",
-    "last_updated": "2026-12-25T23:00:51.386Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
     "published": "2026-12-25T22:13Z"
   },
   {
@@ -552,9 +552,9 @@
     "url": "https://whereabout-f.bearblog.dev/the-canaille/",
     "title": "The canaille",
     "author": "https://whereabout-f.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-25T23:00:51.386Z",
-    "last_updated": "2026-12-25T23:00:51.386Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
     "published": "2026-12-25T22:12Z"
   },
   {
@@ -565,5 +565,41 @@
     "first_seen": "2026-12-25T23:00:51.386Z",
     "last_updated": "2026-12-25T23:00:51.386Z",
     "published": "2026-12-25T20:48Z"
+  },
+  {
+    "url": "https://coreyblogs.com/the-weekly-ellie-8/",
+    "title": "...the weekly Ellie!",
+    "author": "https://coreyblogs.com",
+    "toasts": 3,
+    "first_seen": "2026-12-26T00:00:51.302Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
+    "published": "2026-12-25T23:16Z"
+  },
+  {
+    "url": "https://praises.blog/xmas-day/",
+    "title": "xmas day",
+    "author": "https://praises.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-26T00:00:51.302Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
+    "published": "2026-12-25T23:38Z"
+  },
+  {
+    "url": "https://beachcomber.bearblog.dev/0157/",
+    "title": "0157",
+    "author": "https://beachcomber.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T00:00:51.302Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
+    "published": "2026-12-25T23:23Z"
+  },
+  {
+    "url": "https://showgirls.bearblog.dev/0177/",
+    "title": "0177",
+    "author": "https://showgirls.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T00:00:51.302Z",
+    "last_updated": "2026-12-26T00:00:51.302Z",
+    "published": "2026-12-25T23:23Z"
   }
 ]
