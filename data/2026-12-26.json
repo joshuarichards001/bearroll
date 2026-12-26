@@ -84,9 +84,9 @@
     "url": "https://blog.lauramichet.com/merry-christmas-heres-some-pictures/",
     "title": "Merry Christmas, here's some pictures",
     "author": "https://blog.lauramichet.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-26T07:00:51.434Z",
-    "last_updated": "2026-12-26T14:00:51.264Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
     "published": "2026-12-26T04:50Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://deadernet.bearblog.dev/simple-life/",
     "title": "Simple life",
     "author": "https://deadernet.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-26T10:00:51.265Z",
-    "last_updated": "2026-12-26T10:00:51.265Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
     "published": "2026-12-26T02:29Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://unreasonablelogic.uk/boxing-day-blues/",
     "title": "Boxing Day Blues",
     "author": "https://unreasonablelogic.uk",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-26T14:00:51.264Z",
-    "last_updated": "2026-12-26T14:00:51.264Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
     "published": "2026-12-26T13:04Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://thelonebard.com/best-of-2026/",
     "title": "Best of 2026: The Lone Bard's Solo RPG Favorites",
     "author": "https://thelonebard.com",
-    "toasts": 3,
+    "toasts": 6,
     "first_seen": "2026-12-26T14:00:51.264Z",
-    "last_updated": "2026-12-26T14:00:51.264Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
     "published": "2026-12-26T12:17Z"
   },
   {
@@ -327,18 +327,18 @@
     "url": "https://www.samuelblack.fr/leconomie-mixte/",
     "title": "L'ÉCONOMIE MIXTE",
     "author": "https://www.samuelblack.fr",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-26T14:00:51.264Z",
-    "last_updated": "2026-12-26T14:00:51.264Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
     "published": "2026-12-26T13:28Z"
   },
   {
     "url": "https://robertbirming.com/ai-coffee-filter/",
-    "title": "AI coffee filter",
+    "title": "AI coffee filter?",
     "author": "https://robertbirming.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-26T14:00:51.264Z",
-    "last_updated": "2026-12-26T14:00:51.264Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
     "published": "2026-12-26T13:06Z"
   },
   {
@@ -363,9 +363,63 @@
     "url": "https://beardrafts.bearblog.dev/a-story-by-a-bear/",
     "title": "A story by a bear",
     "author": "https://beardrafts.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-26T14:00:51.264Z",
-    "last_updated": "2026-12-26T14:00:51.264Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
     "published": "2026-12-26T12:35Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/heres-where-im-movie-logging-now/",
+    "title": "Here's where I'm movie logging now",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 3,
+    "first_seen": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
+    "published": "2026-12-26T14:02Z"
+  },
+  {
+    "url": "https://smallquiet.bearblog.dev/a-note-on-time-and-to-do-lists/",
+    "title": "A note on time and to-do lists",
+    "author": "https://smallquiet.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
+    "published": "2026-12-26T12:42Z"
+  },
+  {
+    "url": "https://patientspider.org/early-morning/",
+    "title": "early morning",
+    "author": "https://patientspider.org",
+    "toasts": 3,
+    "first_seen": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
+    "published": "2026-12-26T11:57Z"
+  },
+  {
+    "url": "https://frum.bearblog.dev/a-christmas-merry/",
+    "title": "A Christmas Merry",
+    "author": "https://frum.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
+    "published": "2026-12-26T02:21Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/great-performance-in-bad-acting/",
+    "title": "Great Performance in Bad Acting",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
+    "published": "2026-12-26T12:27Z"
+  },
+  {
+    "url": "https://markwoodhall.com/empathy-and-selfishness/",
+    "title": "Empathy and selfishness",
+    "author": "https://markwoodhall.com",
+    "toasts": 2,
+    "first_seen": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T15:00:51.271Z",
+    "published": "2026-12-26T12:13Z"
   }
 ]
