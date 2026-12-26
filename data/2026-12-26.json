@@ -48,18 +48,18 @@
     "url": "https://unicornsarereal.lol/floating-as-a-child-in-a-god-sized-stomach/",
     "title": "floating as a child in a god-sized stomach",
     "author": "https://unicornsarereal.lol",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-26T04:00:51.251Z",
-    "last_updated": "2026-12-26T17:00:51.395Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
     "published": "2026-12-26T03:18Z"
   },
   {
     "url": "https://blog.8ball.space/please-set-a-user-agent/",
     "title": "Please, Set a User Agent",
     "author": "https://blog.8ball.space",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-26T04:00:51.251Z",
-    "last_updated": "2026-12-26T11:00:51.215Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
     "published": "2026-12-26T04:00Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://jacktan.bearblog.dev/three-percent-human-agents-talking-to-each-other/",
     "title": "Three Percent Human: When Agents Start Talking Mostly to Each Other",
     "author": "https://jacktan.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-26T10:00:51.265Z",
-    "last_updated": "2026-12-26T17:00:51.395Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
     "published": "2026-12-26T09:30Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://flowerpeko.bearblog.dev/gentrification-of-bandung-the-city-i-love-to-hate-and-hate-to-love/",
     "title": "Gentrification of Bandung, the city I love to hate and hate to love",
     "author": "https://flowerpeko.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-26T16:00:51.319Z",
-    "last_updated": "2026-12-26T18:00:51.316Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
     "published": "2026-12-26T15:52Z"
   },
   {
@@ -480,18 +480,18 @@
     "url": "https://saigonsam.com/drunk-monkey-with-a-crayon/",
     "title": "Drunk Monkey with a Crayon",
     "author": "https://saigonsam.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-26T17:00:51.395Z",
-    "last_updated": "2026-12-26T18:00:51.316Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
     "published": "2026-12-26T16:08Z"
   },
   {
     "url": "https://okayseurat.bearblog.dev/new-years-resolutions/",
     "title": "New Year's Resolutions",
     "author": "https://okayseurat.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-26T17:00:51.395Z",
-    "last_updated": "2026-12-26T17:00:51.395Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
     "published": "2026-12-26T16:06Z"
   },
   {
@@ -534,18 +534,18 @@
     "url": "https://notes.jeddacp.com/when-it-rains/",
     "title": "When it Rains",
     "author": "https://notes.jeddacp.com",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-26T18:00:51.316Z",
-    "last_updated": "2026-12-26T18:00:51.316Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
     "published": "2026-12-26T17:32Z"
   },
   {
     "url": "https://cultnorthwest.com/seattle-teriyaki/",
     "title": "How Seattle Invented Teriyaki (and Why It Tastes Korean)",
     "author": "https://cultnorthwest.com",
-    "toasts": 2,
+    "toasts": 7,
     "first_seen": "2026-12-26T18:00:51.316Z",
-    "last_updated": "2026-12-26T18:00:51.316Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
     "published": "2026-12-26T17:00Z"
   },
   {
@@ -556,5 +556,14 @@
     "first_seen": "2026-12-26T18:00:51.316Z",
     "last_updated": "2026-12-26T18:00:51.316Z",
     "published": "2026-12-26T16:42Z"
+  },
+  {
+    "url": "https://jamesandjess.uk/se-asia-part-5-mekong-river-cruise/",
+    "title": "SE Asia: Part 5 – Mekong River Cruise",
+    "author": "https://jamesandjess.uk",
+    "toasts": 2,
+    "first_seen": "2026-12-26T19:00:51.282Z",
+    "last_updated": "2026-12-26T19:00:51.282Z",
+    "published": "2026-12-26T16:56Z"
   }
 ]
