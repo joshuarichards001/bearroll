@@ -79,5 +79,23 @@
     "first_seen": "2026-12-26T06:00:51.375Z",
     "last_updated": "2026-12-26T06:00:51.375Z",
     "published": "2026-12-26T05:00Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/merry-christmas-heres-some-pictures/",
+    "title": "Merry Christmas, here's some pictures",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 2,
+    "first_seen": "2026-12-26T07:00:51.434Z",
+    "last_updated": "2026-12-26T07:00:51.434Z",
+    "published": "2026-12-26T04:50Z"
+  },
+  {
+    "url": "https://dans-huang.bearblog.dev/urgency-is-the-enemy-of-the-soul/",
+    "title": "緊急是靈魂的死敵",
+    "author": "https://dans-huang.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T07:00:51.434Z",
+    "last_updated": "2026-12-26T07:00:51.434Z",
+    "published": "2026-12-26T04:00Z"
   }
 ]
