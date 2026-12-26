@@ -3,9 +3,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/this-christmas-looks-different/",
     "title": "This Christmas Looks Different",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-26T01:00:51.311Z",
-    "last_updated": "2026-12-26T02:00:51.181Z",
+    "last_updated": "2026-12-26T03:00:51.262Z",
     "published": "2026-12-26T00:45Z"
   },
   {
@@ -25,5 +25,23 @@
     "first_seen": "2026-12-26T02:00:51.181Z",
     "last_updated": "2026-12-26T02:00:51.181Z",
     "published": "2026-12-26T00:29Z"
+  },
+  {
+    "url": "https://fatherlasher.bearblog.dev/is-being-different-really-a-blessing/",
+    "title": "Is Being Different Really a Blessing?",
+    "author": "https://fatherlasher.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T03:00:51.262Z",
+    "last_updated": "2026-12-26T03:00:51.262Z",
+    "published": "2026-12-26T02:29Z"
+  },
+  {
+    "url": "https://anarchaeopteryx.bearblog.dev/2026-12-25-week-52-digest/",
+    "title": "2026 Week 52 Digest",
+    "author": "https://anarchaeopteryx.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T03:00:51.262Z",
+    "last_updated": "2026-12-26T03:00:51.262Z",
+    "published": "2026-12-26T02:13Z"
   }
 ]
