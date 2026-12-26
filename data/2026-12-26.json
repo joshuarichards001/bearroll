@@ -84,9 +84,9 @@
     "url": "https://blog.lauramichet.com/merry-christmas-heres-some-pictures/",
     "title": "Merry Christmas, here's some pictures",
     "author": "https://blog.lauramichet.com",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-26T07:00:51.434Z",
-    "last_updated": "2026-12-26T17:00:51.395Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
     "published": "2026-12-26T04:50Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://notes.jeddacp.com/when-it-rains/",
     "title": "When it Rains",
     "author": "https://notes.jeddacp.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-26T18:00:51.316Z",
-    "last_updated": "2026-12-26T20:00:51.282Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
     "published": "2026-12-26T17:32Z"
   },
   {
@@ -561,36 +561,72 @@
     "url": "https://jamesandjess.uk/se-asia-part-5-mekong-river-cruise/",
     "title": "SE Asia: Part 5 – Mekong River Cruise",
     "author": "https://jamesandjess.uk",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-26T19:00:51.282Z",
-    "last_updated": "2026-12-26T19:00:51.282Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
     "published": "2026-12-26T16:56Z"
   },
   {
     "url": "https://welchs-saves-the-day.bearblog.dev/privileged-in-love/",
     "title": "Privileged in love",
     "author": "https://welchs-saves-the-day.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-26T20:00:51.282Z",
-    "last_updated": "2026-12-26T20:00:51.282Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
     "published": "2026-12-26T19:54Z"
   },
   {
     "url": "https://coreyblogs.com/pictures-from-a-10-mile-run-on-christmas-day/",
-    "title": "...pictures from a 10-mile run on Christmas Day in San Francisco.",
+    "title": "...pictures from a 10-mile run on Christmas Day.",
     "author": "https://coreyblogs.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-26T20:00:51.282Z",
-    "last_updated": "2026-12-26T20:00:51.282Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
     "published": "2026-12-26T19:36Z"
   },
   {
     "url": "https://adriftingleaf.com/a-collage-of-small-things/",
     "title": "A Collage of Small Things",
     "author": "https://adriftingleaf.com",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-26T20:00:51.282Z",
-    "last_updated": "2026-12-26T20:00:51.282Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
     "published": "2026-12-26T19:27Z"
+  },
+  {
+    "url": "https://jellyfishlines.bearblog.dev/the-conversation/",
+    "title": "The Conversation",
+    "author": "https://jellyfishlines.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-26T21:00:51.420Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
+    "published": "2026-12-26T20:43Z"
+  },
+  {
+    "url": "https://brainjour.com/everyone-walks-to-the-left/",
+    "title": "Everyone walks to the left",
+    "author": "https://brainjour.com",
+    "toasts": 3,
+    "first_seen": "2026-12-26T21:00:51.420Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
+    "published": "2026-12-26T20:25Z"
+  },
+  {
+    "url": "https://www.samuelblack.fr/la-legalisation-des-drogues/",
+    "title": "LA LÉGALISATION DES DROGUES",
+    "author": "https://www.samuelblack.fr",
+    "toasts": 2,
+    "first_seen": "2026-12-26T21:00:51.420Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
+    "published": "2026-12-26T20:55Z"
+  },
+  {
+    "url": "https://lordofnothing.com/on-the-making-of-spindle/",
+    "title": "on the making of spindle",
+    "author": "https://lordofnothing.com",
+    "toasts": 2,
+    "first_seen": "2026-12-26T21:00:51.420Z",
+    "last_updated": "2026-12-26T21:00:51.420Z",
+    "published": "2026-12-26T20:05Z"
   }
 ]
