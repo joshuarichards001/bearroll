@@ -282,9 +282,9 @@
     "url": "https://unreasonablelogic.uk/boxing-day-blues/",
     "title": "Boxing Day Blues",
     "author": "https://unreasonablelogic.uk",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-26T14:00:51.264Z",
-    "last_updated": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
     "published": "2026-12-26T13:04Z"
   },
   {
@@ -336,9 +336,9 @@
     "url": "https://robertbirming.com/ai-coffee-filter/",
     "title": "AI coffee filter?",
     "author": "https://robertbirming.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-26T14:00:51.264Z",
-    "last_updated": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
     "published": "2026-12-26T13:06Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://beardrafts.bearblog.dev/a-story-by-a-bear/",
     "title": "A story by a bear",
     "author": "https://beardrafts.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-26T14:00:51.264Z",
-    "last_updated": "2026-12-26T15:00:51.271Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
     "published": "2026-12-26T12:35Z"
   },
   {
@@ -421,5 +421,59 @@
     "first_seen": "2026-12-26T15:00:51.271Z",
     "last_updated": "2026-12-26T15:00:51.271Z",
     "published": "2026-12-26T12:13Z"
+  },
+  {
+    "url": "https://flowerpeko.bearblog.dev/gentrification-of-bandung-the-city-i-love-to-hate-and-hate-to-love/",
+    "title": "Gentrification of Bandung, the city I love to hate and hate to love",
+    "author": "https://flowerpeko.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T16:00:51.319Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
+    "published": "2026-12-26T15:52Z"
+  },
+  {
+    "url": "https://ramblingfox.bearblog.dev/new-post/",
+    "title": "Christmas 2026 (but mainly the food we had)",
+    "author": "https://ramblingfox.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T16:00:51.319Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
+    "published": "2026-12-26T15:34Z"
+  },
+  {
+    "url": "https://turbiegaming.bearblog.dev/2027-is-almost-here/",
+    "title": "2027 is Almost Here",
+    "author": "https://turbiegaming.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T16:00:51.319Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
+    "published": "2026-12-26T14:56Z"
+  },
+  {
+    "url": "https://para.bearblog.dev/8237/",
+    "title": "天真，性格，符号，次要之地，与重力",
+    "author": "https://para.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T16:00:51.319Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
+    "published": "2026-12-26T14:53Z"
+  },
+  {
+    "url": "https://blog.linyuchin.com/new-new-chewing-ime/",
+    "title": "如果能再也不用選字",
+    "author": "https://blog.linyuchin.com",
+    "toasts": 2,
+    "first_seen": "2026-12-26T16:00:51.319Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
+    "published": "2026-12-26T14:42Z"
+  },
+  {
+    "url": "https://lettersformychildren.bearblog.dev/uppie-duppie/",
+    "title": "Uppie Duppie",
+    "author": "https://lettersformychildren.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T16:00:51.319Z",
+    "last_updated": "2026-12-26T16:00:51.319Z",
+    "published": "2026-12-26T14:40Z"
   }
 ]
