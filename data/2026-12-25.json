@@ -57,9 +57,9 @@
     "url": "https://mirroredworld.bearblog.dev/random-tab-is-awesome/",
     "title": "Random Tab is Awesome",
     "author": "https://mirroredworld.bearblog.dev",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2026-12-25T05:00:51.260Z",
-    "last_updated": "2026-12-26T06:00:51.375Z",
+    "last_updated": "2026-12-26T09:00:51.260Z",
     "published": "2026-12-25T04:45Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://saigonsam.com/im-glad-its-over/",
     "title": "I'm Glad It's Over",
     "author": "https://saigonsam.com",
-    "toasts": 32,
+    "toasts": 33,
     "first_seen": "2026-12-25T19:00:51.229Z",
-    "last_updated": "2026-12-26T08:00:51.268Z",
+    "last_updated": "2026-12-26T09:00:51.260Z",
     "published": "2026-12-25T18:04Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://notes.jeddacp.com/the-saddest-version-of-myself/",
     "title": "The Saddest Version of Myself",
     "author": "https://notes.jeddacp.com",
-    "toasts": 18,
+    "toasts": 20,
     "first_seen": "2026-12-25T20:00:51.207Z",
-    "last_updated": "2026-12-26T06:00:51.375Z",
+    "last_updated": "2026-12-26T09:00:51.260Z",
     "published": "2026-12-25T18:59Z"
   },
   {
@@ -489,9 +489,9 @@
     "url": "https://ardens-asides.bearblog.dev/christmas-2026-reflection/",
     "title": "christmas 2026 reflection",
     "author": "https://ardens-asides.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-25T21:00:51.278Z",
-    "last_updated": "2026-12-25T21:00:51.278Z",
+    "last_updated": "2026-12-26T09:00:51.260Z",
     "published": "2026-12-25T20:05Z"
   },
   {
@@ -570,9 +570,9 @@
     "url": "https://coreyblogs.com/the-weekly-ellie-8/",
     "title": "...the weekly Ellie!",
     "author": "https://coreyblogs.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-26T00:00:51.302Z",
-    "last_updated": "2026-12-26T08:00:51.268Z",
+    "last_updated": "2026-12-26T09:00:51.260Z",
     "published": "2026-12-25T23:16Z"
   },
   {
@@ -615,9 +615,9 @@
     "url": "https://ninetimes.blog/i-bought-a-domain/",
     "title": "i bought a domain!",
     "author": "https://ninetimes.blog",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-26T01:00:51.311Z",
-    "last_updated": "2026-12-26T07:00:51.434Z",
+    "last_updated": "2026-12-26T09:00:51.260Z",
     "published": "2026-12-25T23:49Z"
   },
   {
@@ -628,5 +628,23 @@
     "first_seen": "2026-12-26T04:00:51.251Z",
     "last_updated": "2026-12-26T07:00:51.434Z",
     "published": "2026-12-25T09:42Z"
+  },
+  {
+    "url": "https://jeanlucdurand.fr/noel-50-ans/",
+    "title": "Noël à 50 ans",
+    "author": "https://jeanlucdurand.fr",
+    "toasts": 2,
+    "first_seen": "2026-12-26T09:00:51.260Z",
+    "last_updated": "2026-12-26T09:00:51.260Z",
+    "published": "2026-12-25T19:52Z"
+  },
+  {
+    "url": "https://yoji.bearblog.dev/2208-shikaihakkou/",
+    "title": "四海八荒",
+    "author": "https://yoji.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-26T09:00:51.260Z",
+    "last_updated": "2026-12-26T09:00:51.260Z",
+    "published": "2026-12-25T23:00Z"
   }
 ]
