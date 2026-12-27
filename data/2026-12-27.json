@@ -111,9 +111,9 @@
     "url": "https://blog.absurdpirate.com/i-got-fired-from-my-job-and-couldnt-be-happier/",
     "title": "I Got Fired From My Job and Couldn't Be Happier",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-27T04:00:51.243Z",
-    "last_updated": "2026-12-27T07:00:51.219Z",
+    "last_updated": "2026-12-27T08:00:51.325Z",
     "published": "2026-12-27T03:44Z"
   },
   {
@@ -178,5 +178,23 @@
     "first_seen": "2026-12-27T07:00:51.219Z",
     "last_updated": "2026-12-27T07:00:51.219Z",
     "published": "2026-12-27T05:57Z"
+  },
+  {
+    "url": "https://markwoodhall.com/on-starting-new-things/",
+    "title": "On starting new things",
+    "author": "https://markwoodhall.com",
+    "toasts": 2,
+    "first_seen": "2026-12-27T08:00:51.325Z",
+    "last_updated": "2026-12-27T08:00:51.325Z",
+    "published": "2026-12-27T07:53Z"
+  },
+  {
+    "url": "https://xaya-e.bearblog.dev/i-cannot-take-off-my-makeup/",
+    "title": "I cannot take off my makeup",
+    "author": "https://xaya-e.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T08:00:51.325Z",
+    "last_updated": "2026-12-27T08:00:51.325Z",
+    "published": "2026-12-27T07:22Z"
   }
 ]
