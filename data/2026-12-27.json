@@ -12,9 +12,9 @@
     "url": "https://haraiva.bearblog.dev/chain-reactions-a-manifesto-jam-2026-retrospective/",
     "title": "Chain reactions: a Manifesto Jam 2026 retrospective",
     "author": "https://haraiva.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-27T02:00:51.186Z",
-    "last_updated": "2026-12-27T13:00:51.217Z",
+    "last_updated": "2026-12-27T14:00:51.282Z",
     "published": "2026-12-27T00:55Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://blog.linyuchin.com/right-single-quotation-mark/",
     "title": "It’s U+2019",
     "author": "https://blog.linyuchin.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-27T09:00:51.407Z",
-    "last_updated": "2026-12-27T09:00:51.407Z",
+    "last_updated": "2026-12-27T14:00:51.282Z",
     "published": "2026-12-27T08:09Z"
   },
   {
@@ -331,5 +331,32 @@
     "first_seen": "2026-12-27T13:00:51.217Z",
     "last_updated": "2026-12-27T13:00:51.217Z",
     "published": "2026-12-27T03:33Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261227/",
+    "title": "不邀功的洗车店",
+    "author": "https://blog.solazy.me",
+    "toasts": 5,
+    "first_seen": "2026-12-27T14:00:51.282Z",
+    "last_updated": "2026-12-27T14:00:51.282Z",
+    "published": "2026-12-27T12:40Z"
+  },
+  {
+    "url": "https://zastava101letras.bearblog.dev/cronicas-del-apocalipsis-pendiente-027/",
+    "title": "Crónicas del Apocalipsis Pendiente 027",
+    "author": "https://zastava101letras.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-27T14:00:51.282Z",
+    "last_updated": "2026-12-27T14:00:51.282Z",
+    "published": "2026-12-27T12:36Z"
+  },
+  {
+    "url": "https://unturnedhovel.bearblog.dev/modern-weapons-for-troika/",
+    "title": "Modern Weapons for Troika!",
+    "author": "https://unturnedhovel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T14:00:51.282Z",
+    "last_updated": "2026-12-27T14:00:51.282Z",
+    "published": "2026-12-27T13:37Z"
   }
 ]
