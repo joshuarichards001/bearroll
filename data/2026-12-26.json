@@ -579,9 +579,9 @@
     "url": "https://coreyblogs.com/pictures-from-a-10-mile-run-on-christmas-day/",
     "title": "...pictures from a Christmas Day run through San Francisco.",
     "author": "https://coreyblogs.com",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-26T20:00:51.282Z",
-    "last_updated": "2026-12-27T08:00:51.325Z",
+    "last_updated": "2026-12-27T15:00:51.218Z",
     "published": "2026-12-26T19:36Z"
   },
   {
@@ -718,5 +718,14 @@
     "first_seen": "2026-12-27T04:00:51.243Z",
     "last_updated": "2026-12-27T04:00:51.243Z",
     "published": "2026-12-26T21:59Z"
+  },
+  {
+    "url": "https://nat7.bearblog.dev/relax/",
+    "title": "Relax",
+    "author": "https://nat7.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-27T15:00:51.218Z",
+    "last_updated": "2026-12-27T15:00:51.218Z",
+    "published": "2026-12-26T13:48Z"
   }
 ]
