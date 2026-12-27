@@ -111,9 +111,9 @@
     "url": "https://blog.absurdpirate.com/i-got-fired-from-my-job-and-couldnt-be-happier/",
     "title": "I Got Fired From My Job and Couldn't Be Happier",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-27T04:00:51.243Z",
-    "last_updated": "2026-12-27T09:00:51.407Z",
+    "last_updated": "2026-12-27T10:00:51.304Z",
     "published": "2026-12-27T03:44Z"
   },
   {
@@ -223,5 +223,41 @@
     "first_seen": "2026-12-27T09:00:51.407Z",
     "last_updated": "2026-12-27T09:00:51.407Z",
     "published": "2026-12-27T07:31Z"
+  },
+  {
+    "url": "https://blogs.pri7am.com/prime-video-ad-muter-chrome/",
+    "title": "A Chrome extension that mutes and hides Prime Video ads",
+    "author": "https://blogs.pri7am.com",
+    "toasts": 2,
+    "first_seen": "2026-12-27T10:00:51.304Z",
+    "last_updated": "2026-12-27T10:00:51.304Z",
+    "published": "2026-12-27T10:00Z"
+  },
+  {
+    "url": "https://fuzul.bearblog.dev/movies/",
+    "title": "movies",
+    "author": "https://fuzul.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T10:00:51.304Z",
+    "last_updated": "2026-12-27T10:00:51.304Z",
+    "published": "2026-12-27T09:38Z"
+  },
+  {
+    "url": "https://wizardskinboots.bearblog.dev/scars-disappoint-me/",
+    "title": "Scars disappoint me",
+    "author": "https://wizardskinboots.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T10:00:51.304Z",
+    "last_updated": "2026-12-27T10:00:51.304Z",
+    "published": "2026-12-27T09:25Z"
+  },
+  {
+    "url": "https://anarchaeopteryx.bearblog.dev/2026-12-26-smtvv/",
+    "title": "Shin Megami Tensei V: Vengeance - Ueno 186h40",
+    "author": "https://anarchaeopteryx.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T10:00:51.304Z",
+    "last_updated": "2026-12-27T10:00:51.304Z",
+    "published": "2026-12-27T03:36Z"
   }
 ]
