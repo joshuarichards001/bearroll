@@ -84,9 +84,9 @@
     "url": "https://gr-y.uk/12-questions-for-the-end-of-2026/",
     "title": "12 Questions for the end of 2026",
     "author": "https://gr-y.uk",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-27T04:00:51.243Z",
-    "last_updated": "2026-12-27T04:00:51.243Z",
+    "last_updated": "2026-12-27T07:00:51.219Z",
     "published": "2026-12-27T02:48Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://blog.absurdpirate.com/i-got-fired-from-my-job-and-couldnt-be-happier/",
     "title": "I Got Fired From My Job and Couldn't Be Happier",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-27T04:00:51.243Z",
-    "last_updated": "2026-12-27T04:00:51.243Z",
+    "last_updated": "2026-12-27T07:00:51.219Z",
     "published": "2026-12-27T03:44Z"
   },
   {
@@ -129,9 +129,9 @@
     "url": "https://peelingtheonion.bearblog.dev/wild-rabbit/",
     "title": "wild rabbit",
     "author": "https://peelingtheonion.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-27T04:00:51.243Z",
-    "last_updated": "2026-12-27T04:00:51.243Z",
+    "last_updated": "2026-12-27T07:00:51.219Z",
     "published": "2026-12-27T02:42Z"
   },
   {
@@ -151,5 +151,32 @@
     "first_seen": "2026-12-27T05:00:51.468Z",
     "last_updated": "2026-12-27T05:00:51.468Z",
     "published": "2026-12-27T03:51Z"
+  },
+  {
+    "url": "https://sliun.com/1yan1/",
+    "title": "但是",
+    "author": "https://sliun.com",
+    "toasts": 2,
+    "first_seen": "2026-12-27T07:00:51.219Z",
+    "last_updated": "2026-12-27T07:00:51.219Z",
+    "published": "2026-12-27T06:44Z"
+  },
+  {
+    "url": "https://zestregards.bearblog.dev/polymerization-and-non-toxic-cookware/",
+    "title": "Polymerization and Non-Toxic Cookware",
+    "author": "https://zestregards.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T07:00:51.219Z",
+    "last_updated": "2026-12-27T07:00:51.219Z",
+    "published": "2026-12-27T06:00Z"
+  },
+  {
+    "url": "https://4thdim.bearblog.dev/reading-strange-houses-strange-pictures-strange-buildings/",
+    "title": "讀《詭屋》《詭畫》《詭屋2》",
+    "author": "https://4thdim.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T07:00:51.219Z",
+    "last_updated": "2026-12-27T07:00:51.219Z",
+    "published": "2026-12-27T05:57Z"
   }
 ]
