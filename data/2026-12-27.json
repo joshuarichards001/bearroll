@@ -12,18 +12,18 @@
     "url": "https://haraiva.bearblog.dev/chain-reactions-a-manifesto-jam-2026-retrospective/",
     "title": "Chain reactions: a Manifesto Jam 2026 retrospective",
     "author": "https://haraiva.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-27T02:00:51.186Z",
-    "last_updated": "2026-12-27T12:00:51.222Z",
+    "last_updated": "2026-12-27T13:00:51.217Z",
     "published": "2026-12-27T00:55Z"
   },
   {
     "url": "https://jacktan.bearblog.dev/the-courage-to-be-unhelpful-polite-machines-fold/",
     "title": "The Courage to Be Unhelpful: Why Polite Machines Fold When You Push Back",
     "author": "https://jacktan.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-27T02:00:51.186Z",
-    "last_updated": "2026-12-27T11:00:51.307Z",
+    "last_updated": "2026-12-27T13:00:51.217Z",
     "published": "2026-12-27T00:48Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://fuzul.bearblog.dev/movies/",
     "title": "movies",
     "author": "https://fuzul.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-27T10:00:51.304Z",
-    "last_updated": "2026-12-27T10:00:51.304Z",
+    "last_updated": "2026-12-27T13:00:51.217Z",
     "published": "2026-12-27T09:38Z"
   },
   {
@@ -295,5 +295,41 @@
     "first_seen": "2026-12-27T12:00:51.222Z",
     "last_updated": "2026-12-27T12:00:51.222Z",
     "published": "2026-12-27T08:31Z"
+  },
+  {
+    "url": "https://halloumithoughts.bearblog.dev/the-reality-of-having-bipolar-disorder-being-bipolar-and-living-polarly-unstable/",
+    "title": "The reality of having bipolar disorder, being bipolar, and living polarly unstable",
+    "author": "https://halloumithoughts.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T13:00:51.217Z",
+    "last_updated": "2026-12-27T13:00:51.217Z",
+    "published": "2026-12-27T12:17Z"
+  },
+  {
+    "url": "https://blog.ogremilkshake.com/death-to-the-dream-eater/",
+    "title": "Death to the Dream Eater",
+    "author": "https://blog.ogremilkshake.com",
+    "toasts": 2,
+    "first_seen": "2026-12-27T13:00:51.217Z",
+    "last_updated": "2026-12-27T13:00:51.217Z",
+    "published": "2026-12-27T11:15Z"
+  },
+  {
+    "url": "https://sultansmusings.bearblog.dev/tfb-session-12/",
+    "title": "TFB - Session 12",
+    "author": "https://sultansmusings.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T13:00:51.217Z",
+    "last_updated": "2026-12-27T13:00:51.217Z",
+    "published": "2026-12-27T09:16Z"
+  },
+  {
+    "url": "https://shewrites.bearblog.dev/the-latest-change/",
+    "title": "The Latest Change",
+    "author": "https://shewrites.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-27T13:00:51.217Z",
+    "last_updated": "2026-12-27T13:00:51.217Z",
+    "published": "2026-12-27T03:33Z"
   }
 ]
