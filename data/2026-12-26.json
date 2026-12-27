@@ -84,9 +84,9 @@
     "url": "https://blog.lauramichet.com/merry-christmas-heres-some-pictures/",
     "title": "Merry Christmas, here's some pictures",
     "author": "https://blog.lauramichet.com",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-26T07:00:51.434Z",
-    "last_updated": "2026-12-26T22:00:51.512Z",
+    "last_updated": "2026-12-27T00:00:51.262Z",
     "published": "2026-12-26T04:50Z"
   },
   {
@@ -120,9 +120,9 @@
     "url": "https://jacktan.bearblog.dev/three-percent-human-agents-talking-to-each-other/",
     "title": "Three Percent Human: When Agents Start Talking Mostly to Each Other",
     "author": "https://jacktan.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-26T10:00:51.265Z",
-    "last_updated": "2026-12-26T19:00:51.282Z",
+    "last_updated": "2026-12-27T00:00:51.262Z",
     "published": "2026-12-26T09:30Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://blog.lauramichet.com/heres-where-im-movie-logging-now/",
     "title": "Here's where I'm movie logging now",
     "author": "https://blog.lauramichet.com",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-26T15:00:51.271Z",
-    "last_updated": "2026-12-26T17:00:51.395Z",
+    "last_updated": "2026-12-27T00:00:51.262Z",
     "published": "2026-12-26T14:02Z"
   },
   {
@@ -682,5 +682,14 @@
     "first_seen": "2026-12-26T23:00:51.325Z",
     "last_updated": "2026-12-26T23:00:51.325Z",
     "published": "2026-12-26T22:29Z"
+  },
+  {
+    "url": "https://m1es.net/the-stories-i-enjoyed-in-2026/",
+    "title": "The stories I enjoyed in 2026",
+    "author": "https://m1es.net",
+    "toasts": 3,
+    "first_seen": "2026-12-27T00:00:51.262Z",
+    "last_updated": "2026-12-27T00:00:51.262Z",
+    "published": "2026-12-26T23:15Z"
   }
 ]
