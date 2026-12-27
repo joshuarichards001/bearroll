@@ -12,9 +12,9 @@
     "url": "https://haraiva.bearblog.dev/chain-reactions-a-manifesto-jam-2026-retrospective/",
     "title": "Chain reactions: a Manifesto Jam 2026 retrospective",
     "author": "https://haraiva.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-27T02:00:51.186Z",
-    "last_updated": "2026-12-27T19:00:51.237Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
     "published": "2026-12-27T00:55Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://blog.absurdpirate.com/i-got-fired-from-my-job-and-couldnt-be-happier/",
     "title": "I Got Fired From My Job and Couldn't Be Happier",
     "author": "https://blog.absurdpirate.com",
-    "toasts": 23,
+    "toasts": 24,
     "first_seen": "2026-12-27T04:00:51.243Z",
-    "last_updated": "2026-12-27T19:00:51.237Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
     "published": "2026-12-27T03:44Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://annoflo.net/humble-animal-photos/",
     "title": "I humbly offer you some animal photos",
     "author": "https://annoflo.net",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-27T16:00:51.287Z",
-    "last_updated": "2026-12-27T19:00:51.237Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
     "published": "2026-12-27T15:24Z"
   },
   {
@@ -471,27 +471,27 @@
     "url": "https://itsme.bearblog.dev/so-its-come-to-this/",
     "title": "So it's come to this.",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-27T17:00:51.222Z",
-    "last_updated": "2026-12-27T19:00:51.237Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
     "published": "2026-12-27T16:08Z"
   },
   {
     "url": "https://saigonsam.com/ni-dieu-ni-maitre/",
     "title": "Ni Dieu ni maître",
     "author": "https://saigonsam.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-27T17:00:51.222Z",
-    "last_updated": "2026-12-27T18:00:51.282Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
     "published": "2026-12-27T16:02Z"
   },
   {
     "url": "https://readingthief.com/dungeon-crawler-carl-review/",
     "title": "Dungeon Crawler Carl Review",
     "author": "https://readingthief.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-27T17:00:51.222Z",
-    "last_updated": "2026-12-27T19:00:51.237Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
     "published": "2026-12-27T16:12Z"
   },
   {
@@ -570,9 +570,9 @@
     "url": "https://sapphirescribbles.bearblog.dev/age-checks-are-also-about-tech-keeping-access-to-kids/",
     "title": "Age checks are also about Tech keeping access to kids",
     "author": "https://sapphirescribbles.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-27T19:00:51.237Z",
-    "last_updated": "2026-12-27T19:00:51.237Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
     "published": "2026-12-27T18:45Z"
   },
   {
@@ -619,5 +619,41 @@
     "first_seen": "2026-12-27T19:00:51.237Z",
     "last_updated": "2026-12-27T19:00:51.237Z",
     "published": "2026-12-27T14:50Z"
+  },
+  {
+    "url": "https://nivmsultan.com/eoy2026/",
+    "title": "Some Games from 2026 (& 2016-2024)",
+    "author": "https://nivmsultan.com",
+    "toasts": 5,
+    "first_seen": "2026-12-27T20:00:51.286Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
+    "published": "2026-12-27T18:35Z"
+  },
+  {
+    "url": "https://autisticallyyours.net/birthdays-in-a-polycule/",
+    "title": "i remembered your birthday.",
+    "author": "https://autisticallyyours.net",
+    "toasts": 5,
+    "first_seen": "2026-12-27T20:00:51.286Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
+    "published": "2026-12-27T06:00Z"
+  },
+  {
+    "url": "https://angrybunnyman.com/2026-definitely-happened/",
+    "title": "Well, 2026 definitely happened... I occasionally think in numbers so have some.",
+    "author": "https://angrybunnyman.com",
+    "toasts": 3,
+    "first_seen": "2026-12-27T20:00:51.286Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
+    "published": "2026-12-27T19:28Z"
+  },
+  {
+    "url": "https://jackreiger.com/all-advice-is-kinda-overrated/",
+    "title": "All Advice Is Kinda Overrated",
+    "author": "https://jackreiger.com",
+    "toasts": 2,
+    "first_seen": "2026-12-27T20:00:51.286Z",
+    "last_updated": "2026-12-27T20:00:51.286Z",
+    "published": "2026-12-27T19:12Z"
   }
 ]
