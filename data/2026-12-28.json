@@ -57,9 +57,9 @@
     "url": "https://zeina.bearblog.dev/week-52-2026/",
     "title": "Week 52, 2026: Mass consumption",
     "author": "https://zeina.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-28T03:00:51.368Z",
-    "last_updated": "2026-12-28T09:00:51.202Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
     "published": "2026-12-28T02:36Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://zhongvie.bearblog.dev/2026-12-28/",
     "title": "2026 Retrospective",
     "author": "https://zhongvie.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T09:00:51.202Z",
-    "last_updated": "2026-12-28T09:00:51.202Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
     "published": "2026-12-28T05:57Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://money.bearblog.dev/websites-are-dead-long-live-the-domain-name/",
     "title": "Websites Are Dead. Long Live the Domain Name.",
     "author": "https://money.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-28T10:00:51.327Z",
-    "last_updated": "2026-12-28T12:00:51.789Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
     "published": "2026-12-28T09:06Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://junejuice.bearblog.dev/havent-written-in-a-while/",
     "title": "haven't written in a while",
     "author": "https://junejuice.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T12:00:51.789Z",
-    "last_updated": "2026-12-28T12:00:51.789Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
     "published": "2026-12-28T11:15Z"
   },
   {
@@ -295,5 +295,59 @@
     "first_seen": "2026-12-28T12:00:51.789Z",
     "last_updated": "2026-12-28T12:00:51.789Z",
     "published": "2026-12-28T08:40Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/woke-up-to-a-bunch-of-evil-fucking-news/",
+    "title": "Woke up to a bunch of evil fucking news",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 2,
+    "first_seen": "2026-12-28T13:00:51.228Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
+    "published": "2026-12-28T12:51Z"
+  },
+  {
+    "url": "https://love-returns.bearblog.dev/i-dont-think-you-really-love-me/",
+    "title": "“I Don’t Think You Really Love Me”",
+    "author": "https://love-returns.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T13:00:51.228Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
+    "published": "2026-12-28T12:30Z"
+  },
+  {
+    "url": "https://xaya-e.bearblog.dev/bearblog-fav-dish-carnival-catchup/",
+    "title": "Food I can't go without - bearblog fav dish carnival catchup",
+    "author": "https://xaya-e.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T13:00:51.228Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
+    "published": "2026-12-28T12:15Z"
+  },
+  {
+    "url": "https://blog.avas.space/ai-use-call/",
+    "title": "would you show me your AI use on a call?",
+    "author": "https://blog.avas.space",
+    "toasts": 2,
+    "first_seen": "2026-12-28T13:00:51.228Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
+    "published": "2026-12-28T11:43Z"
+  },
+  {
+    "url": "https://blog.jimwei.ca/tracking-my-habits/",
+    "title": "Tracking my habits",
+    "author": "https://blog.jimwei.ca",
+    "toasts": 2,
+    "first_seen": "2026-12-28T13:00:51.228Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
+    "published": "2026-12-28T11:42Z"
+  },
+  {
+    "url": "https://donytr.bearblog.dev/en/log/2026/12/28/",
+    "title": "[Log] Not the Headline I Wanted to Wake Up To",
+    "author": "https://donytr.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T13:00:51.228Z",
+    "last_updated": "2026-12-28T13:00:51.228Z",
+    "published": "2026-12-28T10:08Z"
   }
 ]
