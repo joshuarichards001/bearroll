@@ -48,9 +48,9 @@
     "url": "https://unturnedhovel.bearblog.dev/some-rules-for-task-force-beholder-troika-edition/",
     "title": "Some Rules for Task Force Beholder Troika! Edition",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-28T03:00:51.368Z",
-    "last_updated": "2026-12-28T05:00:51.352Z",
+    "last_updated": "2026-12-28T10:00:51.327Z",
     "published": "2026-12-28T02:50Z"
   },
   {
@@ -174,9 +174,45 @@
     "url": "https://blog.lauramichet.com/you-gotta-see-chronovisor/",
     "title": "You gotta see Chronovisor",
     "author": "https://blog.lauramichet.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T09:00:51.202Z",
-    "last_updated": "2026-12-28T09:00:51.202Z",
+    "last_updated": "2026-12-28T10:00:51.327Z",
     "published": "2026-12-28T03:29Z"
+  },
+  {
+    "url": "https://weatherlinguist.bearblog.dev/how-good-are-we-at-judging-storm-forecasts/",
+    "title": "How good are we at judging storm forecasts?",
+    "author": "https://weatherlinguist.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-28T10:00:51.327Z",
+    "last_updated": "2026-12-28T10:00:51.327Z",
+    "published": "2026-12-28T09:10Z"
+  },
+  {
+    "url": "https://money.bearblog.dev/websites-are-dead-long-live-the-domain-name/",
+    "title": "Websites Are Dead. Long Live the Domain Name.",
+    "author": "https://money.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-28T10:00:51.327Z",
+    "last_updated": "2026-12-28T10:00:51.327Z",
+    "published": "2026-12-28T09:06Z"
+  },
+  {
+    "url": "https://hailsandales.bearblog.dev/heavy-music-quiet-mind/",
+    "title": "Heavy music. Quiet Mind.",
+    "author": "https://hailsandales.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T10:00:51.327Z",
+    "last_updated": "2026-12-28T10:00:51.327Z",
+    "published": "2026-12-28T08:59Z"
+  },
+  {
+    "url": "https://anarchaeopteryx.bearblog.dev/2026-12-27-smtvv/",
+    "title": "Shin Megami Tensei V: Vengeance - Ueno 188h16",
+    "author": "https://anarchaeopteryx.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T10:00:51.327Z",
+    "last_updated": "2026-12-28T10:00:51.327Z",
+    "published": "2026-12-28T03:39Z"
   }
 ]
