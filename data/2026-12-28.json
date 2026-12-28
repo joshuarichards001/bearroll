@@ -30,9 +30,9 @@
     "url": "https://bw.bearblog.dev/proof-of-life/",
     "title": "Proof of life",
     "author": "https://bw.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T02:00:51.191Z",
-    "last_updated": "2026-12-28T02:00:51.191Z",
+    "last_updated": "2026-12-28T04:00:51.183Z",
     "published": "2026-12-28T00:00Z"
   },
   {
@@ -79,5 +79,32 @@
     "first_seen": "2026-12-28T03:00:51.368Z",
     "last_updated": "2026-12-28T03:00:51.368Z",
     "published": "2026-12-28T02:10Z"
+  },
+  {
+    "url": "https://sivajisahoo.com/okay-makes-sense-next-page/",
+    "title": "Okay, makes sense, next page",
+    "author": "https://sivajisahoo.com",
+    "toasts": 2,
+    "first_seen": "2026-12-28T04:00:51.183Z",
+    "last_updated": "2026-12-28T04:00:51.183Z",
+    "published": "2026-12-28T03:30Z"
+  },
+  {
+    "url": "https://www.wmprkr.xyz/resources/",
+    "title": "Resources",
+    "author": "https://www.wmprkr.xyz",
+    "toasts": 2,
+    "first_seen": "2026-12-28T04:00:51.183Z",
+    "last_updated": "2026-12-28T04:00:51.183Z",
+    "published": "2026-12-28T01:06Z"
+  },
+  {
+    "url": "https://barrel.bearblog.dev/im-still-afraid-to-live/",
+    "title": "I'm still afraid to live",
+    "author": "https://barrel.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T04:00:51.183Z",
+    "last_updated": "2026-12-28T04:00:51.183Z",
+    "published": "2026-12-28T01:05Z"
   }
 ]
