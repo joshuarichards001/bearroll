@@ -57,9 +57,9 @@
     "url": "https://zeina.bearblog.dev/week-52-2026/",
     "title": "Week 52, 2026: Mass consumption",
     "author": "https://zeina.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T03:00:51.368Z",
-    "last_updated": "2026-12-28T03:00:51.368Z",
+    "last_updated": "2026-12-28T09:00:51.202Z",
     "published": "2026-12-28T02:36Z"
   },
   {
@@ -93,9 +93,9 @@
     "url": "https://www.wmprkr.xyz/resources/",
     "title": "Resources",
     "author": "https://www.wmprkr.xyz",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T04:00:51.183Z",
-    "last_updated": "2026-12-28T04:00:51.183Z",
+    "last_updated": "2026-12-28T09:00:51.202Z",
     "published": "2026-12-28T01:06Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://toska.bearblog.dev/re-how-to-tell-your-relationship-is-over/",
     "title": "Re: how to tell your relationship is over",
     "author": "https://toska.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-28T08:00:51.219Z",
-    "last_updated": "2026-12-28T08:00:51.219Z",
+    "last_updated": "2026-12-28T09:00:51.202Z",
     "published": "2026-12-28T04:53Z"
   },
   {
@@ -151,5 +151,32 @@
     "first_seen": "2026-12-28T08:00:51.219Z",
     "last_updated": "2026-12-28T08:00:51.219Z",
     "published": "2026-12-28T07:17Z"
+  },
+  {
+    "url": "https://venado.bearblog.dev/frank-ocean-and-the-path-forward/",
+    "title": "frank ocean and the path forward",
+    "author": "https://venado.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-28T09:00:51.202Z",
+    "last_updated": "2026-12-28T09:00:51.202Z",
+    "published": "2026-12-28T05:58Z"
+  },
+  {
+    "url": "https://zhongvie.bearblog.dev/2026-12-28/",
+    "title": "2026 Retrospective",
+    "author": "https://zhongvie.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T09:00:51.202Z",
+    "last_updated": "2026-12-28T09:00:51.202Z",
+    "published": "2026-12-28T05:57Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/you-gotta-see-chronovisor/",
+    "title": "You gotta see Chronovisor",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 2,
+    "first_seen": "2026-12-28T09:00:51.202Z",
+    "last_updated": "2026-12-28T09:00:51.202Z",
+    "published": "2026-12-28T03:29Z"
   }
 ]
