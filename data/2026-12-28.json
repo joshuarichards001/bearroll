@@ -66,9 +66,9 @@
     "url": "https://piimyon.bearblog.dev/looking-back-at-2026-and-my-life-so-far/",
     "title": "Looking back at 2026, and my life so far.",
     "author": "https://piimyon.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-28T03:00:51.368Z",
-    "last_updated": "2026-12-28T05:00:51.352Z",
+    "last_updated": "2026-12-28T16:00:51.307Z",
     "published": "2026-12-28T02:19Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://money.bearblog.dev/websites-are-dead-long-live-the-domain-name/",
     "title": "Websites Are Dead. Long Live the Domain Name.",
     "author": "https://money.bearblog.dev",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-28T10:00:51.327Z",
-    "last_updated": "2026-12-28T14:00:51.280Z",
+    "last_updated": "2026-12-28T16:00:51.307Z",
     "published": "2026-12-28T09:06Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://blog.lauramichet.com/woke-up-to-a-bunch-of-evil-fucking-news/",
     "title": "Woke up to a bunch of evil fucking news",
     "author": "https://blog.lauramichet.com",
-    "toasts": 8,
+    "toasts": 13,
     "first_seen": "2026-12-28T13:00:51.228Z",
-    "last_updated": "2026-12-28T15:00:51.315Z",
+    "last_updated": "2026-12-28T16:00:51.307Z",
     "published": "2026-12-28T12:51Z"
   },
   {
@@ -421,5 +421,41 @@
     "first_seen": "2026-12-28T15:00:51.315Z",
     "last_updated": "2026-12-28T15:00:51.315Z",
     "published": "2026-12-28T13:36Z"
+  },
+  {
+    "url": "https://saigonsam.com/the-unfortunate-persistence-of-me/",
+    "title": "The Unfortunate Persistence of Me",
+    "author": "https://saigonsam.com",
+    "toasts": 10,
+    "first_seen": "2026-12-28T16:00:51.307Z",
+    "last_updated": "2026-12-28T16:00:51.307Z",
+    "published": "2026-12-28T15:14Z"
+  },
+  {
+    "url": "https://fatherlasher.bearblog.dev/the-generation-that-no-longer-fears-satan/",
+    "title": "The Generation That No Longer Fears Satan",
+    "author": "https://fatherlasher.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-28T16:00:51.307Z",
+    "last_updated": "2026-12-28T16:00:51.307Z",
+    "published": "2026-12-28T14:19Z"
+  },
+  {
+    "url": "https://earthclank.games/blog/on-the-wichita-line/",
+    "title": "On the Wichita Line",
+    "author": "https://earthclank.games",
+    "toasts": 2,
+    "first_seen": "2026-12-28T16:00:51.307Z",
+    "last_updated": "2026-12-28T16:00:51.307Z",
+    "published": "2026-12-28T15:10Z"
+  },
+  {
+    "url": "https://www.wmprkr.xyz/pixels-gotcha-2026/",
+    "title": "Pixel's Gotcha Day",
+    "author": "https://www.wmprkr.xyz",
+    "toasts": 2,
+    "first_seen": "2026-12-28T16:00:51.307Z",
+    "last_updated": "2026-12-28T16:00:51.307Z",
+    "published": "2026-12-28T14:14Z"
   }
 ]
