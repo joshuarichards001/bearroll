@@ -271,11 +271,11 @@
   },
   {
     "url": "https://interfere.nl/mcluhan-kuhns-interview/",
-    "title": "\"Humans and technology are in a dance together\": William Kuhns on Marshal McLuhan's continued relevance",
+    "title": "\"Humans and technology are in a dance together\": Kuhns on McLuhan's continued relevance",
     "author": "https://interfere.nl",
     "toasts": 2,
     "first_seen": "2026-12-28T12:00:51.789Z",
-    "last_updated": "2026-12-28T12:00:51.789Z",
+    "last_updated": "2026-12-28T15:00:51.315Z",
     "published": "2026-12-28T11:16Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://blog.lauramichet.com/woke-up-to-a-bunch-of-evil-fucking-news/",
     "title": "Woke up to a bunch of evil fucking news",
     "author": "https://blog.lauramichet.com",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-28T13:00:51.228Z",
-    "last_updated": "2026-12-28T14:00:51.280Z",
+    "last_updated": "2026-12-28T15:00:51.315Z",
     "published": "2026-12-28T12:51Z"
   },
   {
@@ -381,9 +381,45 @@
     "url": "https://archvisions.org/drawing/",
     "title": "Drawing Adventure",
     "author": "https://archvisions.org",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T14:00:51.280Z",
-    "last_updated": "2026-12-28T14:00:51.280Z",
+    "last_updated": "2026-12-28T15:00:51.315Z",
     "published": "2026-12-28T12:13Z"
+  },
+  {
+    "url": "https://kami.bearblog.dev/a-look-at-guestbooks-admin-dashboard/",
+    "title": "A look at Guestbooks' Admin Dashboard",
+    "author": "https://kami.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-28T15:00:51.315Z",
+    "last_updated": "2026-12-28T15:00:51.315Z",
+    "published": "2026-12-28T14:06Z"
+  },
+  {
+    "url": "https://abekin.bearblog.dev/2026-in-rpgs/",
+    "title": "2026 in RPGs",
+    "author": "https://abekin.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T15:00:51.315Z",
+    "last_updated": "2026-12-28T15:00:51.315Z",
+    "published": "2026-12-28T14:30Z"
+  },
+  {
+    "url": "https://www.natemeyvis.com/a-year-of-blogging/",
+    "title": "A year of blogging",
+    "author": "https://www.natemeyvis.com",
+    "toasts": 2,
+    "first_seen": "2026-12-28T15:00:51.315Z",
+    "last_updated": "2026-12-28T15:00:51.315Z",
+    "published": "2026-12-28T14:26Z"
+  },
+  {
+    "url": "https://shuanghan.bearblog.dev/70-things-that-made-2026/",
+    "title": "70 Things That Made 2026",
+    "author": "https://shuanghan.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T15:00:51.315Z",
+    "last_updated": "2026-12-28T15:00:51.315Z",
+    "published": "2026-12-28T13:36Z"
   }
 ]
