@@ -300,9 +300,9 @@
     "url": "https://blog.lauramichet.com/woke-up-to-a-bunch-of-evil-fucking-news/",
     "title": "Woke up to a bunch of evil fucking news",
     "author": "https://blog.lauramichet.com",
-    "toasts": 18,
+    "toasts": 23,
     "first_seen": "2026-12-28T13:00:51.228Z",
-    "last_updated": "2026-12-28T17:00:51.214Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
     "published": "2026-12-28T12:51Z"
   },
   {
@@ -354,9 +354,9 @@
     "url": "https://barelydiscernible.bearblog.dev/things-id-otherwise-forget/",
     "title": "Things I’d otherwise forget",
     "author": "https://barelydiscernible.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-28T14:00:51.280Z",
-    "last_updated": "2026-12-28T14:00:51.280Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
     "published": "2026-12-28T12:35Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://saigonsam.com/the-unfortunate-persistence-of-me/",
     "title": "The Unfortunate Persistence of Me",
     "author": "https://saigonsam.com",
-    "toasts": 12,
+    "toasts": 14,
     "first_seen": "2026-12-28T16:00:51.307Z",
-    "last_updated": "2026-12-28T17:00:51.214Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
     "published": "2026-12-28T15:14Z"
   },
   {
@@ -462,27 +462,27 @@
     "url": "https://ramblingfox.bearblog.dev/the-6-best-games-i-played-in-2026/",
     "title": "The 6 best games I played in 2026",
     "author": "https://ramblingfox.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-28T17:00:51.214Z",
-    "last_updated": "2026-12-28T17:00:51.214Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
     "published": "2026-12-28T15:50Z"
   },
   {
     "url": "https://coreyblogs.com/a-little-game-try-not-to-yawn/",
     "title": "...a little game: try not to yawn.",
     "author": "https://coreyblogs.com",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-28T17:00:51.214Z",
-    "last_updated": "2026-12-28T17:00:51.214Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
     "published": "2026-12-28T16:20Z"
   },
   {
     "url": "https://spirit.bearblog.dev/sobre-um-trem-bao/",
     "title": "Sobre um trem bão",
     "author": "https://spirit.bearblog.dev",
-    "toasts": 2,
+    "toasts": 7,
     "first_seen": "2026-12-28T17:00:51.214Z",
-    "last_updated": "2026-12-28T17:00:51.214Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
     "published": "2026-12-28T16:40Z"
   },
   {
@@ -493,5 +493,68 @@
     "first_seen": "2026-12-28T17:00:51.214Z",
     "last_updated": "2026-12-28T17:00:51.214Z",
     "published": "2026-12-28T15:52Z"
+  },
+  {
+    "url": "https://vtoddthings.bearblog.dev/vt-crp-2019-01/",
+    "title": "VT-CRP-2019-01",
+    "author": "https://vtoddthings.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T18:00:51.236Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
+    "published": "2026-12-28T17:56Z"
+  },
+  {
+    "url": "https://widdershins.verja.net/nobody-has-to-push/",
+    "title": "Nobody Has to Push",
+    "author": "https://widdershins.verja.net",
+    "toasts": 2,
+    "first_seen": "2026-12-28T18:00:51.236Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
+    "published": "2026-12-28T17:32Z"
+  },
+  {
+    "url": "https://abloggymess.com/reality-run-amok/",
+    "title": "Reality Run Amok",
+    "author": "https://abloggymess.com",
+    "toasts": 2,
+    "first_seen": "2026-12-28T18:00:51.236Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
+    "published": "2026-12-28T17:11Z"
+  },
+  {
+    "url": "https://at-the-cafe.bearblog.dev/the-assessment-pt-2/",
+    "title": "The Assessment pt 2",
+    "author": "https://at-the-cafe.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T18:00:51.236Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
+    "published": "2026-12-28T17:01Z"
+  },
+  {
+    "url": "https://unprocreate.bearblog.dev/lookback-year-1/",
+    "title": "A year of blogging for a normal guy",
+    "author": "https://unprocreate.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T18:00:51.236Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
+    "published": "2026-12-28T16:55Z"
+  },
+  {
+    "url": "https://turbiegaming.bearblog.dev/i-hope-im-not-getting-sick/",
+    "title": "I Hope I'm Not Getting Sick",
+    "author": "https://turbiegaming.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T18:00:51.236Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
+    "published": "2026-12-28T15:48Z"
+  },
+  {
+    "url": "https://ostinato.bearblog.dev/my-nuance-hat/",
+    "title": "my nuance hat",
+    "author": "https://ostinato.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T18:00:51.236Z",
+    "last_updated": "2026-12-28T18:00:51.236Z",
+    "published": "2026-12-28T14:09Z"
   }
 ]
