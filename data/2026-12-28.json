@@ -138,9 +138,9 @@
     "url": "https://toska.bearblog.dev/re-how-to-tell-your-relationship-is-over/",
     "title": "Re: how to tell your relationship is over",
     "author": "https://toska.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-28T08:00:51.219Z",
-    "last_updated": "2026-12-28T09:00:51.202Z",
+    "last_updated": "2026-12-28T12:00:51.789Z",
     "published": "2026-12-28T04:53Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://money.bearblog.dev/websites-are-dead-long-live-the-domain-name/",
     "title": "Websites Are Dead. Long Live the Domain Name.",
     "author": "https://money.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-28T10:00:51.327Z",
-    "last_updated": "2026-12-28T10:00:51.327Z",
+    "last_updated": "2026-12-28T12:00:51.789Z",
     "published": "2026-12-28T09:06Z"
   },
   {
@@ -250,5 +250,50 @@
     "first_seen": "2026-12-28T11:00:51.285Z",
     "last_updated": "2026-12-28T11:00:51.285Z",
     "published": "2026-12-28T10:03Z"
+  },
+  {
+    "url": "https://anaselk.com/xgboost-lightgbm/",
+    "title": "C'est quoi XGBoost ? Définition, LightGBM et LLM comparés",
+    "author": "https://anaselk.com",
+    "toasts": 5,
+    "first_seen": "2026-12-28T12:00:51.789Z",
+    "last_updated": "2026-12-28T12:00:51.789Z",
+    "published": "2026-12-28T11:00Z"
+  },
+  {
+    "url": "https://mychair.bearblog.dev/is-reductionism-really-all-that-wise/",
+    "title": "is reductionism really all that wise?",
+    "author": "https://mychair.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T12:00:51.789Z",
+    "last_updated": "2026-12-28T12:00:51.789Z",
+    "published": "2026-12-28T11:41Z"
+  },
+  {
+    "url": "https://interfere.nl/mcluhan-kuhns-interview/",
+    "title": "\"Humans and technology are in a dance together\": William Kuhns on Marshal McLuhan's continued relevance",
+    "author": "https://interfere.nl",
+    "toasts": 2,
+    "first_seen": "2026-12-28T12:00:51.789Z",
+    "last_updated": "2026-12-28T12:00:51.789Z",
+    "published": "2026-12-28T11:16Z"
+  },
+  {
+    "url": "https://junejuice.bearblog.dev/havent-written-in-a-while/",
+    "title": "haven't written in a while",
+    "author": "https://junejuice.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T12:00:51.789Z",
+    "last_updated": "2026-12-28T12:00:51.789Z",
+    "published": "2026-12-28T11:15Z"
+  },
+  {
+    "url": "https://avioncole.bearblog.dev/new-post-85/",
+    "title": "New post",
+    "author": "https://avioncole.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-28T12:00:51.789Z",
+    "last_updated": "2026-12-28T12:00:51.789Z",
+    "published": "2026-12-28T08:40Z"
   }
 ]
