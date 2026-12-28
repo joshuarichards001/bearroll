@@ -417,9 +417,9 @@
     "url": "https://annoflo.net/humble-animal-photos/",
     "title": "I humbly offer you some animal photos",
     "author": "https://annoflo.net",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-27T16:00:51.287Z",
-    "last_updated": "2026-12-28T10:00:51.327Z",
+    "last_updated": "2026-12-28T11:00:51.285Z",
     "published": "2026-12-27T15:24Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://abloggymess.com/not-an-expert-just-twenty-years-of-experience/",
     "title": "Not an Expert, Just Twenty Years of Experience",
     "author": "https://abloggymess.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-27T16:00:51.287Z",
-    "last_updated": "2026-12-28T01:00:51.256Z",
+    "last_updated": "2026-12-28T11:00:51.285Z",
     "published": "2026-12-27T15:22Z"
   },
   {
@@ -871,5 +871,14 @@
     "first_seen": "2026-12-28T06:00:51.185Z",
     "last_updated": "2026-12-28T06:00:51.185Z",
     "published": "2026-12-27T21:21Z"
+  },
+  {
+    "url": "https://playpretend.fyi/the-queens-attendant/",
+    "title": "the Queen's attendant",
+    "author": "https://playpretend.fyi",
+    "toasts": 3,
+    "first_seen": "2026-12-28T11:00:51.285Z",
+    "last_updated": "2026-12-28T11:00:51.285Z",
+    "published": "2026-12-27T21:00Z"
   }
 ]
