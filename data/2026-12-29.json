@@ -93,9 +93,9 @@
     "url": "https://mariah.bearblog.dev/weeknotes-122826/",
     "title": "weeknotes 122826",
     "author": "https://mariah.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-29T03:00:51.397Z",
-    "last_updated": "2026-12-29T03:00:51.397Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
     "published": "2026-12-29T01:22Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://blog.solazy.me/20261229/",
     "title": "别信什么「睡大觉理论」",
     "author": "https://blog.solazy.me",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-29T04:00:51.211Z",
-    "last_updated": "2026-12-29T04:00:51.211Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
     "published": "2026-12-29T03:00Z"
   },
   {
@@ -160,5 +160,23 @@
     "first_seen": "2026-12-29T05:00:51.241Z",
     "last_updated": "2026-12-29T05:00:51.241Z",
     "published": "2026-12-29T00:14Z"
+  },
+  {
+    "url": "https://cultnorthwest.com/let-the-kids-dance/",
+    "title": "How City Hall Tried to Outlaw Youth Culture",
+    "author": "https://cultnorthwest.com",
+    "toasts": 3,
+    "first_seen": "2026-12-29T06:00:51.207Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
+    "published": "2026-12-29T05:00Z"
+  },
+  {
+    "url": "https://blog.hyeonje.website/on-the-rave-part-2/",
+    "title": "on the rave, part 2",
+    "author": "https://blog.hyeonje.website",
+    "toasts": 2,
+    "first_seen": "2026-12-29T06:00:51.207Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
+    "published": "2026-12-29T05:08Z"
   }
 ]

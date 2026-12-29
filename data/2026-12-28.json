@@ -300,9 +300,9 @@
     "url": "https://blog.lauramichet.com/woke-up-to-a-bunch-of-evil-fucking-news/",
     "title": "Woke up to a bunch of evil fucking news",
     "author": "https://blog.lauramichet.com",
-    "toasts": 45,
+    "toasts": 47,
     "first_seen": "2026-12-28T13:00:51.228Z",
-    "last_updated": "2026-12-29T03:00:51.397Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
     "published": "2026-12-28T12:51Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://saigonsam.com/the-unfortunate-persistence-of-me/",
     "title": "The Unfortunate Persistence of Me",
     "author": "https://saigonsam.com",
-    "toasts": 27,
+    "toasts": 29,
     "first_seen": "2026-12-28T16:00:51.307Z",
-    "last_updated": "2026-12-29T05:00:51.241Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
     "published": "2026-12-28T15:14Z"
   },
   {
@@ -471,9 +471,9 @@
     "url": "https://coreyblogs.com/a-little-game-try-not-to-yawn/",
     "title": "...a little game: try not to yawn.",
     "author": "https://coreyblogs.com",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-28T17:00:51.214Z",
-    "last_updated": "2026-12-28T23:00:51.335Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
     "published": "2026-12-28T16:20Z"
   },
   {
@@ -516,9 +516,9 @@
     "url": "https://abloggymess.com/reality-run-amok/",
     "title": "Reality Run Amok",
     "author": "https://abloggymess.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-28T18:00:51.236Z",
-    "last_updated": "2026-12-28T21:00:51.329Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
     "published": "2026-12-28T17:11Z"
   },
   {
@@ -606,9 +606,9 @@
     "url": "https://robertbirming.com/disagreeing-without-unkindness/",
     "title": "Disagreeing without unkindness",
     "author": "https://robertbirming.com",
-    "toasts": 31,
+    "toasts": 32,
     "first_seen": "2026-12-28T20:00:51.430Z",
-    "last_updated": "2026-12-29T05:00:51.241Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
     "published": "2026-12-28T18:46Z"
   },
   {
@@ -835,5 +835,14 @@
     "first_seen": "2026-12-29T05:00:51.241Z",
     "last_updated": "2026-12-29T05:00:51.241Z",
     "published": "2026-12-28T07:06Z"
+  },
+  {
+    "url": "https://nextchapter.bearblog.dev/christmas-break/",
+    "title": "Christmas break",
+    "author": "https://nextchapter.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T06:00:51.207Z",
+    "last_updated": "2026-12-29T06:00:51.207Z",
+    "published": "2026-12-28T21:35Z"
   }
 ]
