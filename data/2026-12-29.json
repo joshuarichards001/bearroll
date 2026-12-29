@@ -30,9 +30,9 @@
     "url": "https://roystory.bearblog.dev/2027-reset/",
     "title": "2027 Reset",
     "author": "https://roystory.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-29T02:00:51.501Z",
-    "last_updated": "2026-12-29T02:00:51.501Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
     "published": "2026-12-29T01:32Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://blog.solazy.me/20261229/",
     "title": "别信什么「睡大觉理论」",
     "author": "https://blog.solazy.me",
-    "toasts": 10,
+    "toasts": 12,
     "first_seen": "2026-12-29T04:00:51.211Z",
-    "last_updated": "2026-12-29T12:00:51.317Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
     "published": "2026-12-29T03:00Z"
   },
   {
@@ -219,18 +219,18 @@
     "url": "https://ostinato.bearblog.dev/the-narcissist-cookbook/",
     "title": "the narcissist cookbook",
     "author": "https://ostinato.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-29T08:00:51.231Z",
-    "last_updated": "2026-12-29T08:00:51.231Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
     "published": "2026-12-29T01:42Z"
   },
   {
     "url": "https://theiqrafiles.bearblog.dev/notes-on-epistemic-liquidation/",
     "title": "Notes On Epistemic Liquidation",
     "author": "https://theiqrafiles.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-29T09:00:51.444Z",
-    "last_updated": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
     "published": "2026-12-29T08:10Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://ambers.blog/my-friend-told-me-she-might-get-married-soon/",
     "title": "My friend told me she might get married soon...",
     "author": "https://ambers.blog",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-29T11:00:51.287Z",
-    "last_updated": "2026-12-29T12:00:51.317Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
     "published": "2026-12-29T10:34Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://deerhoof.website/free-cuba-and-end-all-stupid-imperialist-invasions-genocides-abductions-seiges-assassinations-and-coups/",
     "title": "FREE CUBA AND END ALL STUPID IMPERIALIST INVASIONS, GENOCIDES, ABDUCTIONS, SEIGES, ASSASSINATIONS AND COUPS",
     "author": "https://deerhoof.website",
-    "toasts": 2,
+    "toasts": 5,
     "first_seen": "2026-12-29T11:00:51.287Z",
-    "last_updated": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
     "published": "2026-12-29T09:47Z"
   },
   {
@@ -358,5 +358,32 @@
     "first_seen": "2026-12-29T12:00:51.317Z",
     "last_updated": "2026-12-29T12:00:51.317Z",
     "published": "2026-12-29T10:51Z"
+  },
+  {
+    "url": "https://73pctgeek.com/1094/",
+    "title": "1094",
+    "author": "https://73pctgeek.com",
+    "toasts": 3,
+    "first_seen": "2026-12-29T13:00:51.289Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
+    "published": "2026-12-29T12:14Z"
+  },
+  {
+    "url": "https://andrii-en.bearblog.dev/spearfishing-in-central-russia/",
+    "title": "Spearfishing in Central Russia",
+    "author": "https://andrii-en.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T13:00:51.289Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
+    "published": "2026-12-29T08:19Z"
+  },
+  {
+    "url": "https://andrii-ru.bearblog.dev/4796/",
+    "title": "Подводная охота в средней полосе России",
+    "author": "https://andrii-ru.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T13:00:51.289Z",
+    "last_updated": "2026-12-29T13:00:51.289Z",
+    "published": "2026-12-29T08:13Z"
   }
 ]
