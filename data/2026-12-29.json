@@ -39,9 +39,9 @@
     "url": "https://notes.partlark.com/a-newbie-works-on-some-watches/",
     "title": "a newbie works on some watches",
     "author": "https://notes.partlark.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-29T02:00:51.501Z",
-    "last_updated": "2026-12-29T07:00:51.458Z",
+    "last_updated": "2026-12-29T09:00:51.444Z",
     "published": "2026-12-29T01:42Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://markwoodhall.com/wrapped-up/",
     "title": "Wrapped up",
     "author": "https://markwoodhall.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-29T08:00:51.231Z",
-    "last_updated": "2026-12-29T08:00:51.231Z",
+    "last_updated": "2026-12-29T09:00:51.444Z",
     "published": "2026-12-29T07:46Z"
   },
   {
@@ -223,5 +223,23 @@
     "first_seen": "2026-12-29T08:00:51.231Z",
     "last_updated": "2026-12-29T08:00:51.231Z",
     "published": "2026-12-29T01:42Z"
+  },
+  {
+    "url": "https://theiqrafiles.bearblog.dev/notes-on-epistemic-liquidation/",
+    "title": "Notes On Epistemic Liquidation",
+    "author": "https://theiqrafiles.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T09:00:51.444Z",
+    "last_updated": "2026-12-29T09:00:51.444Z",
+    "published": "2026-12-29T08:10Z"
+  },
+  {
+    "url": "https://urflow.bearblog.dev/2026-my-top-10/",
+    "title": "2026: My top 10 games of the year",
+    "author": "https://urflow.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T09:00:51.444Z",
+    "last_updated": "2026-12-29T09:00:51.444Z",
+    "published": "2026-12-29T05:16Z"
   }
 ]
