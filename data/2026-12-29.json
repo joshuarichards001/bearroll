@@ -111,9 +111,9 @@
     "url": "https://blog.solazy.me/20261229/",
     "title": "别信什么「睡大觉理论」",
     "author": "https://blog.solazy.me",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-29T04:00:51.211Z",
-    "last_updated": "2026-12-29T07:00:51.458Z",
+    "last_updated": "2026-12-29T08:00:51.231Z",
     "published": "2026-12-29T03:00Z"
   },
   {
@@ -196,5 +196,32 @@
     "first_seen": "2026-12-29T07:00:51.458Z",
     "last_updated": "2026-12-29T07:00:51.458Z",
     "published": "2026-12-29T06:20Z"
+  },
+  {
+    "url": "https://markwoodhall.com/wrapped-up/",
+    "title": "Wrapped up",
+    "author": "https://markwoodhall.com",
+    "toasts": 5,
+    "first_seen": "2026-12-29T08:00:51.231Z",
+    "last_updated": "2026-12-29T08:00:51.231Z",
+    "published": "2026-12-29T07:46Z"
+  },
+  {
+    "url": "https://byzxor.xyz/i-hate-version-numbers/",
+    "title": "I hate version numbers",
+    "author": "https://byzxor.xyz",
+    "toasts": 2,
+    "first_seen": "2026-12-29T08:00:51.231Z",
+    "last_updated": "2026-12-29T08:00:51.231Z",
+    "published": "2026-12-29T07:30Z"
+  },
+  {
+    "url": "https://ostinato.bearblog.dev/the-narcissist-cookbook/",
+    "title": "the narcissist cookbook",
+    "author": "https://ostinato.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T08:00:51.231Z",
+    "last_updated": "2026-12-29T08:00:51.231Z",
+    "published": "2026-12-29T01:42Z"
   }
 ]
