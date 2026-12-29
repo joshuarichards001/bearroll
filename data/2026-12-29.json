@@ -75,9 +75,9 @@
     "url": "https://profoundperspectives.org/blog-1-the-start/",
     "title": "The start of something new. (my first blog)",
     "author": "https://profoundperspectives.org",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-29T03:00:51.397Z",
-    "last_updated": "2026-12-29T03:00:51.397Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
     "published": "2026-12-29T01:56Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://blog.solazy.me/20261229/",
     "title": "别信什么「睡大觉理论」",
     "author": "https://blog.solazy.me",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-29T04:00:51.211Z",
-    "last_updated": "2026-12-29T10:00:51.516Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
     "published": "2026-12-29T03:00Z"
   },
   {
@@ -156,9 +156,9 @@
     "url": "https://blog.dante.cool/2026-games-of-the-year/",
     "title": "2026 Games Of The Year",
     "author": "https://blog.dante.cool",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-29T05:00:51.241Z",
-    "last_updated": "2026-12-29T05:00:51.241Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
     "published": "2026-12-29T00:14Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://markwoodhall.com/wrapped-up/",
     "title": "Wrapped up",
     "author": "https://markwoodhall.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-29T08:00:51.231Z",
-    "last_updated": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
     "published": "2026-12-29T07:46Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://thehourisblue.com/if-i-can-beat-cancer-i-will-do-so-while-dancing-up-a-rock-face/",
     "title": "If I Can Beat Cancer, I Will Do So While Dancing Up a Rock Face",
     "author": "https://thehourisblue.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-29T10:00:51.516Z",
-    "last_updated": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
     "published": "2026-12-29T08:16Z"
   },
   {
@@ -300,9 +300,9 @@
     "url": "https://ambers.blog/my-friend-told-me-she-might-get-married-soon/",
     "title": "My friend told me she might get married soon...",
     "author": "https://ambers.blog",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-29T11:00:51.287Z",
-    "last_updated": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
     "published": "2026-12-29T10:34Z"
   },
   {
@@ -331,5 +331,32 @@
     "first_seen": "2026-12-29T11:00:51.287Z",
     "last_updated": "2026-12-29T11:00:51.287Z",
     "published": "2026-12-29T09:47Z"
+  },
+  {
+    "url": "https://ok-dev.eu/prose-is-the-last-resort/",
+    "title": "Prose is the last resort",
+    "author": "https://ok-dev.eu",
+    "toasts": 5,
+    "first_seen": "2026-12-29T12:00:51.317Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
+    "published": "2026-12-29T10:37Z"
+  },
+  {
+    "url": "https://scottmay.dev/day-7-sufficient-failure-and-advisory-techniques-how-techniques-are-maintained/",
+    "title": "Day 7 — Sufficient, failure, and advisory techniques; how techniques are maintained",
+    "author": "https://scottmay.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T12:00:51.317Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
+    "published": "2026-12-29T11:36Z"
+  },
+  {
+    "url": "https://skuka.online/you-can-think-that-someone-looks-ugly/",
+    "title": "you can think that someone looks ugly",
+    "author": "https://skuka.online",
+    "toasts": 2,
+    "first_seen": "2026-12-29T12:00:51.317Z",
+    "last_updated": "2026-12-29T12:00:51.317Z",
+    "published": "2026-12-29T10:51Z"
   }
 ]
