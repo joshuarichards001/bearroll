@@ -39,9 +39,9 @@
     "url": "https://notes.partlark.com/a-newbie-works-on-some-watches/",
     "title": "a newbie works on some watches",
     "author": "https://notes.partlark.com",
-    "toasts": 6,
+    "toasts": 9,
     "first_seen": "2026-12-29T02:00:51.501Z",
-    "last_updated": "2026-12-29T10:00:51.516Z",
+    "last_updated": "2026-12-29T14:00:51.263Z",
     "published": "2026-12-29T01:42Z"
   },
   {
@@ -66,9 +66,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/romanticizing-the-past/",
     "title": "Romanticizing the Past",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-29T03:00:51.397Z",
-    "last_updated": "2026-12-29T04:00:51.211Z",
+    "last_updated": "2026-12-29T14:00:51.263Z",
     "published": "2026-12-29T02:28Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://markwoodhall.com/wrapped-up/",
     "title": "Wrapped up",
     "author": "https://markwoodhall.com",
-    "toasts": 9,
+    "toasts": 11,
     "first_seen": "2026-12-29T08:00:51.231Z",
-    "last_updated": "2026-12-29T12:00:51.317Z",
+    "last_updated": "2026-12-29T14:00:51.263Z",
     "published": "2026-12-29T07:46Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://thehourisblue.com/if-i-can-beat-cancer-i-will-do-so-while-dancing-up-a-rock-face/",
     "title": "If I Can Beat Cancer, I Will Do So While Dancing Up a Rock Face",
     "author": "https://thehourisblue.com",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-29T10:00:51.516Z",
-    "last_updated": "2026-12-29T12:00:51.317Z",
+    "last_updated": "2026-12-29T14:00:51.263Z",
     "published": "2026-12-29T08:16Z"
   },
   {
@@ -385,5 +385,41 @@
     "first_seen": "2026-12-29T13:00:51.289Z",
     "last_updated": "2026-12-29T13:00:51.289Z",
     "published": "2026-12-29T08:13Z"
+  },
+  {
+    "url": "https://juni-mp4.bearblog.dev/96-am-ai-the-same/",
+    "title": "(96) am (A)I the same?",
+    "author": "https://juni-mp4.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T14:00:51.263Z",
+    "last_updated": "2026-12-29T14:00:51.263Z",
+    "published": "2026-12-29T13:23Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/slowing-down-for-a-moment/",
+    "title": "Slowing Down For A Moment",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T14:00:51.263Z",
+    "last_updated": "2026-12-29T14:00:51.263Z",
+    "published": "2026-12-29T13:20Z"
+  },
+  {
+    "url": "https://love-returns.bearblog.dev/the-letter-i-wrote-after-leaving-his-party/",
+    "title": "The Letter I Wrote After Leaving His Party",
+    "author": "https://love-returns.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T14:00:51.263Z",
+    "last_updated": "2026-12-29T14:00:51.263Z",
+    "published": "2026-12-29T13:17Z"
+  },
+  {
+    "url": "https://namee.bearblog.dev/525/",
+    "title": "기록의 중요성",
+    "author": "https://namee.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T14:00:51.263Z",
+    "last_updated": "2026-12-29T14:00:51.263Z",
+    "published": "2026-12-29T06:17Z"
   }
 ]
