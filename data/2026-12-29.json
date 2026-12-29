@@ -201,9 +201,9 @@
     "url": "https://markwoodhall.com/wrapped-up/",
     "title": "Wrapped up",
     "author": "https://markwoodhall.com",
-    "toasts": 6,
+    "toasts": 8,
     "first_seen": "2026-12-29T08:00:51.231Z",
-    "last_updated": "2026-12-29T09:00:51.444Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
     "published": "2026-12-29T07:46Z"
   },
   {
@@ -228,9 +228,9 @@
     "url": "https://theiqrafiles.bearblog.dev/notes-on-epistemic-liquidation/",
     "title": "Notes On Epistemic Liquidation",
     "author": "https://theiqrafiles.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-29T09:00:51.444Z",
-    "last_updated": "2026-12-29T10:00:51.516Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
     "published": "2026-12-29T08:10Z"
   },
   {
@@ -246,9 +246,9 @@
     "url": "https://lin-living-life.bearblog.dev/witching-hour-confessional/",
     "title": "Witching Hour Confessional",
     "author": "https://lin-living-life.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-29T10:00:51.516Z",
-    "last_updated": "2026-12-29T10:00:51.516Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
     "published": "2026-12-29T09:51Z"
   },
   {
@@ -273,9 +273,9 @@
     "url": "https://thehourisblue.com/if-i-can-beat-cancer-i-will-do-so-while-dancing-up-a-rock-face/",
     "title": "If I Can Beat Cancer, I Will Do So While Dancing Up a Rock Face",
     "author": "https://thehourisblue.com",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-29T10:00:51.516Z",
-    "last_updated": "2026-12-29T10:00:51.516Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
     "published": "2026-12-29T08:16Z"
   },
   {
@@ -286,5 +286,50 @@
     "first_seen": "2026-12-29T10:00:51.516Z",
     "last_updated": "2026-12-29T10:00:51.516Z",
     "published": "2026-12-29T04:48Z"
+  },
+  {
+    "url": "https://calogerobonasia.it/il-cavallo-di-fuoco/",
+    "title": "Il cavallo di fuoco",
+    "author": "https://calogerobonasia.it",
+    "toasts": 6,
+    "first_seen": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
+    "published": "2026-12-29T10:01Z"
+  },
+  {
+    "url": "https://ambers.blog/my-friend-told-me-she-might-get-married-soon/",
+    "title": "My friend told me she might get married soon...",
+    "author": "https://ambers.blog",
+    "toasts": 2,
+    "first_seen": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
+    "published": "2026-12-29T10:34Z"
+  },
+  {
+    "url": "https://wegwijzer.bearblog.dev/het-ware-zelf-tegenover-de-oppervlakkige-persoonlijkheid/",
+    "title": "Het ware zelf tegenover de oppervlakkige persoonlijkheid",
+    "author": "https://wegwijzer.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
+    "published": "2026-12-29T10:09Z"
+  },
+  {
+    "url": "https://blogdoth.bearblog.dev/natal-calor-e-cuba/",
+    "title": "Natal, calor e Cuba",
+    "author": "https://blogdoth.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
+    "published": "2026-12-29T10:00Z"
+  },
+  {
+    "url": "https://deerhoof.website/free-cuba-and-end-all-stupid-imperialist-invasions-genocides-abductions-seiges-assassinations-and-coups/",
+    "title": "FREE CUBA AND END ALL STUPID IMPERIALIST INVASIONS, GENOCIDES, ABDUCTIONS, SEIGES, ASSASSINATIONS AND COUPS",
+    "author": "https://deerhoof.website",
+    "toasts": 2,
+    "first_seen": "2026-12-29T11:00:51.287Z",
+    "last_updated": "2026-12-29T11:00:51.287Z",
+    "published": "2026-12-29T09:47Z"
   }
 ]
