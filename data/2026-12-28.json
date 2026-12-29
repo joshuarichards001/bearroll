@@ -165,9 +165,9 @@
     "url": "https://zhongvie.bearblog.dev/2026-12-28/",
     "title": "2026 Retrospective",
     "author": "https://zhongvie.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-28T09:00:51.202Z",
-    "last_updated": "2026-12-29T00:00:51.314Z",
+    "last_updated": "2026-12-29T17:00:51.355Z",
     "published": "2026-12-28T05:57Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://money.bearblog.dev/websites-are-dead-long-live-the-domain-name/",
     "title": "Websites Are Dead. Long Live the Domain Name.",
     "author": "https://money.bearblog.dev",
-    "toasts": 39,
+    "toasts": 40,
     "first_seen": "2026-12-28T10:00:51.327Z",
-    "last_updated": "2026-12-29T15:00:51.610Z",
+    "last_updated": "2026-12-29T17:00:51.355Z",
     "published": "2026-12-28T09:06Z"
   },
   {
@@ -309,9 +309,9 @@
     "url": "https://love-returns.bearblog.dev/i-dont-think-you-really-love-me/",
     "title": "“I Don’t Think You Really Love Me”",
     "author": "https://love-returns.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-28T13:00:51.228Z",
-    "last_updated": "2026-12-29T01:00:51.323Z",
+    "last_updated": "2026-12-29T17:00:51.355Z",
     "published": "2026-12-28T12:30Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://saigonsam.com/the-unfortunate-persistence-of-me/",
     "title": "The Unfortunate Persistence of Me",
     "author": "https://saigonsam.com",
-    "toasts": 31,
+    "toasts": 32,
     "first_seen": "2026-12-28T16:00:51.307Z",
-    "last_updated": "2026-12-29T16:00:51.273Z",
+    "last_updated": "2026-12-29T17:00:51.355Z",
     "published": "2026-12-28T15:14Z"
   },
   {
@@ -606,9 +606,9 @@
     "url": "https://robertbirming.com/disagreeing-without-unkindness/",
     "title": "Disagreeing without unkindness",
     "author": "https://robertbirming.com",
-    "toasts": 51,
+    "toasts": 52,
     "first_seen": "2026-12-28T20:00:51.430Z",
-    "last_updated": "2026-12-29T15:00:51.610Z",
+    "last_updated": "2026-12-29T17:00:51.355Z",
     "published": "2026-12-28T18:46Z"
   },
   {
@@ -651,9 +651,9 @@
     "url": "https://blog.dessy.me/we-starved-them-now-were-bombing-them/",
     "title": "🇨🇺 We Starved Them, Now We're Bombing Them",
     "author": "https://blog.dessy.me",
-    "toasts": 44,
+    "toasts": 45,
     "first_seen": "2026-12-28T21:00:51.329Z",
-    "last_updated": "2026-12-29T16:00:51.273Z",
+    "last_updated": "2026-12-29T17:00:51.355Z",
     "published": "2026-12-28T20:33Z"
   },
   {
@@ -840,9 +840,18 @@
     "url": "https://nextchapter.bearblog.dev/christmas-break/",
     "title": "Christmas break",
     "author": "https://nextchapter.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-29T06:00:51.207Z",
-    "last_updated": "2026-12-29T15:00:51.610Z",
+    "last_updated": "2026-12-29T17:00:51.355Z",
     "published": "2026-12-28T21:35Z"
+  },
+  {
+    "url": "https://smallquiet.bearblog.dev/glimpses-of-today-20261228/",
+    "title": "Glimpses of today (20261228)",
+    "author": "https://smallquiet.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T17:00:51.355Z",
+    "last_updated": "2026-12-29T17:00:51.355Z",
+    "published": "2026-12-28T22:11Z"
   }
 ]
