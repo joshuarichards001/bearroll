@@ -174,9 +174,9 @@
     "url": "https://blog.lauramichet.com/you-gotta-see-chronovisor/",
     "title": "You gotta see Chronovisor",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-28T09:00:51.202Z",
-    "last_updated": "2026-12-28T10:00:51.327Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
     "published": "2026-12-28T03:29Z"
   },
   {
@@ -192,9 +192,9 @@
     "url": "https://money.bearblog.dev/websites-are-dead-long-live-the-domain-name/",
     "title": "Websites Are Dead. Long Live the Domain Name.",
     "author": "https://money.bearblog.dev",
-    "toasts": 23,
+    "toasts": 27,
     "first_seen": "2026-12-28T10:00:51.327Z",
-    "last_updated": "2026-12-29T00:00:51.314Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
     "published": "2026-12-28T09:06Z"
   },
   {
@@ -300,18 +300,18 @@
     "url": "https://blog.lauramichet.com/woke-up-to-a-bunch-of-evil-fucking-news/",
     "title": "Woke up to a bunch of evil fucking news",
     "author": "https://blog.lauramichet.com",
-    "toasts": 40,
+    "toasts": 41,
     "first_seen": "2026-12-28T13:00:51.228Z",
-    "last_updated": "2026-12-29T00:00:51.314Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
     "published": "2026-12-28T12:51Z"
   },
   {
     "url": "https://love-returns.bearblog.dev/i-dont-think-you-really-love-me/",
     "title": "“I Don’t Think You Really Love Me”",
     "author": "https://love-returns.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-28T13:00:51.228Z",
-    "last_updated": "2026-12-28T14:00:51.280Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
     "published": "2026-12-28T12:30Z"
   },
   {
@@ -426,9 +426,9 @@
     "url": "https://saigonsam.com/the-unfortunate-persistence-of-me/",
     "title": "The Unfortunate Persistence of Me",
     "author": "https://saigonsam.com",
-    "toasts": 21,
+    "toasts": 22,
     "first_seen": "2026-12-28T16:00:51.307Z",
-    "last_updated": "2026-12-29T00:00:51.314Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
     "published": "2026-12-28T15:14Z"
   },
   {
@@ -651,9 +651,9 @@
     "url": "https://blog.dessy.me/we-starved-them-now-were-bombing-them/",
     "title": "🇨🇺 We Starved Them, Now We're Bombing Them",
     "author": "https://blog.dessy.me",
-    "toasts": 16,
+    "toasts": 20,
     "first_seen": "2026-12-28T21:00:51.329Z",
-    "last_updated": "2026-12-29T00:00:51.314Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
     "published": "2026-12-28T20:33Z"
   },
   {
@@ -741,9 +741,9 @@
     "url": "https://radiolefty.bearblog.dev/science-fiction-christmas-guns/",
     "title": "Science Fiction, Christmas, and Guns",
     "author": "https://radiolefty.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T23:00:51.335Z",
-    "last_updated": "2026-12-28T23:00:51.335Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
     "published": "2026-12-28T22:11Z"
   },
   {
@@ -768,9 +768,9 @@
     "url": "https://lordtoots.bearblog.dev/my-first-colourwork-design-for-socks/",
     "title": "My first colourwork design for socks",
     "author": "https://lordtoots.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-28T23:00:51.335Z",
-    "last_updated": "2026-12-28T23:00:51.335Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
     "published": "2026-12-28T20:28Z"
   },
   {
@@ -799,5 +799,14 @@
     "first_seen": "2026-12-29T00:00:51.314Z",
     "last_updated": "2026-12-29T00:00:51.314Z",
     "published": "2026-12-28T21:40Z"
+  },
+  {
+    "url": "https://sean666.bearblog.dev/12282026/",
+    "title": "12.28.2026",
+    "author": "https://sean666.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-29T01:00:51.323Z",
+    "last_updated": "2026-12-29T01:00:51.323Z",
+    "published": "2026-12-28T23:59Z"
   }
 ]
