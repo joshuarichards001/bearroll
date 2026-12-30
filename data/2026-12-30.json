@@ -75,9 +75,9 @@
     "url": "https://boogerdiary.bearblog.dev/alone-again/",
     "title": "Alone again.",
     "author": "https://boogerdiary.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T04:00:51.471Z",
+    "last_updated": "2026-12-30T07:00:51.396Z",
     "published": "2026-12-30T03:14Z"
   },
   {
@@ -102,9 +102,9 @@
     "url": "https://reedybear.bearblog.dev/balance/",
     "title": "balance",
     "author": "https://reedybear.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T04:00:51.471Z",
+    "last_updated": "2026-12-30T07:00:51.396Z",
     "published": "2026-12-30T02:42Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://calogerobonasia.it/how-far-a-rule-holds/",
     "title": "How far a rule holds",
     "author": "https://calogerobonasia.it",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T06:00:51.360Z",
-    "last_updated": "2026-12-30T06:00:51.360Z",
+    "last_updated": "2026-12-30T07:00:51.396Z",
     "published": "2026-12-30T05:42Z"
   },
   {
@@ -187,5 +187,23 @@
     "first_seen": "2026-12-30T06:00:51.360Z",
     "last_updated": "2026-12-30T06:00:51.360Z",
     "published": "2026-12-30T04:59Z"
+  },
+  {
+    "url": "https://calogerobonasia.it/fin-dove-vale-una-regola/",
+    "title": "Fin dove vale una regola",
+    "author": "https://calogerobonasia.it",
+    "toasts": 5,
+    "first_seen": "2026-12-30T07:00:51.396Z",
+    "last_updated": "2026-12-30T07:00:51.396Z",
+    "published": "2026-12-30T05:40Z"
+  },
+  {
+    "url": "https://cherrysroom.bearblog.dev/rating-every-2027-color-of-the-year-i-could-find/",
+    "title": "rating every 2027 color of the year i could find",
+    "author": "https://cherrysroom.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T07:00:51.396Z",
+    "last_updated": "2026-12-30T07:00:51.396Z",
+    "published": "2026-12-30T06:29Z"
   }
 ]
