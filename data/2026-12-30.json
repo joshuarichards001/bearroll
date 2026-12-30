@@ -57,9 +57,9 @@
     "url": "https://www.justinthestacks.com/my-morning-routine/",
     "title": "My Morning Routine",
     "author": "https://www.justinthestacks.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-30T03:00:51.390Z",
-    "last_updated": "2026-12-30T04:00:51.471Z",
+    "last_updated": "2026-12-30T05:00:51.265Z",
     "published": "2026-12-30T01:15Z"
   },
   {
@@ -115,5 +115,41 @@
     "first_seen": "2026-12-30T04:00:51.471Z",
     "last_updated": "2026-12-30T04:00:51.471Z",
     "published": "2026-12-30T02:33Z"
+  },
+  {
+    "url": "https://www.jenn.site/free-speech-dead-dogma/",
+    "title": "Free Speech, Dead Dogma",
+    "author": "https://www.jenn.site",
+    "toasts": 8,
+    "first_seen": "2026-12-30T05:00:51.265Z",
+    "last_updated": "2026-12-30T05:00:51.265Z",
+    "published": "2026-12-30T04:14Z"
+  },
+  {
+    "url": "https://crystaljjlee.com/ode-to-laika/",
+    "title": "An ode to Laika",
+    "author": "https://crystaljjlee.com",
+    "toasts": 5,
+    "first_seen": "2026-12-30T05:00:51.265Z",
+    "last_updated": "2026-12-30T05:00:51.265Z",
+    "published": "2026-12-30T05:00Z"
+  },
+  {
+    "url": "https://rhama.bearblog.dev/relacoes-tpb-e-abandono/",
+    "title": "relações, tpb e abandono",
+    "author": "https://rhama.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T05:00:51.265Z",
+    "last_updated": "2026-12-30T05:00:51.265Z",
+    "published": "2026-12-30T03:17Z"
+  },
+  {
+    "url": "https://earthclank.games/blog/making-progress/",
+    "title": "making progress",
+    "author": "https://earthclank.games",
+    "toasts": 2,
+    "first_seen": "2026-12-30T05:00:51.265Z",
+    "last_updated": "2026-12-30T05:00:51.265Z",
+    "published": "2026-12-30T04:47Z"
   }
 ]
