@@ -66,18 +66,18 @@
     "url": "https://idraluna-archives.bearblog.dev/controversialist-odd-class/",
     "title": "Controversialist (OD&D Class)",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 8,
+    "toasts": 11,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T06:00:51.360Z",
+    "last_updated": "2026-12-30T10:00:51.366Z",
     "published": "2026-12-30T02:55Z"
   },
   {
     "url": "https://boogerdiary.bearblog.dev/alone-again/",
     "title": "Alone again.",
     "author": "https://boogerdiary.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T08:00:51.274Z",
+    "last_updated": "2026-12-30T10:00:51.366Z",
     "published": "2026-12-30T03:14Z"
   },
   {
@@ -201,9 +201,9 @@
     "url": "https://cherrysroom.bearblog.dev/rating-every-2027-color-of-the-year-i-could-find/",
     "title": "rating every 2027 color of the year i could find",
     "author": "https://cherrysroom.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T07:00:51.396Z",
-    "last_updated": "2026-12-30T07:00:51.396Z",
+    "last_updated": "2026-12-30T10:00:51.366Z",
     "published": "2026-12-30T06:29Z"
   },
   {
@@ -237,18 +237,18 @@
     "url": "https://annoflo.net/mr-dune3/",
     "title": "Dune: Part Three",
     "author": "https://annoflo.net",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T09:00:51.623Z",
-    "last_updated": "2026-12-30T09:00:51.623Z",
+    "last_updated": "2026-12-30T10:00:51.366Z",
     "published": "2026-12-30T08:36Z"
   },
   {
     "url": "https://ordinarykuma.bearblog.dev/record-of-degoogle/",
     "title": "我的Degoogle紀錄",
     "author": "https://ordinarykuma.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T09:00:51.623Z",
-    "last_updated": "2026-12-30T09:00:51.623Z",
+    "last_updated": "2026-12-30T10:00:51.366Z",
     "published": "2026-12-30T08:15Z"
   },
   {
@@ -259,5 +259,23 @@
     "first_seen": "2026-12-30T09:00:51.623Z",
     "last_updated": "2026-12-30T09:00:51.623Z",
     "published": "2026-12-30T08:05Z"
+  },
+  {
+    "url": "https://brycewrites.bearblog.dev/riven-a-phenomenal-sequel/",
+    "title": "Riven: a phenomenal sequel",
+    "author": "https://brycewrites.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T10:00:51.366Z",
+    "last_updated": "2026-12-30T10:00:51.366Z",
+    "published": "2026-12-30T09:24Z"
+  },
+  {
+    "url": "https://ostinato.bearblog.dev/new-post/",
+    "title": "on new year's resolutions..",
+    "author": "https://ostinato.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T10:00:51.366Z",
+    "last_updated": "2026-12-30T10:00:51.366Z",
+    "published": "2026-12-30T09:00Z"
   }
 ]
