@@ -138,9 +138,9 @@
     "url": "https://rhama.bearblog.dev/relacoes-tpb-e-abandono/",
     "title": "relações, tpb e abandono",
     "author": "https://rhama.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-30T05:00:51.265Z",
-    "last_updated": "2026-12-30T12:00:51.237Z",
+    "last_updated": "2026-12-30T13:00:51.392Z",
     "published": "2026-12-30T03:17Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://blog.solazy.me/20261230/",
     "title": "职场里的「人精」",
     "author": "https://blog.solazy.me",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T11:00:51.309Z",
-    "last_updated": "2026-12-30T11:00:51.309Z",
+    "last_updated": "2026-12-30T13:00:51.392Z",
     "published": "2026-12-30T10:00Z"
   },
   {
@@ -300,18 +300,18 @@
     "url": "https://mychair.bearblog.dev/four-arguments-for-the-elimination-of-youtube/",
     "title": "four arguments for the elimination of youtube",
     "author": "https://mychair.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T12:00:51.237Z",
-    "last_updated": "2026-12-30T12:00:51.237Z",
+    "last_updated": "2026-12-30T13:00:51.392Z",
     "published": "2026-12-30T11:57Z"
   },
   {
     "url": "https://blog.enceledean.com/chronovisor/",
     "title": "Chronovisor",
     "author": "https://blog.enceledean.com",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T12:00:51.237Z",
-    "last_updated": "2026-12-30T12:00:51.237Z",
+    "last_updated": "2026-12-30T13:00:51.392Z",
     "published": "2026-12-30T11:51Z"
   },
   {
@@ -322,5 +322,23 @@
     "first_seen": "2026-12-30T12:00:51.237Z",
     "last_updated": "2026-12-30T12:00:51.237Z",
     "published": "2026-12-30T10:56Z"
+  },
+  {
+    "url": "https://zastava101letras.bearblog.dev/cronicas-del-apocalipsis-pendiente-028/",
+    "title": "Crónicas del Apocalipsis Pendiente 028",
+    "author": "https://zastava101letras.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-30T13:00:51.392Z",
+    "last_updated": "2026-12-30T13:00:51.392Z",
+    "published": "2026-12-30T12:20Z"
+  },
+  {
+    "url": "https://love-returns.bearblog.dev/he-gave-me-a-key/",
+    "title": "He Gave me a Key",
+    "author": "https://love-returns.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T13:00:51.392Z",
+    "last_updated": "2026-12-30T13:00:51.392Z",
+    "published": "2026-12-30T12:42Z"
   }
 ]
