@@ -66,9 +66,9 @@
     "url": "https://idraluna-archives.bearblog.dev/controversialist-odd-class/",
     "title": "Controversialist (OD&D Class)",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 11,
+    "toasts": 12,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T10:00:51.366Z",
+    "last_updated": "2026-12-30T11:00:51.309Z",
     "published": "2026-12-30T02:55Z"
   },
   {
@@ -138,9 +138,9 @@
     "url": "https://rhama.bearblog.dev/relacoes-tpb-e-abandono/",
     "title": "relações, tpb e abandono",
     "author": "https://rhama.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T05:00:51.265Z",
-    "last_updated": "2026-12-30T05:00:51.265Z",
+    "last_updated": "2026-12-30T11:00:51.309Z",
     "published": "2026-12-30T03:17Z"
   },
   {
@@ -277,5 +277,14 @@
     "first_seen": "2026-12-30T10:00:51.366Z",
     "last_updated": "2026-12-30T10:00:51.366Z",
     "published": "2026-12-30T09:00Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261230/",
+    "title": "职场里的「人精」",
+    "author": "https://blog.solazy.me",
+    "toasts": 2,
+    "first_seen": "2026-12-30T11:00:51.309Z",
+    "last_updated": "2026-12-30T11:00:51.309Z",
+    "published": "2026-12-30T10:00Z"
   }
 ]
