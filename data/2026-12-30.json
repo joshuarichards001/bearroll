@@ -102,18 +102,18 @@
     "url": "https://reedybear.bearblog.dev/balance/",
     "title": "balance",
     "author": "https://reedybear.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T07:00:51.396Z",
+    "last_updated": "2026-12-30T09:00:51.623Z",
     "published": "2026-12-30T02:42Z"
   },
   {
     "url": "https://jollyanchorblog.bearblog.dev/vibing-after-workkkk/",
     "title": "Vibing after workkkk",
     "author": "https://jollyanchorblog.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T04:00:51.471Z",
+    "last_updated": "2026-12-30T09:00:51.623Z",
     "published": "2026-12-30T02:33Z"
   },
   {
@@ -232,5 +232,32 @@
     "first_seen": "2026-12-30T08:00:51.274Z",
     "last_updated": "2026-12-30T08:00:51.274Z",
     "published": "2026-12-30T07:12Z"
+  },
+  {
+    "url": "https://annoflo.net/mr-dune3/",
+    "title": "Dune: Part Three",
+    "author": "https://annoflo.net",
+    "toasts": 2,
+    "first_seen": "2026-12-30T09:00:51.623Z",
+    "last_updated": "2026-12-30T09:00:51.623Z",
+    "published": "2026-12-30T08:36Z"
+  },
+  {
+    "url": "https://ordinarykuma.bearblog.dev/record-of-degoogle/",
+    "title": "我的Degoogle紀錄",
+    "author": "https://ordinarykuma.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T09:00:51.623Z",
+    "last_updated": "2026-12-30T09:00:51.623Z",
+    "published": "2026-12-30T08:15Z"
+  },
+  {
+    "url": "https://xpie.net/fonts/",
+    "title": "终端字体换了又换，最后留下这一款",
+    "author": "https://xpie.net",
+    "toasts": 2,
+    "first_seen": "2026-12-30T09:00:51.623Z",
+    "last_updated": "2026-12-30T09:00:51.623Z",
+    "published": "2026-12-30T08:05Z"
   }
 ]
