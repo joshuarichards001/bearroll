@@ -75,9 +75,9 @@
     "url": "https://boogerdiary.bearblog.dev/alone-again/",
     "title": "Alone again.",
     "author": "https://boogerdiary.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T14:00:51.305Z",
+    "last_updated": "2026-12-30T15:00:51.257Z",
     "published": "2026-12-30T03:14Z"
   },
   {
@@ -183,9 +183,9 @@
     "url": "https://bolowen.bearblog.dev/self-experiment-magnesium-part-1/",
     "title": "Self Experiment - Magnesium L-Threonate Part 1",
     "author": "https://bolowen.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-30T06:00:51.360Z",
-    "last_updated": "2026-12-30T06:00:51.360Z",
+    "last_updated": "2026-12-30T15:00:51.257Z",
     "published": "2026-12-30T04:59Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://zastava101letras.bearblog.dev/cronicas-del-apocalipsis-pendiente-028/",
     "title": "Crónicas del Apocalipsis Pendiente 028",
     "author": "https://zastava101letras.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-30T13:00:51.392Z",
-    "last_updated": "2026-12-30T13:00:51.392Z",
+    "last_updated": "2026-12-30T15:00:51.257Z",
     "published": "2026-12-30T12:20Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://unturnedhovel.bearblog.dev/no-polemics-2027/",
     "title": "No Polemics 2027",
     "author": "https://unturnedhovel.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-30T14:00:51.305Z",
-    "last_updated": "2026-12-30T14:00:51.305Z",
+    "last_updated": "2026-12-30T15:00:51.257Z",
     "published": "2026-12-30T13:16Z"
   },
   {
@@ -385,5 +385,32 @@
     "first_seen": "2026-12-30T14:00:51.305Z",
     "last_updated": "2026-12-30T14:00:51.305Z",
     "published": "2026-12-30T12:47Z"
+  },
+  {
+    "url": "https://lettersfrombeeftown.bearblog.dev/report-troika-tuwednesday-dungeon-grand-prix/",
+    "title": "REPORT: Troika! Tu(Wedn)esday: Dungeon Grand Prix",
+    "author": "https://lettersfrombeeftown.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-30T15:00:51.257Z",
+    "last_updated": "2026-12-30T15:00:51.257Z",
+    "published": "2026-12-30T14:30Z"
+  },
+  {
+    "url": "https://pretendtypewriter.net/introducing-peigeboxd/",
+    "title": "INTRODUCING: PEIGEBOXD",
+    "author": "https://pretendtypewriter.net",
+    "toasts": 3,
+    "first_seen": "2026-12-30T15:00:51.257Z",
+    "last_updated": "2026-12-30T15:00:51.257Z",
+    "published": "2026-12-30T13:52Z"
+  },
+  {
+    "url": "https://patientspider.org/biology-of-a-yawp/",
+    "title": "biology of a yawp",
+    "author": "https://patientspider.org",
+    "toasts": 3,
+    "first_seen": "2026-12-30T15:00:51.257Z",
+    "last_updated": "2026-12-30T15:00:51.257Z",
+    "published": "2026-12-30T13:37Z"
   }
 ]
