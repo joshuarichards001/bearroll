@@ -399,9 +399,9 @@
     "url": "https://thisismylast.bearblog.dev/slowing-down-for-a-moment/",
     "title": "Slowing Down For A Moment",
     "author": "https://thisismylast.bearblog.dev",
-    "toasts": 2,
+    "toasts": 3,
     "first_seen": "2026-12-29T14:00:51.263Z",
-    "last_updated": "2026-12-29T14:00:51.263Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
     "published": "2026-12-29T13:20Z"
   },
   {
@@ -543,9 +543,9 @@
     "url": "https://earth-to-emma.bearblog.dev/as-luck-would-have-it/",
     "title": "As luck would have it",
     "author": "https://earth-to-emma.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-29T17:00:51.355Z",
-    "last_updated": "2026-12-29T19:00:51.463Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
     "published": "2026-12-29T16:38Z"
   },
   {
@@ -588,9 +588,9 @@
     "url": "https://inconclusive.net/what-im-doing-now-16/",
     "title": "What I’m Doing Now #16",
     "author": "https://inconclusive.net",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-29T18:00:51.331Z",
-    "last_updated": "2026-12-29T18:00:51.331Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
     "published": "2026-12-29T17:30Z"
   },
   {
@@ -687,9 +687,9 @@
     "url": "https://blog.avas.space/personal-web-simpsons/",
     "title": "personal websites really haven't changed much!",
     "author": "https://blog.avas.space",
-    "toasts": 24,
+    "toasts": 26,
     "first_seen": "2026-12-29T19:00:51.463Z",
-    "last_updated": "2026-12-29T23:00:51.212Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
     "published": "2026-12-29T18:25Z"
   },
   {
@@ -804,9 +804,9 @@
     "url": "https://rnotte.art/let-marvel-die/",
     "title": "let marvel die",
     "author": "https://rnotte.art",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-29T21:00:51.381Z",
-    "last_updated": "2026-12-29T23:00:51.212Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
     "published": "2026-12-29T20:33Z"
   },
   {
@@ -822,18 +822,18 @@
     "url": "https://fluffynotes.bearblog.dev/reflectingonmy2026/",
     "title": "Reflecting on my 2026",
     "author": "https://fluffynotes.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-29T21:00:51.381Z",
-    "last_updated": "2026-12-29T23:00:51.212Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
     "published": "2026-12-29T20:10Z"
   },
   {
     "url": "https://radiolefty.bearblog.dev/thanks-for-the-email/",
     "title": "Thanks for the email",
     "author": "https://radiolefty.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-29T21:00:51.381Z",
-    "last_updated": "2026-12-29T23:00:51.212Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
     "published": "2026-12-29T19:44Z"
   },
   {
@@ -894,9 +894,9 @@
     "url": "https://reflexprotokoll.de/log2647-extra-dill/",
     "title": "LOG/26/47 - Extra Dill",
     "author": "https://reflexprotokoll.de",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-29T22:00:51.313Z",
-    "last_updated": "2026-12-29T23:00:51.212Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
     "published": "2026-12-29T21:07Z"
   },
   {
@@ -952,5 +952,59 @@
     "first_seen": "2026-12-29T23:00:51.212Z",
     "last_updated": "2026-12-29T23:00:51.212Z",
     "published": "2026-12-29T21:32Z"
+  },
+  {
+    "url": "https://praises.blog/december-camera-rolls-pt-1/",
+    "title": "december camera rolls pt 1",
+    "author": "https://praises.blog",
+    "toasts": 4,
+    "first_seen": "2026-12-30T00:00:51.510Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
+    "published": "2026-12-29T18:45Z"
+  },
+  {
+    "url": "https://work.bearblog.dev/laundromat/",
+    "title": "Laundromat",
+    "author": "https://work.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-30T00:00:51.510Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
+    "published": "2026-12-29T23:42Z"
+  },
+  {
+    "url": "https://deerbones.bearblog.dev/something-i-love-about-bear/",
+    "title": "Something I Love About the Discover Page",
+    "author": "https://deerbones.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-30T00:00:51.510Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
+    "published": "2026-12-29T22:59Z"
+  },
+  {
+    "url": "https://z-junk.zip/currently-9/",
+    "title": "🐛 #9",
+    "author": "https://z-junk.zip",
+    "toasts": 2,
+    "first_seen": "2026-12-30T00:00:51.510Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
+    "published": "2026-12-29T23:36Z"
+  },
+  {
+    "url": "https://beachcomber.bearblog.dev/0161/",
+    "title": "0161",
+    "author": "https://beachcomber.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T00:00:51.510Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
+    "published": "2026-12-29T23:13Z"
+  },
+  {
+    "url": "https://pretendtypewriter.net/tuesday-cleaning-laundry-decorating-for-nye/",
+    "title": "TUESDAY CLEANING: LAUNDRY, DECORATING FOR NYE",
+    "author": "https://pretendtypewriter.net",
+    "toasts": 2,
+    "first_seen": "2026-12-30T00:00:51.510Z",
+    "last_updated": "2026-12-30T00:00:51.510Z",
+    "published": "2026-12-29T22:21Z"
   }
 ]
