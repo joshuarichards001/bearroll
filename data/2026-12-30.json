@@ -291,9 +291,9 @@
     "url": "https://blog.lauramichet.com/got-back-from-nyc/",
     "title": "Got back from NYC",
     "author": "https://blog.lauramichet.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-30T12:00:51.237Z",
-    "last_updated": "2026-12-30T12:00:51.237Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
     "published": "2026-12-30T07:49Z"
   },
   {
@@ -390,9 +390,9 @@
     "url": "https://lettersfrombeeftown.bearblog.dev/report-troika-tuwednesday-dungeon-grand-prix/",
     "title": "REPORT: Troika! Tu(Wedn)esday: Dungeon Grand Prix",
     "author": "https://lettersfrombeeftown.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-30T15:00:51.257Z",
-    "last_updated": "2026-12-30T16:00:51.539Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
     "published": "2026-12-30T14:30Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
     "title": "Software Isn't Having a Comeback. Cybersecurity Is.",
     "author": "https://money.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-30T16:00:51.539Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
     "published": "2026-12-30T15:01Z"
   },
   {
@@ -435,18 +435,18 @@
     "url": "https://tiramisu.bearblog.dev/for-sale-words/",
     "title": "for sale: words, lightly used",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-30T16:00:51.539Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
     "published": "2026-12-30T15:29Z"
   },
   {
     "url": "https://maxbanshees.bearblog.dev/re-something-i-love-about-the-discover-page/",
     "title": "Re: \"Something I Love About the Discover Page\" by deerbones.bearblog.dev",
     "author": "https://maxbanshees.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-30T16:00:51.539Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
     "published": "2026-12-30T15:03Z"
   },
   {
@@ -489,9 +489,45 @@
     "url": "https://itsme.bearblog.dev/oh-no-it-is-aliens/",
     "title": "Oh no! It IS aliens!",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 2,
+    "toasts": 4,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-30T16:00:51.539Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
     "published": "2026-12-30T15:41Z"
+  },
+  {
+    "url": "https://winther.sysctl.dk/i-am-burned-out-on-science-fiction/",
+    "title": "I am burned out on science fiction",
+    "author": "https://winther.sysctl.dk",
+    "toasts": 4,
+    "first_seen": "2026-12-30T17:00:51.224Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
+    "published": "2026-12-30T15:21Z"
+  },
+  {
+    "url": "https://saigonsam.com/my-stars-shine-darkly-over-me/",
+    "title": "My Stars Shine Darkly Over Me",
+    "author": "https://saigonsam.com",
+    "toasts": 4,
+    "first_seen": "2026-12-30T17:00:51.224Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
+    "published": "2026-12-30T15:07Z"
+  },
+  {
+    "url": "https://lordofnothing.com/deuces-proposal/",
+    "title": "DEUCES proposal",
+    "author": "https://lordofnothing.com",
+    "toasts": 3,
+    "first_seen": "2026-12-30T17:00:51.224Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
+    "published": "2026-12-30T16:26Z"
+  },
+  {
+    "url": "https://radiolefty.bearblog.dev/2027-reading-plans-first-half/",
+    "title": "2027 Reading Plans - first half",
+    "author": "https://radiolefty.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-30T17:00:51.224Z",
+    "last_updated": "2026-12-30T17:00:51.224Z",
+    "published": "2026-12-30T15:32Z"
   }
 ]
