@@ -75,9 +75,9 @@
     "url": "https://boogerdiary.bearblog.dev/alone-again/",
     "title": "Alone again.",
     "author": "https://boogerdiary.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T07:00:51.396Z",
+    "last_updated": "2026-12-30T08:00:51.274Z",
     "published": "2026-12-30T03:14Z"
   },
   {
@@ -205,5 +205,32 @@
     "first_seen": "2026-12-30T07:00:51.396Z",
     "last_updated": "2026-12-30T07:00:51.396Z",
     "published": "2026-12-30T06:29Z"
+  },
+  {
+    "url": "https://byzxor.xyz/the-state-of-the-byzxor_-2k26-edition/",
+    "title": "The State Of The byzxor_ (2k26 edition)",
+    "author": "https://byzxor.xyz",
+    "toasts": 2,
+    "first_seen": "2026-12-30T08:00:51.274Z",
+    "last_updated": "2026-12-30T08:00:51.274Z",
+    "published": "2026-12-30T08:00Z"
+  },
+  {
+    "url": "https://www.stanislasverjus.com/hello/",
+    "title": "Hello",
+    "author": "https://www.stanislasverjus.com",
+    "toasts": 2,
+    "first_seen": "2026-12-30T08:00:51.274Z",
+    "last_updated": "2026-12-30T08:00:51.274Z",
+    "published": "2026-12-30T07:30Z"
+  },
+  {
+    "url": "https://mintcitylights.com/2026/12/30/lotr-25-years/",
+    "title": "The Lord of the Rings, 25 years on",
+    "author": "https://mintcitylights.com",
+    "toasts": 2,
+    "first_seen": "2026-12-30T08:00:51.274Z",
+    "last_updated": "2026-12-30T08:00:51.274Z",
+    "published": "2026-12-30T07:12Z"
   }
 ]
