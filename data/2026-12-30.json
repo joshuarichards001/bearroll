@@ -138,9 +138,9 @@
     "url": "https://rhama.bearblog.dev/relacoes-tpb-e-abandono/",
     "title": "relações, tpb e abandono",
     "author": "https://rhama.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-30T05:00:51.265Z",
-    "last_updated": "2026-12-30T11:00:51.309Z",
+    "last_updated": "2026-12-30T12:00:51.237Z",
     "published": "2026-12-30T03:17Z"
   },
   {
@@ -286,5 +286,41 @@
     "first_seen": "2026-12-30T11:00:51.309Z",
     "last_updated": "2026-12-30T11:00:51.309Z",
     "published": "2026-12-30T10:00Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/got-back-from-nyc/",
+    "title": "Got back from NYC",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 3,
+    "first_seen": "2026-12-30T12:00:51.237Z",
+    "last_updated": "2026-12-30T12:00:51.237Z",
+    "published": "2026-12-30T07:49Z"
+  },
+  {
+    "url": "https://mychair.bearblog.dev/four-arguments-for-the-elimination-of-youtube/",
+    "title": "four arguments for the elimination of youtube",
+    "author": "https://mychair.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T12:00:51.237Z",
+    "last_updated": "2026-12-30T12:00:51.237Z",
+    "published": "2026-12-30T11:57Z"
+  },
+  {
+    "url": "https://blog.enceledean.com/chronovisor/",
+    "title": "Chronovisor",
+    "author": "https://blog.enceledean.com",
+    "toasts": 2,
+    "first_seen": "2026-12-30T12:00:51.237Z",
+    "last_updated": "2026-12-30T12:00:51.237Z",
+    "published": "2026-12-30T11:51Z"
+  },
+  {
+    "url": "https://nx.bearblog.dev/o-pipici-in-nekaterih-drugih-nekonsistentnostih/",
+    "title": "O Pipici in nekaterih drugih nekonsistentnostih",
+    "author": "https://nx.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T12:00:51.237Z",
+    "last_updated": "2026-12-30T12:00:51.237Z",
+    "published": "2026-12-30T10:56Z"
   }
 ]
