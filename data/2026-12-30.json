@@ -57,18 +57,18 @@
     "url": "https://www.justinthestacks.com/my-morning-routine/",
     "title": "My Morning Routine",
     "author": "https://www.justinthestacks.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-30T03:00:51.390Z",
-    "last_updated": "2026-12-30T05:00:51.265Z",
+    "last_updated": "2026-12-30T06:00:51.360Z",
     "published": "2026-12-30T01:15Z"
   },
   {
     "url": "https://idraluna-archives.bearblog.dev/controversialist-odd-class/",
     "title": "Controversialist (OD&D Class)",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-30T04:00:51.471Z",
+    "last_updated": "2026-12-30T06:00:51.360Z",
     "published": "2026-12-30T02:55Z"
   },
   {
@@ -151,5 +151,41 @@
     "first_seen": "2026-12-30T05:00:51.265Z",
     "last_updated": "2026-12-30T05:00:51.265Z",
     "published": "2026-12-30T04:47Z"
+  },
+  {
+    "url": "https://humanx.bearblog.dev/i-simply-am-not-there/",
+    "title": "I simply am not there",
+    "author": "https://humanx.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-30T06:00:51.360Z",
+    "last_updated": "2026-12-30T06:00:51.360Z",
+    "published": "2026-12-30T00:49Z"
+  },
+  {
+    "url": "https://calogerobonasia.it/how-far-a-rule-holds/",
+    "title": "How far a rule holds",
+    "author": "https://calogerobonasia.it",
+    "toasts": 2,
+    "first_seen": "2026-12-30T06:00:51.360Z",
+    "last_updated": "2026-12-30T06:00:51.360Z",
+    "published": "2026-12-30T05:42Z"
+  },
+  {
+    "url": "https://500externalhumanerror.bearblog.dev/2026-12-30-sharpe-or-sortino/",
+    "title": "ソルティノレシオって必要？",
+    "author": "https://500externalhumanerror.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T06:00:51.360Z",
+    "last_updated": "2026-12-30T06:00:51.360Z",
+    "published": "2026-12-30T05:11Z"
+  },
+  {
+    "url": "https://bolowen.bearblog.dev/self-experiment-magnesium-part-1/",
+    "title": "Self Experiment - Magnesium L-Threonate Part 1",
+    "author": "https://bolowen.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2026-12-30T06:00:51.360Z",
+    "last_updated": "2026-12-30T06:00:51.360Z",
+    "published": "2026-12-30T04:59Z"
   }
 ]
