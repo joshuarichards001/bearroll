@@ -66,9 +66,9 @@
     "url": "https://idraluna-archives.bearblog.dev/controversialist-odd-class/",
     "title": "Controversialist (OD&D Class)",
     "author": "https://idraluna-archives.bearblog.dev",
-    "toasts": 20,
+    "toasts": 21,
     "first_seen": "2026-12-30T04:00:51.471Z",
-    "last_updated": "2026-12-31T12:00:51.433Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
     "published": "2026-12-30T02:55Z"
   },
   {
@@ -417,9 +417,9 @@
     "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
     "title": "Software Isn't Having a Comeback. Cybersecurity Is.",
     "author": "https://money.bearblog.dev",
-    "toasts": 16,
+    "toasts": 18,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-31T05:00:51.332Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
     "published": "2026-12-30T15:01Z"
   },
   {
@@ -489,18 +489,18 @@
     "url": "https://itsme.bearblog.dev/oh-no-it-is-aliens/",
     "title": "Oh no! It IS aliens!",
     "author": "https://itsme.bearblog.dev",
-    "toasts": 10,
+    "toasts": 11,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-31T02:00:51.602Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
     "published": "2026-12-30T15:41Z"
   },
   {
     "url": "https://winther.sysctl.dk/i-am-burned-out-on-science-fiction/",
     "title": "I am burned out on science fiction",
     "author": "https://winther.sysctl.dk",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-30T17:00:51.224Z",
-    "last_updated": "2026-12-31T00:00:51.319Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
     "published": "2026-12-30T15:21Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://coreyblogs.com/how-to-honor-your-beer-drinking-grandmother/",
     "title": "...how to honor your late grandmother who sincerely believed in the health benefits of beer.",
     "author": "https://coreyblogs.com",
-    "toasts": 26,
+    "toasts": 28,
     "first_seen": "2026-12-30T18:00:51.435Z",
-    "last_updated": "2026-12-31T12:00:51.433Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
     "published": "2026-12-30T16:48Z"
   },
   {
@@ -597,9 +597,9 @@
     "url": "https://olu.online/27-hopes-for-2027/",
     "title": "27 hopes for 2027",
     "author": "https://olu.online",
-    "toasts": 13,
+    "toasts": 14,
     "first_seen": "2026-12-30T20:00:51.274Z",
-    "last_updated": "2026-12-31T09:00:51.368Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
     "published": "2026-12-30T19:23Z"
   },
   {
@@ -660,9 +660,9 @@
     "url": "https://conscientiousnihilism.bearblog.dev/what-are-we-holding-on-to/",
     "title": "What are we holding on to?",
     "author": "https://conscientiousnihilism.bearblog.dev",
-    "toasts": 18,
+    "toasts": 23,
     "first_seen": "2026-12-30T22:00:51.267Z",
-    "last_updated": "2026-12-31T12:00:51.433Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
     "published": "2026-12-30T12:13Z"
   },
   {
@@ -777,9 +777,9 @@
     "url": "https://anani.io/heres-to-the-humans/",
     "title": "Here's to the humans",
     "author": "https://anani.io",
-    "toasts": 17,
+    "toasts": 21,
     "first_seen": "2026-12-31T00:00:51.319Z",
-    "last_updated": "2026-12-31T12:00:51.433Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
     "published": "2026-12-30T22:52Z"
   },
   {
@@ -880,5 +880,14 @@
     "first_seen": "2026-12-31T06:00:51.483Z",
     "last_updated": "2026-12-31T06:00:51.483Z",
     "published": "2026-12-30T22:51Z"
+  },
+  {
+    "url": "https://safwan.bearblog.dev/the-omnipresence-of-deer/",
+    "title": "the omnipresence of deer",
+    "author": "https://safwan.bearblog.dev",
+    "toasts": 9,
+    "first_seen": "2026-12-31T13:00:51.264Z",
+    "last_updated": "2026-12-31T13:00:51.264Z",
+    "published": "2026-12-30T19:50Z"
   }
 ]
