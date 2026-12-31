@@ -435,9 +435,9 @@
     "url": "https://tiramisu.bearblog.dev/for-sale-words/",
     "title": "for sale: words, lightly used",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-30T23:00:51.478Z",
+    "last_updated": "2026-12-31T01:00:51.332Z",
     "published": "2026-12-30T15:29Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://coreyblogs.com/how-to-honor-your-beer-drinking-grandmother/",
     "title": "...how to honor your late grandmother who sincerely believed in the health benefits of beer.",
     "author": "https://coreyblogs.com",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-30T18:00:51.435Z",
-    "last_updated": "2026-12-30T23:00:51.478Z",
+    "last_updated": "2026-12-31T01:00:51.332Z",
     "published": "2026-12-30T16:48Z"
   },
   {
@@ -597,9 +597,9 @@
     "url": "https://olu.online/27-hopes-for-2027/",
     "title": "27 hopes for 2027",
     "author": "https://olu.online",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-30T20:00:51.274Z",
-    "last_updated": "2026-12-31T00:00:51.319Z",
+    "last_updated": "2026-12-31T01:00:51.332Z",
     "published": "2026-12-30T19:23Z"
   },
   {
@@ -705,9 +705,9 @@
     "url": "https://lumpmotif.com/social-media-has-me-trapped/",
     "title": "Social Media Has Me Trapped",
     "author": "https://lumpmotif.com",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-30T22:00:51.267Z",
-    "last_updated": "2026-12-30T23:00:51.478Z",
+    "last_updated": "2026-12-31T01:00:51.332Z",
     "published": "2026-12-30T20:39Z"
   },
   {
@@ -732,9 +732,9 @@
     "url": "https://mirroredworld.bearblog.dev/dawn-of-the-new-world/",
     "title": "Dawn of the New World",
     "author": "https://mirroredworld.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-30T23:00:51.478Z",
-    "last_updated": "2026-12-31T00:00:51.319Z",
+    "last_updated": "2026-12-31T01:00:51.332Z",
     "published": "2026-12-30T22:11Z"
   },
   {
@@ -835,5 +835,23 @@
     "first_seen": "2026-12-31T00:00:51.319Z",
     "last_updated": "2026-12-31T00:00:51.319Z",
     "published": "2026-12-30T17:35Z"
+  },
+  {
+    "url": "https://lairoftheduskwitch.bearblog.dev/campaign-games/",
+    "title": "Campaign Games",
+    "author": "https://lairoftheduskwitch.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-31T01:00:51.332Z",
+    "last_updated": "2026-12-31T01:00:51.332Z",
+    "published": "2026-12-30T23:51Z"
+  },
+  {
+    "url": "https://ohthesetrees.com/i-miss-cohost/",
+    "title": "I miss Cohost",
+    "author": "https://ohthesetrees.com",
+    "toasts": 3,
+    "first_seen": "2026-12-31T01:00:51.332Z",
+    "last_updated": "2026-12-31T01:00:51.332Z",
+    "published": "2026-12-30T23:39Z"
   }
 ]
