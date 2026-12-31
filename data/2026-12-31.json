@@ -66,9 +66,9 @@
     "url": "https://habibi.bearblog.dev/there-is-so-much-advice-so-much-noise/",
     "title": "There is so much advice, so much noise",
     "author": "https://habibi.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-31T05:00:51.332Z",
-    "last_updated": "2026-12-31T05:00:51.332Z",
+    "last_updated": "2026-12-31T06:00:51.483Z",
     "published": "2026-12-31T04:35Z"
   },
   {
@@ -79,5 +79,14 @@
     "first_seen": "2026-12-31T05:00:51.332Z",
     "last_updated": "2026-12-31T05:00:51.332Z",
     "published": "2026-12-31T03:45Z"
+  },
+  {
+    "url": "https://zimblo.bearblog.dev/books2026/",
+    "title": "Books that i read this year",
+    "author": "https://zimblo.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T06:00:51.483Z",
+    "last_updated": "2026-12-31T06:00:51.483Z",
+    "published": "2026-12-31T00:50Z"
   }
 ]
