@@ -417,9 +417,9 @@
     "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
     "title": "Software Isn't Having a Comeback. Cybersecurity Is.",
     "author": "https://money.bearblog.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-31T04:00:51.290Z",
+    "last_updated": "2026-12-31T05:00:51.332Z",
     "published": "2026-12-30T15:01Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://tiramisu.bearblog.dev/for-sale-words/",
     "title": "for sale: words, lightly used",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 17,
+    "toasts": 18,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-31T04:00:51.290Z",
+    "last_updated": "2026-12-31T05:00:51.332Z",
     "published": "2026-12-30T15:29Z"
   },
   {
@@ -453,9 +453,9 @@
     "url": "https://xaya-e.bearblog.dev/a-bit-more-cosier-on-the-terminal/",
     "title": "a bit more cosier on the terminal",
     "author": "https://xaya-e.bearblog.dev",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-30T16:00:51.539Z",
-    "last_updated": "2026-12-30T16:00:51.539Z",
+    "last_updated": "2026-12-31T05:00:51.332Z",
     "published": "2026-12-30T14:30Z"
   },
   {
@@ -777,9 +777,9 @@
     "url": "https://anani.io/heres-to-the-humans/",
     "title": "Here's to the humans",
     "author": "https://anani.io",
-    "toasts": 8,
+    "toasts": 10,
     "first_seen": "2026-12-31T00:00:51.319Z",
-    "last_updated": "2026-12-31T04:00:51.290Z",
+    "last_updated": "2026-12-31T05:00:51.332Z",
     "published": "2026-12-30T22:52Z"
   },
   {
@@ -853,5 +853,23 @@
     "first_seen": "2026-12-31T01:00:51.332Z",
     "last_updated": "2026-12-31T03:00:51.272Z",
     "published": "2026-12-30T23:39Z"
+  },
+  {
+    "url": "https://shubhamg.bearblog.dev/long-form-llm-storytelling-lessons/",
+    "title": "What Writing 1,000+ Episodes with LLMs Taught Us About Narrative Control, Prompt Bloat, and Invisible Padding",
+    "author": "https://shubhamg.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-31T05:00:51.332Z",
+    "last_updated": "2026-12-31T05:00:51.332Z",
+    "published": "2026-12-30T16:07Z"
+  },
+  {
+    "url": "https://shubhamg.bearblog.dev/losses-are-fine-stalls-arent/",
+    "title": "Losses Are Fine; Stalls Aren't: What Breaks Audience Attention in the Middle of a Long Serial",
+    "author": "https://shubhamg.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-31T05:00:51.332Z",
+    "last_updated": "2026-12-31T05:00:51.332Z",
+    "published": "2026-12-30T16:05Z"
   }
 ]
