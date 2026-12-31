@@ -39,9 +39,9 @@
     "url": "https://afraidofencounters.bearblog.dev/a-hobby-that-should-take-itself-more-seriously/",
     "title": "A Hobby That Should Take Itself More Seriously",
     "author": "https://afraidofencounters.bearblog.dev",
-    "toasts": 11,
+    "toasts": 13,
     "first_seen": "2026-12-31T03:00:51.272Z",
-    "last_updated": "2026-12-31T07:00:51.506Z",
+    "last_updated": "2026-12-31T08:00:51.393Z",
     "published": "2026-12-31T01:49Z"
   },
   {
@@ -66,9 +66,9 @@
     "url": "https://habibi.bearblog.dev/there-is-so-much-advice-so-much-noise/",
     "title": "There is so much advice, so much noise",
     "author": "https://habibi.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-31T05:00:51.332Z",
-    "last_updated": "2026-12-31T07:00:51.506Z",
+    "last_updated": "2026-12-31T08:00:51.393Z",
     "published": "2026-12-31T04:35Z"
   },
   {
@@ -88,5 +88,23 @@
     "first_seen": "2026-12-31T06:00:51.483Z",
     "last_updated": "2026-12-31T06:00:51.483Z",
     "published": "2026-12-31T00:50Z"
+  },
+  {
+    "url": "https://white-ceiling.bearblog.dev/5360/",
+    "title": "論文不如劄記",
+    "author": "https://white-ceiling.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T08:00:51.393Z",
+    "last_updated": "2026-12-31T08:00:51.393Z",
+    "published": "2026-12-31T06:00Z"
+  },
+  {
+    "url": "https://white-ceiling.bearblog.dev/6152/",
+    "title": "宋人罕續經",
+    "author": "https://white-ceiling.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T08:00:51.393Z",
+    "last_updated": "2026-12-31T08:00:51.393Z",
+    "published": "2026-12-31T05:32Z"
   }
 ]
