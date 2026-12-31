@@ -21,9 +21,9 @@
     "url": "https://tugbakibar.pro/the-practices-im-carrying-into-2027/",
     "title": "the practices i’m carrying into 2027",
     "author": "https://tugbakibar.pro",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-31T01:00:51.332Z",
-    "last_updated": "2026-12-31T04:00:51.290Z",
+    "last_updated": "2026-12-31T10:00:51.663Z",
     "published": "2026-12-31T00:03Z"
   },
   {
@@ -39,9 +39,9 @@
     "url": "https://afraidofencounters.bearblog.dev/a-hobby-that-should-take-itself-more-seriously/",
     "title": "A Hobby That Should Take Itself More Seriously",
     "author": "https://afraidofencounters.bearblog.dev",
-    "toasts": 15,
+    "toasts": 16,
     "first_seen": "2026-12-31T03:00:51.272Z",
-    "last_updated": "2026-12-31T09:00:51.368Z",
+    "last_updated": "2026-12-31T10:00:51.663Z",
     "published": "2026-12-31T01:49Z"
   },
   {
@@ -160,5 +160,14 @@
     "first_seen": "2026-12-31T09:00:51.368Z",
     "last_updated": "2026-12-31T09:00:51.368Z",
     "published": "2026-12-31T03:10Z"
+  },
+  {
+    "url": "https://blog.solazy.me/20261231/",
+    "title": "登机的老头",
+    "author": "https://blog.solazy.me",
+    "toasts": 3,
+    "first_seen": "2026-12-31T10:00:51.663Z",
+    "last_updated": "2026-12-31T10:00:51.663Z",
+    "published": "2026-12-31T08:00Z"
   }
 ]
