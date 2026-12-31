@@ -201,9 +201,9 @@
     "url": "https://girlmoss.bearblog.dev/27-hopes-for-2027/",
     "title": "27 hopes for 2027",
     "author": "https://girlmoss.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-31T13:00:51.264Z",
-    "last_updated": "2026-12-31T14:00:51.368Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
     "published": "2026-12-31T12:33Z"
   },
   {
@@ -237,9 +237,9 @@
     "url": "https://girlmoss.bearblog.dev/i-am-starting-my-own-blog-plans-and-much-more/",
     "title": "I am starting my own blog (Plans and much more)",
     "author": "https://girlmoss.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-31T14:00:51.368Z",
-    "last_updated": "2026-12-31T14:00:51.368Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
     "published": "2026-12-31T07:41Z"
   },
   {
@@ -264,9 +264,9 @@
     "url": "https://tiramisu.bearblog.dev/observing-documenting/",
     "title": "have you replaced observing with documenting?",
     "author": "https://tiramisu.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-31T15:00:51.206Z",
-    "last_updated": "2026-12-31T16:00:51.303Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
     "published": "2026-12-31T13:10Z"
   },
   {
@@ -282,9 +282,9 @@
     "url": "https://wanderingcaveman.bearblog.dev/digital-maximalism/",
     "title": "Digital-maximalism",
     "author": "https://wanderingcaveman.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-31T15:00:51.206Z",
-    "last_updated": "2026-12-31T15:00:51.206Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
     "published": "2026-12-31T10:05Z"
   },
   {
@@ -309,9 +309,9 @@
     "url": "https://brackish-draught.bearblog.dev/combat-as-preparation/",
     "title": "Combat as Preparation",
     "author": "https://brackish-draught.bearblog.dev",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-31T16:00:51.303Z",
-    "last_updated": "2026-12-31T17:00:51.233Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
     "published": "2026-12-31T14:50Z"
   },
   {
@@ -372,9 +372,9 @@
     "url": "https://afraidofencounters.bearblog.dev/afraid-of-encounters-2026-tabletop-rpg-wrapped/",
     "title": "Afraid of Encounters' 2026 Tabletop RPG Wrapped",
     "author": "https://afraidofencounters.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-31T17:00:51.233Z",
-    "last_updated": "2026-12-31T17:00:51.233Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
     "published": "2026-12-31T16:17Z"
   },
   {
@@ -394,5 +394,41 @@
     "first_seen": "2026-12-31T17:00:51.233Z",
     "last_updated": "2026-12-31T17:00:51.233Z",
     "published": "2026-12-31T11:05Z"
+  },
+  {
+    "url": "https://whateverthewindbrings.com/making-more-stuff-and-faster-has-never-solved-societys-issues/",
+    "title": "Making more stuff and faster has never solved society's issues",
+    "author": "https://whateverthewindbrings.com",
+    "toasts": 13,
+    "first_seen": "2026-12-31T18:00:51.311Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
+    "published": "2026-12-31T11:18Z"
+  },
+  {
+    "url": "https://www.natemeyvis.com/my-favorite-books-i-read-in-2026/",
+    "title": "My favorite books I read in 2026",
+    "author": "https://www.natemeyvis.com",
+    "toasts": 3,
+    "first_seen": "2026-12-31T18:00:51.311Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
+    "published": "2026-12-31T16:20Z"
+  },
+  {
+    "url": "https://turbiegaming.bearblog.dev/as-2026-about-to-come-to-an-end/",
+    "title": "As 2026 About to Come to an End.....",
+    "author": "https://turbiegaming.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T18:00:51.311Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
+    "published": "2026-12-31T15:50Z"
+  },
+  {
+    "url": "https://wanderingcaveman.bearblog.dev/closing-yet-another-drawer/",
+    "title": "Closing yet another drawer",
+    "author": "https://wanderingcaveman.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T18:00:51.311Z",
+    "last_updated": "2026-12-31T18:00:51.311Z",
+    "published": "2026-12-31T12:15Z"
   }
 ]
