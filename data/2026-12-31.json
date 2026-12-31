@@ -363,9 +363,9 @@
     "url": "https://maxbanshees.bearblog.dev/my-first-zine-vs-my-latest-zines/",
     "title": "My first zine (\"Seashell\") vs. my latest zines (\"Mirror Cellini\", \"Language Limit at Green Whirlpool\")",
     "author": "https://maxbanshees.bearblog.dev",
-    "toasts": 7,
+    "toasts": 8,
     "first_seen": "2026-12-31T17:00:51.233Z",
-    "last_updated": "2026-12-31T22:00:51.280Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
     "published": "2026-12-31T16:28Z"
   },
   {
@@ -498,9 +498,9 @@
     "url": "https://what.bearblog.dev/non-news-that-is-news-the-internet-archive-has-unionized/",
     "title": "non-news that is news: the Internet Archive has unionized!",
     "author": "https://what.bearblog.dev",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-31T20:00:51.307Z",
-    "last_updated": "2026-12-31T20:00:51.307Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
     "published": "2026-12-31T17:47Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://coreyblogs.com/2026-in-links/",
     "title": "...2026, in links.",
     "author": "https://coreyblogs.com",
-    "toasts": 4,
+    "toasts": 6,
     "first_seen": "2026-12-31T21:00:51.325Z",
-    "last_updated": "2026-12-31T21:00:51.325Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
     "published": "2026-12-31T19:57Z"
   },
   {
@@ -552,9 +552,9 @@
     "url": "https://conniesue.me/apparently-i-have-a-capsule-wardrobe/",
     "title": "Apparently, I Have a Capsule Wardrobe",
     "author": "https://conniesue.me",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-31T21:00:51.325Z",
-    "last_updated": "2026-12-31T21:00:51.325Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
     "published": "2026-12-31T19:42Z"
   },
   {
@@ -588,18 +588,18 @@
     "url": "https://mrmarket.lol/the-answering-machine/",
     "title": "The Answering Machine",
     "author": "https://mrmarket.lol",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-31T22:00:51.280Z",
-    "last_updated": "2026-12-31T22:00:51.280Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
     "published": "2026-12-31T21:17Z"
   },
   {
     "url": "https://saigonsam.com/cue-the-flood/",
     "title": "Cue the Flood of Retrospectives and Resolutions",
     "author": "https://saigonsam.com",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2026-12-31T22:00:51.280Z",
-    "last_updated": "2026-12-31T22:00:51.280Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
     "published": "2026-12-31T15:27Z"
   },
   {
@@ -628,5 +628,50 @@
     "first_seen": "2026-12-31T22:00:51.280Z",
     "last_updated": "2026-12-31T22:00:51.280Z",
     "published": "2026-12-31T20:49Z"
+  },
+  {
+    "url": "https://moussacoree.bearblog.dev/20261231_-kin12-4-last-all-staff-meeting/",
+    "title": "20261231_ Kin12월 4주차 - Last All-staff meeting, 버블, 백신 데이터",
+    "author": "https://moussacoree.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2026-12-31T23:00:51.310Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
+    "published": "2026-12-31T21:53Z"
+  },
+  {
+    "url": "https://jetgirl.art/whatever-you-do-dont-get-the-flu/",
+    "title": "Whatever you do don't get the flu.",
+    "author": "https://jetgirl.art",
+    "toasts": 4,
+    "first_seen": "2026-12-31T23:00:51.310Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
+    "published": "2026-12-31T21:39Z"
+  },
+  {
+    "url": "https://pensa-renan.bearblog.dev/feitos-de-2026/",
+    "title": "Feitos de 2026",
+    "author": "https://pensa-renan.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-31T23:00:51.310Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
+    "published": "2026-12-31T15:29Z"
+  },
+  {
+    "url": "https://beetraverse.bearblog.dev/year-end-review/",
+    "title": "Year End Review",
+    "author": "https://beetraverse.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T23:00:51.310Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
+    "published": "2026-12-31T20:43Z"
+  },
+  {
+    "url": "https://suarane.id/tahun-menjaga-kewarasan/",
+    "title": "Tahun Menjaga Kewarasan",
+    "author": "https://suarane.id",
+    "toasts": 3,
+    "first_seen": "2026-12-31T23:00:51.310Z",
+    "last_updated": "2026-12-31T23:00:51.310Z",
+    "published": "2026-12-31T17:35Z"
   }
 ]
