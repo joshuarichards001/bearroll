@@ -39,9 +39,9 @@
     "url": "https://afraidofencounters.bearblog.dev/a-hobby-that-should-take-itself-more-seriously/",
     "title": "A Hobby That Should Take Itself More Seriously",
     "author": "https://afraidofencounters.bearblog.dev",
-    "toasts": 26,
+    "toasts": 27,
     "first_seen": "2026-12-31T03:00:51.272Z",
-    "last_updated": "2026-12-31T16:00:51.303Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
     "published": "2026-12-31T01:49Z"
   },
   {
@@ -111,9 +111,9 @@
     "url": "https://afterstan.bearblog.dev/happy-new-year/",
     "title": "Happy new year",
     "author": "https://afterstan.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-31T09:00:51.368Z",
-    "last_updated": "2026-12-31T14:00:51.368Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
     "published": "2026-12-31T05:55Z"
   },
   {
@@ -363,9 +363,9 @@
     "url": "https://maxbanshees.bearblog.dev/my-first-zine-vs-my-latest-zines/",
     "title": "My first zine (\"Seashell\") vs. my latest zines (\"Mirror Cellini\", \"Language Limit at Green Whirlpool\")",
     "author": "https://maxbanshees.bearblog.dev",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2026-12-31T17:00:51.233Z",
-    "last_updated": "2026-12-31T17:00:51.233Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
     "published": "2026-12-31T16:28Z"
   },
   {
@@ -381,9 +381,9 @@
     "url": "https://saigonsam.com/flowers-are-better-theology/",
     "title": "Flowers are better theology than folios, Severian.",
     "author": "https://saigonsam.com",
-    "toasts": 3,
+    "toasts": 5,
     "first_seen": "2026-12-31T17:00:51.233Z",
-    "last_updated": "2026-12-31T17:00:51.233Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
     "published": "2026-12-31T15:27Z"
   },
   {
@@ -399,9 +399,9 @@
     "url": "https://whateverthewindbrings.com/making-more-stuff-and-faster-has-never-solved-societys-issues/",
     "title": "Making more stuff and faster has never solved society's issues",
     "author": "https://whateverthewindbrings.com",
-    "toasts": 13,
+    "toasts": 15,
     "first_seen": "2026-12-31T18:00:51.311Z",
-    "last_updated": "2026-12-31T18:00:51.311Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
     "published": "2026-12-31T11:18Z"
   },
   {
@@ -430,5 +430,68 @@
     "first_seen": "2026-12-31T18:00:51.311Z",
     "last_updated": "2026-12-31T18:00:51.311Z",
     "published": "2026-12-31T12:15Z"
+  },
+  {
+    "url": "https://jannouna.dev/nouns-i-verbed-2026/",
+    "title": "Nouns I Verbed 2026",
+    "author": "https://jannouna.dev",
+    "toasts": 6,
+    "first_seen": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
+    "published": "2026-12-31T17:45Z"
+  },
+  {
+    "url": "https://paratexto.net/quien-dia-pasa-ano-empuja/",
+    "title": "Quien día pasa, año empuja",
+    "author": "https://paratexto.net",
+    "toasts": 4,
+    "first_seen": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
+    "published": "2026-12-31T15:21Z"
+  },
+  {
+    "url": "https://derivas.bearblog.dev/algunas-peliculas-y-series/",
+    "title": "Algunas películas y series",
+    "author": "https://derivas.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
+    "published": "2026-12-31T17:58Z"
+  },
+  {
+    "url": "https://jannouna.dev/2026-in-review/",
+    "title": "2026 in review",
+    "author": "https://jannouna.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
+    "published": "2026-12-31T18:47Z"
+  },
+  {
+    "url": "https://bowlofmisua.bearblog.dev/happy-new-year/",
+    "title": "happy new year",
+    "author": "https://bowlofmisua.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
+    "published": "2026-12-31T16:00Z"
+  },
+  {
+    "url": "https://kelsey.bearblog.dev/2027-goals/",
+    "title": "2027 goals",
+    "author": "https://kelsey.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
+    "published": "2026-12-31T15:56Z"
+  },
+  {
+    "url": "https://volu.bearblog.dev/la-pile-decembre-2026/",
+    "title": "La Pile - Décembre 2026",
+    "author": "https://volu.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T19:00:51.356Z",
+    "published": "2026-12-31T15:42Z"
   }
 ]
