@@ -111,9 +111,9 @@
     "url": "https://afterstan.bearblog.dev/happy-new-year/",
     "title": "Happy new year",
     "author": "https://afterstan.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-31T09:00:51.368Z",
-    "last_updated": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T20:00:51.307Z",
     "published": "2026-12-31T05:55Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://blog.solazy.me/20261231/",
     "title": "登机的老头",
     "author": "https://blog.solazy.me",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-31T10:00:51.663Z",
-    "last_updated": "2026-12-31T11:00:51.287Z",
+    "last_updated": "2026-12-31T20:00:51.307Z",
     "published": "2026-12-31T08:00Z"
   },
   {
@@ -462,9 +462,9 @@
     "url": "https://jannouna.dev/2026-in-review/",
     "title": "2026 in review",
     "author": "https://jannouna.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-31T19:00:51.356Z",
-    "last_updated": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T20:00:51.307Z",
     "published": "2026-12-31T18:47Z"
   },
   {
@@ -489,9 +489,27 @@
     "url": "https://volu.bearblog.dev/la-pile-decembre-2026/",
     "title": "La Pile - Décembre 2026",
     "author": "https://volu.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2026-12-31T19:00:51.356Z",
-    "last_updated": "2026-12-31T19:00:51.356Z",
+    "last_updated": "2026-12-31T20:00:51.307Z",
     "published": "2026-12-31T15:42Z"
+  },
+  {
+    "url": "https://what.bearblog.dev/non-news-that-is-news-the-internet-archive-has-unionized/",
+    "title": "non-news that is news: the Internet Archive has unionized!",
+    "author": "https://what.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2026-12-31T20:00:51.307Z",
+    "last_updated": "2026-12-31T20:00:51.307Z",
+    "published": "2026-12-31T17:47Z"
+  },
+  {
+    "url": "https://qmf.bearblog.dev/ett-gang-ol-i-solen-och-lite-perspektiv/",
+    "title": "Ett gäng öl i solen och lite perspektiv",
+    "author": "https://qmf.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2026-12-31T20:00:51.307Z",
+    "last_updated": "2026-12-31T20:00:51.307Z",
+    "published": "2026-12-31T18:45Z"
   }
 ]
