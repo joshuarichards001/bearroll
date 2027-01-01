@@ -408,9 +408,9 @@
     "url": "https://www.natemeyvis.com/my-favorite-books-i-read-in-2026/",
     "title": "My favorite books I read in 2026",
     "author": "https://www.natemeyvis.com",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2026-12-31T18:00:51.311Z",
-    "last_updated": "2027-01-01T12:00:51.291Z",
+    "last_updated": "2027-01-01T16:00:51.643Z",
     "published": "2026-12-31T16:20Z"
   },
   {
@@ -498,9 +498,9 @@
     "url": "https://what.bearblog.dev/non-news-that-is-news-the-internet-archive-has-unionized/",
     "title": "non-news that is news: the Internet Archive has unionized!",
     "author": "https://what.bearblog.dev",
-    "toasts": 9,
+    "toasts": 13,
     "first_seen": "2026-12-31T20:00:51.307Z",
-    "last_updated": "2027-01-01T15:00:51.214Z",
+    "last_updated": "2027-01-01T16:00:51.643Z",
     "published": "2026-12-31T17:47Z"
   },
   {
@@ -543,9 +543,9 @@
     "url": "https://valentine.bearblog.dev/hello-2027/",
     "title": "hello, 2027",
     "author": "https://valentine.bearblog.dev",
-    "toasts": 14,
+    "toasts": 15,
     "first_seen": "2026-12-31T21:00:51.325Z",
-    "last_updated": "2027-01-01T11:00:51.283Z",
+    "last_updated": "2027-01-01T16:00:51.643Z",
     "published": "2026-12-31T18:08Z"
   },
   {
@@ -727,5 +727,14 @@
     "first_seen": "2027-01-01T08:00:51.209Z",
     "last_updated": "2027-01-01T08:00:51.209Z",
     "published": "2026-12-31T20:02Z"
+  },
+  {
+    "url": "https://mhmiller.bearblog.dev/bingo-2026/",
+    "title": "Bingo Results: 2026 Edition",
+    "author": "https://mhmiller.bearblog.dev",
+    "toasts": 4,
+    "first_seen": "2027-01-01T16:00:51.643Z",
+    "last_updated": "2027-01-01T16:00:51.643Z",
+    "published": "2026-12-31T22:24Z"
   }
 ]
