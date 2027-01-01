@@ -57,9 +57,9 @@
     "url": "https://rickw.bearblog.dev/happy-new-year-and-goodbye/",
     "title": "Happy New Year and Goodbye",
     "author": "https://rickw.bearblog.dev",
-    "toasts": 7,
+    "toasts": 9,
     "first_seen": "2027-01-01T03:00:51.405Z",
-    "last_updated": "2027-01-01T08:00:51.209Z",
+    "last_updated": "2027-01-01T10:00:51.434Z",
     "published": "2027-01-01T02:16Z"
   },
   {
@@ -160,5 +160,32 @@
     "first_seen": "2027-01-01T09:00:51.205Z",
     "last_updated": "2027-01-01T09:00:51.205Z",
     "published": "2027-01-01T00:22Z"
+  },
+  {
+    "url": "https://bupigeon.bearblog.dev/one-year-different/",
+    "title": "one year different",
+    "author": "https://bupigeon.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2027-01-01T10:00:51.434Z",
+    "last_updated": "2027-01-01T10:00:51.434Z",
+    "published": "2027-01-01T08:53Z"
+  },
+  {
+    "url": "https://coconanananatsu.moe/its-going-to-be-alright-2027/",
+    "title": "IT'S GONNA BE ALRIGHT 2027",
+    "author": "https://coconanananatsu.moe",
+    "toasts": 4,
+    "first_seen": "2027-01-01T10:00:51.434Z",
+    "last_updated": "2027-01-01T10:00:51.434Z",
+    "published": "2027-01-01T08:47Z"
+  },
+  {
+    "url": "https://shuyulin1127.com/2027-01-01-diary/",
+    "title": "2026→27",
+    "author": "https://shuyulin1127.com",
+    "toasts": 2,
+    "first_seen": "2027-01-01T10:00:51.434Z",
+    "last_updated": "2027-01-01T10:00:51.434Z",
+    "published": "2027-01-01T08:27Z"
   }
 ]
