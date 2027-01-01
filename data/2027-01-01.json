@@ -39,9 +39,9 @@
     "url": "https://elmc.at/bloggies27/",
     "title": "BLOGGIES '27",
     "author": "https://elmc.at",
-    "toasts": 26,
+    "toasts": 28,
     "first_seen": "2027-01-01T03:00:51.405Z",
-    "last_updated": "2027-01-01T09:00:51.205Z",
+    "last_updated": "2027-01-01T11:00:51.283Z",
     "published": "2027-01-01T01:58Z"
   },
   {
@@ -66,9 +66,9 @@
     "url": "https://money.bearblog.dev/gold-worst-year-since-2013-rebound-not-record/",
     "title": "Gold Had Its Worst Year Since 2013. Expect a Rebound, Not a Record.",
     "author": "https://money.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2027-01-01T03:00:51.405Z",
-    "last_updated": "2027-01-01T03:00:51.405Z",
+    "last_updated": "2027-01-01T11:00:51.283Z",
     "published": "2027-01-01T02:01Z"
   },
   {
@@ -93,18 +93,18 @@
     "url": "https://money.bearblog.dev/boring-stocks-beat-ai-2026/",
     "title": "Boring Stocks Won 2026. Now What?",
     "author": "https://money.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2027-01-01T08:00:51.209Z",
-    "last_updated": "2027-01-01T08:00:51.209Z",
+    "last_updated": "2027-01-01T11:00:51.283Z",
     "published": "2027-01-01T07:33Z"
   },
   {
     "url": "https://girlmoss.bearblog.dev/how-did-i-stop-spending-money/",
     "title": "How did I stop spending money",
     "author": "https://girlmoss.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2027-01-01T08:00:51.209Z",
-    "last_updated": "2027-01-01T09:00:51.205Z",
+    "last_updated": "2027-01-01T11:00:51.283Z",
     "published": "2027-01-01T05:40Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://coconanananatsu.moe/its-going-to-be-alright-2027/",
     "title": "IT'S GONNA BE ALRIGHT 2027",
     "author": "https://coconanananatsu.moe",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2027-01-01T10:00:51.434Z",
-    "last_updated": "2027-01-01T10:00:51.434Z",
+    "last_updated": "2027-01-01T11:00:51.283Z",
     "published": "2027-01-01T08:47Z"
   },
   {
@@ -187,5 +187,32 @@
     "first_seen": "2027-01-01T10:00:51.434Z",
     "last_updated": "2027-01-01T10:00:51.434Z",
     "published": "2027-01-01T08:27Z"
+  },
+  {
+    "url": "https://urflow.bearblog.dev/rpgs-sealed-fortress/",
+    "title": "RPGs: Sealed Fortress",
+    "author": "https://urflow.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-01T11:00:51.283Z",
+    "last_updated": "2027-01-01T11:00:51.283Z",
+    "published": "2027-01-01T09:55Z"
+  },
+  {
+    "url": "https://hlomen.bearblog.dev/please-dont-comment-on-how-i-speak/",
+    "title": "please don't comment on how I speak",
+    "author": "https://hlomen.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-01T11:00:51.283Z",
+    "last_updated": "2027-01-01T11:00:51.283Z",
+    "published": "2027-01-01T09:28Z"
+  },
+  {
+    "url": "https://thisismylast.bearblog.dev/step-one-to-not-leak-personally-identifiable-information-do-not-collect-personally-identifiable-information/",
+    "title": "Step One to Not Leak Personally Identifiable Information: Do Not Collect Personally Identifiable Information",
+    "author": "https://thisismylast.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-01T11:00:51.283Z",
+    "last_updated": "2027-01-01T11:00:51.283Z",
+    "published": "2027-01-01T08:31Z"
   }
 ]
