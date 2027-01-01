@@ -39,9 +39,9 @@
     "url": "https://elmc.at/bloggies27/",
     "title": "BLOGGIES '27",
     "author": "https://elmc.at",
-    "toasts": 23,
+    "toasts": 26,
     "first_seen": "2027-01-01T03:00:51.405Z",
-    "last_updated": "2027-01-01T08:00:51.209Z",
+    "last_updated": "2027-01-01T09:00:51.205Z",
     "published": "2027-01-01T01:58Z"
   },
   {
@@ -102,9 +102,9 @@
     "url": "https://girlmoss.bearblog.dev/how-did-i-stop-spending-money/",
     "title": "How did I stop spending money",
     "author": "https://girlmoss.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2027-01-01T08:00:51.209Z",
-    "last_updated": "2027-01-01T08:00:51.209Z",
+    "last_updated": "2027-01-01T09:00:51.205Z",
     "published": "2027-01-01T05:40Z"
   },
   {
@@ -115,5 +115,50 @@
     "first_seen": "2027-01-01T08:00:51.209Z",
     "last_updated": "2027-01-01T08:00:51.209Z",
     "published": "2027-01-01T05:36Z"
+  },
+  {
+    "url": "https://blog.greer.cool/2026-reads/",
+    "title": "2026 Reads",
+    "author": "https://blog.greer.cool",
+    "toasts": 2,
+    "first_seen": "2027-01-01T09:00:51.205Z",
+    "last_updated": "2027-01-01T09:00:51.205Z",
+    "published": "2027-01-01T01:53Z"
+  },
+  {
+    "url": "https://crescendo.bearblog.dev/yearly-deadly-2026-media-showdown/",
+    "title": "Yearly Deadly 2026 Media Showdown",
+    "author": "https://crescendo.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-01T09:00:51.205Z",
+    "last_updated": "2027-01-01T09:00:51.205Z",
+    "published": "2027-01-01T07:59Z"
+  },
+  {
+    "url": "https://tp65p.bearblog.dev/2027/",
+    "title": "2027",
+    "author": "https://tp65p.bearblog.dev",
+    "toasts": 2,
+    "first_seen": "2027-01-01T09:00:51.205Z",
+    "last_updated": "2027-01-01T09:00:51.205Z",
+    "published": "2027-01-01T04:57Z"
+  },
+  {
+    "url": "https://earthclank.games/blog/all-played-out-for-2026/",
+    "title": "all played out for 2026",
+    "author": "https://earthclank.games",
+    "toasts": 2,
+    "first_seen": "2027-01-01T09:00:51.205Z",
+    "last_updated": "2027-01-01T09:00:51.205Z",
+    "published": "2027-01-01T02:34Z"
+  },
+  {
+    "url": "https://frogonthefloor.com/2026-in-review/",
+    "title": "2026 in Review",
+    "author": "https://frogonthefloor.com",
+    "toasts": 2,
+    "first_seen": "2027-01-01T09:00:51.205Z",
+    "last_updated": "2027-01-01T09:00:51.205Z",
+    "published": "2027-01-01T00:22Z"
   }
 ]
