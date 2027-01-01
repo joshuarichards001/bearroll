@@ -327,9 +327,9 @@
     "url": "https://ostinato.bearblog.dev/happy-new-years-i-came-out-to-my-mum/",
     "title": "happy new years (i came out to my mum)",
     "author": "https://ostinato.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2026-12-31T16:00:51.303Z",
-    "last_updated": "2026-12-31T16:00:51.303Z",
+    "last_updated": "2027-01-01T00:00:51.529Z",
     "published": "2026-12-31T14:23Z"
   },
   {
@@ -435,9 +435,9 @@
     "url": "https://jannouna.dev/nouns-i-verbed-2026/",
     "title": "Nouns I Verbed 2026",
     "author": "https://jannouna.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2026-12-31T19:00:51.356Z",
-    "last_updated": "2026-12-31T22:00:51.280Z",
+    "last_updated": "2027-01-01T00:00:51.529Z",
     "published": "2026-12-31T17:45Z"
   },
   {
@@ -534,9 +534,9 @@
     "url": "https://coreyblogs.com/2026-in-links/",
     "title": "...2026, in links.",
     "author": "https://coreyblogs.com",
-    "toasts": 6,
+    "toasts": 7,
     "first_seen": "2026-12-31T21:00:51.325Z",
-    "last_updated": "2026-12-31T23:00:51.310Z",
+    "last_updated": "2027-01-01T00:00:51.529Z",
     "published": "2026-12-31T19:57Z"
   },
   {
@@ -673,5 +673,14 @@
     "first_seen": "2026-12-31T23:00:51.310Z",
     "last_updated": "2026-12-31T23:00:51.310Z",
     "published": "2026-12-31T17:35Z"
+  },
+  {
+    "url": "https://nxdiary.bearblog.dev/feeble-attempt/",
+    "title": "feeble attempt",
+    "author": "https://nxdiary.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-01T00:00:51.529Z",
+    "last_updated": "2027-01-01T00:00:51.529Z",
+    "published": "2026-12-31T22:38Z"
   }
 ]
