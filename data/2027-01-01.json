@@ -57,9 +57,9 @@
     "url": "https://rickw.bearblog.dev/happy-new-year-and-goodbye/",
     "title": "Happy New Year and Goodbye",
     "author": "https://rickw.bearblog.dev",
-    "toasts": 9,
+    "toasts": 10,
     "first_seen": "2027-01-01T03:00:51.405Z",
-    "last_updated": "2027-01-01T10:00:51.434Z",
+    "last_updated": "2027-01-01T13:00:51.232Z",
     "published": "2027-01-01T02:16Z"
   },
   {
@@ -174,9 +174,9 @@
     "url": "https://coconanananatsu.moe/its-going-to-be-alright-2027/",
     "title": "IT'S GONNA BE ALRIGHT 2027",
     "author": "https://coconanananatsu.moe",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2027-01-01T10:00:51.434Z",
-    "last_updated": "2027-01-01T11:00:51.283Z",
+    "last_updated": "2027-01-01T13:00:51.232Z",
     "published": "2027-01-01T08:47Z"
   },
   {
@@ -250,5 +250,32 @@
     "first_seen": "2027-01-01T12:00:51.291Z",
     "last_updated": "2027-01-01T12:00:51.291Z",
     "published": "2027-01-01T07:30Z"
+  },
+  {
+    "url": "https://ya.bearblog.dev/metamorphosis/",
+    "title": "Metamorphosis",
+    "author": "https://ya.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2027-01-01T13:00:51.232Z",
+    "last_updated": "2027-01-01T13:00:51.232Z",
+    "published": "2027-01-01T10:17Z"
+  },
+  {
+    "url": "https://blog.prophetesque.gay/2k26-years-end-2k27-years-beginning/",
+    "title": "2k26 year's end / 2k27 year's beginning",
+    "author": "https://blog.prophetesque.gay",
+    "toasts": 3,
+    "first_seen": "2027-01-01T13:00:51.232Z",
+    "last_updated": "2027-01-01T13:00:51.232Z",
+    "published": "2027-01-01T06:00Z"
+  },
+  {
+    "url": "https://blog.lauramichet.com/what-i-accomplished-this-year/",
+    "title": "What I accomplished this year",
+    "author": "https://blog.lauramichet.com",
+    "toasts": 3,
+    "first_seen": "2027-01-01T13:00:51.232Z",
+    "last_updated": "2027-01-01T13:00:51.232Z",
+    "published": "2027-01-01T03:10Z"
   }
 ]
