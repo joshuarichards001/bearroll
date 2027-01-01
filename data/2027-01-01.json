@@ -39,9 +39,9 @@
     "url": "https://elmc.at/bloggies27/",
     "title": "BLOGGIES '27",
     "author": "https://elmc.at",
-    "toasts": 32,
+    "toasts": 33,
     "first_seen": "2027-01-01T03:00:51.405Z",
-    "last_updated": "2027-01-01T17:00:51.228Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
     "published": "2027-01-01T01:58Z"
   },
   {
@@ -57,9 +57,9 @@
     "url": "https://rickw.bearblog.dev/happy-new-year-and-goodbye/",
     "title": "Happy New Year and Goodbye",
     "author": "https://rickw.bearblog.dev",
-    "toasts": 12,
+    "toasts": 13,
     "first_seen": "2027-01-01T03:00:51.405Z",
-    "last_updated": "2027-01-01T15:00:51.214Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
     "published": "2027-01-01T02:16Z"
   },
   {
@@ -75,9 +75,9 @@
     "url": "https://blogbysophiamarie.bearblog.dev/just-kept-going/",
     "title": "To Everyone Who Just Kept Going This Year",
     "author": "https://blogbysophiamarie.bearblog.dev",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2027-01-01T03:00:51.405Z",
-    "last_updated": "2027-01-01T03:00:51.405Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
     "published": "2027-01-01T00:55Z"
   },
   {
@@ -165,9 +165,9 @@
     "url": "https://bupigeon.bearblog.dev/one-year-different/",
     "title": "one year different",
     "author": "https://bupigeon.bearblog.dev",
-    "toasts": 5,
+    "toasts": 7,
     "first_seen": "2027-01-01T10:00:51.434Z",
-    "last_updated": "2027-01-01T10:00:51.434Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
     "published": "2027-01-01T08:53Z"
   },
   {
@@ -255,9 +255,9 @@
     "url": "https://ya.bearblog.dev/metamorphosis/",
     "title": "Metamorphosis",
     "author": "https://ya.bearblog.dev",
-    "toasts": 8,
+    "toasts": 9,
     "first_seen": "2027-01-01T13:00:51.232Z",
-    "last_updated": "2027-01-01T15:00:51.214Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
     "published": "2027-01-01T10:17Z"
   },
   {
@@ -327,9 +327,9 @@
     "url": "https://elliesunsettledmind.bearblog.dev/a-rough-end-to-the-year-2026/",
     "title": "A Rough End to the Year 2026",
     "author": "https://elliesunsettledmind.bearblog.dev",
-    "toasts": 14,
+    "toasts": 20,
     "first_seen": "2027-01-01T15:00:51.214Z",
-    "last_updated": "2027-01-01T17:00:51.228Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
     "published": "2027-01-01T14:03Z"
   },
   {
@@ -394,5 +394,59 @@
     "first_seen": "2027-01-01T17:00:51.228Z",
     "last_updated": "2027-01-01T17:00:51.228Z",
     "published": "2027-01-01T15:02Z"
+  },
+  {
+    "url": "https://asymmetrical-listening.bearblog.dev/tania-giannouli-nik-bartsch-metakosmos-2026/",
+    "title": "Tania Giannouli & Nik Bärtsch - METAKOSMOS (2026)",
+    "author": "https://asymmetrical-listening.bearblog.dev",
+    "toasts": 5,
+    "first_seen": "2027-01-01T18:00:51.223Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
+    "published": "2027-01-01T17:01Z"
+  },
+  {
+    "url": "https://saigonsam.com/maybe-i-lied/",
+    "title": "Maybe I Lied",
+    "author": "https://saigonsam.com",
+    "toasts": 4,
+    "first_seen": "2027-01-01T18:00:51.223Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
+    "published": "2027-01-01T15:46Z"
+  },
+  {
+    "url": "https://mychair.bearblog.dev/online-forums-are-not-suitable-for-discussion/",
+    "title": "online forums are not suitable for discussion",
+    "author": "https://mychair.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-01T18:00:51.223Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
+    "published": "2027-01-01T17:24Z"
+  },
+  {
+    "url": "https://saigonsam.com/re-happy-new-year-and-goodbye/",
+    "title": "RE: Happy New Year and Goodbye",
+    "author": "https://saigonsam.com",
+    "toasts": 3,
+    "first_seen": "2027-01-01T18:00:51.223Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
+    "published": "2027-01-01T17:17Z"
+  },
+  {
+    "url": "https://xiyue.bearblog.dev/where-obligation-stops/",
+    "title": "Where obligation stops",
+    "author": "https://xiyue.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-01T18:00:51.223Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
+    "published": "2027-01-01T17:15Z"
+  },
+  {
+    "url": "https://lordtoots.bearblog.dev/my-inbox-is-95-scams-and-5-adverts/",
+    "title": "my inbox is 95% scams and 5% adverts",
+    "author": "https://lordtoots.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-01T18:00:51.223Z",
+    "last_updated": "2027-01-01T18:00:51.223Z",
+    "published": "2027-01-01T13:26Z"
   }
 ]
