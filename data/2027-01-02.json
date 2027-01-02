@@ -138,9 +138,9 @@
     "url": "https://calogerobonasia.it/carta-e-protocollo/",
     "title": "Carta e protocollo",
     "author": "https://calogerobonasia.it",
-    "toasts": 5,
+    "toasts": 6,
     "first_seen": "2027-01-02T07:00:51.261Z",
-    "last_updated": "2027-01-02T07:00:51.261Z",
+    "last_updated": "2027-01-02T11:00:51.229Z",
     "published": "2027-01-02T05:52Z"
   },
   {
@@ -250,5 +250,14 @@
     "first_seen": "2027-01-02T09:00:51.200Z",
     "last_updated": "2027-01-02T09:00:51.200Z",
     "published": "2027-01-02T07:27Z"
+  },
+  {
+    "url": "https://moodywarlock.net/were-turning-away-from-the-hard-work-of-living-together/",
+    "title": "We're turning away from the hard work of living together",
+    "author": "https://moodywarlock.net",
+    "toasts": 3,
+    "first_seen": "2027-01-02T11:00:51.229Z",
+    "last_updated": "2027-01-02T11:00:51.229Z",
+    "published": "2027-01-02T10:20Z"
   }
 ]
