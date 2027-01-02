@@ -48,9 +48,9 @@
     "url": "https://signalsandnoise.me/happy-new-year/",
     "title": "Happy New Year!",
     "author": "https://signalsandnoise.me",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2027-01-02T03:00:51.322Z",
-    "last_updated": "2027-01-02T03:00:51.322Z",
+    "last_updated": "2027-01-02T04:00:51.432Z",
     "published": "2027-01-02T02:27Z"
   },
   {
@@ -61,5 +61,14 @@
     "first_seen": "2027-01-02T03:00:51.322Z",
     "last_updated": "2027-01-02T03:00:51.322Z",
     "published": "2027-01-02T01:42Z"
+  },
+  {
+    "url": "https://money.bearblog.dev/spacex-ai-landlord-90-day-tenants/",
+    "title": "SpaceX Is an AI Landlord With 90-Day Tenants",
+    "author": "https://money.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-02T04:00:51.432Z",
+    "last_updated": "2027-01-02T04:00:51.432Z",
+    "published": "2027-01-02T02:30Z"
   }
 ]
