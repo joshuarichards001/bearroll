@@ -111,9 +111,9 @@
     "url": "https://taylordrew.me/goodbye-2026-hello-2027/",
     "title": "goodbye 2026, hello 2027",
     "author": "https://taylordrew.me",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2027-01-02T05:00:51.376Z",
-    "last_updated": "2027-01-02T05:00:51.376Z",
+    "last_updated": "2027-01-02T09:00:51.200Z",
     "published": "2027-01-02T03:43Z"
   },
   {
@@ -232,5 +232,23 @@
     "first_seen": "2027-01-02T08:00:51.330Z",
     "last_updated": "2027-01-02T08:00:51.330Z",
     "published": "2027-01-02T02:18Z"
+  },
+  {
+    "url": "https://musing.ispretty.fyi/blog/started-the-new-years-right/",
+    "title": "started the new years right",
+    "author": "https://musing.ispretty.fyi",
+    "toasts": 2,
+    "first_seen": "2027-01-02T09:00:51.200Z",
+    "last_updated": "2027-01-02T09:00:51.200Z",
+    "published": "2027-01-02T05:35Z"
+  },
+  {
+    "url": "https://maxsomewhere.bearblog.dev/to-mrgeorg/",
+    "title": "to mr. georg (austria),",
+    "author": "https://maxsomewhere.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-02T09:00:51.200Z",
+    "last_updated": "2027-01-02T09:00:51.200Z",
+    "published": "2027-01-02T07:27Z"
   }
 ]
