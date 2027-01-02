@@ -84,9 +84,9 @@
     "url": "https://nickafter60.bearblog.dev/reflecting-on-2026-and-welcoming-2027/",
     "title": "Goodbye 2026, Welcome 2027",
     "author": "https://nickafter60.bearblog.dev",
-    "toasts": 4,
+    "toasts": 5,
     "first_seen": "2027-01-02T05:00:51.376Z",
-    "last_updated": "2027-01-02T05:00:51.376Z",
+    "last_updated": "2027-01-02T06:00:51.431Z",
     "published": "2027-01-02T02:20Z"
   },
   {
@@ -120,9 +120,18 @@
     "url": "https://mertell.com/spacex-ai-landlord-90-day-tenants/",
     "title": "SpaceX Is an AI Landlord With 90-Day Tenants",
     "author": "https://mertell.com",
-    "toasts": 3,
+    "toasts": 4,
     "first_seen": "2027-01-02T05:00:51.376Z",
-    "last_updated": "2027-01-02T05:00:51.376Z",
+    "last_updated": "2027-01-02T06:00:51.431Z",
     "published": "2027-01-02T02:30Z"
+  },
+  {
+    "url": "https://oldcoyotesvision.bearblog.dev/personal-gamechanger-rabbit-r1-notion/",
+    "title": "Personal Gamechanger: Rabbit R1 + Notion",
+    "author": "https://oldcoyotesvision.bearblog.dev",
+    "toasts": 3,
+    "first_seen": "2027-01-02T06:00:51.431Z",
+    "last_updated": "2027-01-02T06:00:51.431Z",
+    "published": "2027-01-02T00:44Z"
   }
 ]
