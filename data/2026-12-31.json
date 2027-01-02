@@ -498,9 +498,9 @@
     "url": "https://what.bearblog.dev/non-news-that-is-news-the-internet-archive-has-unionized/",
     "title": "non-news that is news: the Internet Archive has unionized!",
     "author": "https://what.bearblog.dev",
-    "toasts": 30,
+    "toasts": 31,
     "first_seen": "2026-12-31T20:00:51.307Z",
-    "last_updated": "2027-01-02T02:00:51.358Z",
+    "last_updated": "2027-01-02T05:00:51.376Z",
     "published": "2026-12-31T17:47Z"
   },
   {
@@ -736,5 +736,14 @@
     "first_seen": "2027-01-01T16:00:51.643Z",
     "last_updated": "2027-01-01T16:00:51.643Z",
     "published": "2026-12-31T22:24Z"
+  },
+  {
+    "url": "https://mertell.com/the-gift-that-cant-be-sold/",
+    "title": "The Gift That Can't Be Sold",
+    "author": "https://mertell.com",
+    "toasts": 8,
+    "first_seen": "2027-01-02T05:00:51.376Z",
+    "last_updated": "2027-01-02T05:00:51.376Z",
+    "published": "2026-12-31T13:55Z"
   }
 ]
